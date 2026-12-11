@@ -20,6 +20,24 @@ class Zetaflix_Native_Updater {
 		add_action( 'admin_menu', array( $this, 'menu' ) );
 		add_action( 'admin_post_zetaflix_native_check', array( $this, 'handle_check' ) );
 		add_action( 'admin_post_zetaflix_native_install', array( $this, 'handle_install' ) );
+		add_action( 'admin_post_zetaflix_native_channel', array( $this, 'handle_channel' ) );
+	}
+
+	private function get_channel() {
+		$channel = get_option( 'zetaflix_update_channel', 'rc' );
+		return in_array( $channel, array( 'stable', 'rc' ), true ) ? $channel : 'rc';
+	}
+
+	public function handle_channel() {
+		$this->authorize_request( 'zetaflix_native_channel' );
+		$channel = isset( $_POST['channel'] ) ? sanitize_key( wp_unslash( $_POST['channel'] ) ) : 'rc';
+		if ( ! in_array( $channel, array( 'stable', 'rc' ), true ) ) {
+			$channel = 'rc';
+		}
+		update_option( 'zetaflix_update_channel', $channel, false );
+		delete_transient( $this->result_key );
+		wp_safe_redirect( admin_url( 'themes.php?page=' . $this->page_slug ) );
+		exit;
 	}
 
 	public function menu() {
@@ -43,7 +61,7 @@ class Zetaflix_Native_Updater {
 				'slug' => $this->slug,
 				'author' => 'Zetathemes',
 				'product' => $this->slug,
-				'channel' => 'rc',
+				'channel' => $this->get_channel(),
 				'current_version' => $this->version,
 				'url' => home_url(),
 			),
@@ -246,24 +264,62 @@ class Zetaflix_Native_Updater {
 		if ( ! current_user_can( 'manage_options' ) ) {
 			return;
 		}
-		$result = get_transient( $this->result_key );
-		echo '<div class="wrap"><h1>ZetaFlix Updates</h1><p>Canal: <strong>RC</strong> · Versão instalada: <strong>' . esc_html( $this->version ) . '</strong></p>';
+		$result  = get_transient( $this->result_key );
+		$channel = $this->get_channel();
+		$license = trim( (string) get_option( $this->slug . '_license_key', '' ) );
+		$license_status = (string) get_option( $this->slug . '_license_key_status', '' );
+		$license_active = ( '' !== $license && 'valid' === $license_status );
+		$checked_at = ( is_array( $result ) && ! empty( $result['checked_at'] ) )
+			? date_i18n( 'd/m/Y H:i', (int) $result['checked_at'] )
+			: 'Ainda não verificado';
+
+		echo '<div class="wrap">';
+		echo '<h1>ZetaFlix Updates</h1>';
+		echo '<p>Gerencie o canal de atualizações e instale novas versões do tema via <strong>RZKStore</strong> com backup automático.</p>';
+
 		if ( isset( $_GET['updated'] ) && '1' === $_GET['updated'] ) {
-			echo '<div class="notice notice-success"><p>ZetaFlix atualizado para ' . esc_html( sanitize_text_field( wp_unslash( $_GET['version'] ?? '' ) ) ) . '.</p></div>';
+			echo '<div class="notice notice-success is-dismissible"><p>ZetaFlix atualizado com sucesso para <strong>' . esc_html( sanitize_text_field( wp_unslash( $_GET['version'] ?? '' ) ) ) . '</strong>.</p></div>';
 		}
 		if ( is_array( $result ) && ! empty( $result['error'] ) ) {
 			echo '<div class="notice notice-error"><p>' . esc_html( $result['error'] ) . '</p></div>';
 		}
+
+		echo '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:16px 0;max-width:960px;">';
+		echo '<div class="card" style="margin:0;padding:16px;"><h3 style="margin-top:0;">Versão instalada</h3><p style="font-size:18px;font-weight:600;margin:0;">' . esc_html( $this->version ) . '</p></div>';
+		echo '<div class="card" style="margin:0;padding:16px;"><h3 style="margin-top:0;">Canal ativo</h3><p style="font-size:18px;font-weight:600;margin:0 0 10px;">' . esc_html( strtoupper( $channel ) ) . '</p>';
+		echo '<form method="post" action="' . esc_url( admin_url( 'admin-post.php' ) ) . '" style="display:flex;gap:8px;align-items:center;">';
+		echo '<input type="hidden" name="action" value="zetaflix_native_channel">';
+		wp_nonce_field( 'zetaflix_native_channel' );
+		echo '<select name="channel"><option value="rc"' . selected( $channel, 'rc', false ) . '>RC (Pré-lançamento)</option><option value="stable"' . selected( $channel, 'stable', false ) . '>Stable (Produção)</option></select>';
+		echo '<button class="button">Salvar</button></form></div>';
+		echo '<div class="card" style="margin:0;padding:16px;"><h3 style="margin-top:0;">Licença RZKStore</h3><p style="font-size:15px;font-weight:600;margin:0 0 8px;">' . ( $license_active ? '<span style="color:#00a32a;">Ativa</span>' : '<span style="color:#d63638;">Inativa / Pendente</span>' ) . '</p>';
+		echo '<a href="' . esc_url( admin_url( 'themes.php?page=' . $this->slug . '-license' ) ) . '">Gerenciar licença</a></div>';
+		echo '<div class="card" style="margin:0;padding:16px;"><h3 style="margin-top:0;">Última verificação</h3><p style="font-size:14px;margin:0 0 10px;">' . esc_html( $checked_at ) . '</p>';
+		echo '<form method="post" action="' . esc_url( admin_url( 'admin-post.php' ) ) . '"><input type="hidden" name="action" value="zetaflix_native_check">';
+		wp_nonce_field( 'zetaflix_native_check' );
+		echo '<button class="button button-secondary">Verificar atualização (' . esc_html( strtoupper( $channel ) ) . ')</button></form></div>';
+		echo '</div>';
+
 		if ( is_array( $result ) && ! empty( $result['update'] ) ) {
 			$update = $result['update'];
-			echo '<div class="notice notice-info"><p>Versão RC disponível: <strong>' . esc_html( $update['new_version'] ) . '</strong></p></div>';
+			echo '<div class="card" style="max-width:960px;padding:20px;margin-top:16px;">';
+			echo '<h2 style="margin-top:0;">Nova versão disponível: ' . esc_html( $update['new_version'] ) . '</h2>';
+			if ( ! empty( $update['sha256'] ) ) {
+				echo '<p><strong>SHA-256:</strong> <code>' . esc_html( $update['sha256'] ) . '</code></p>';
+			}
+			if ( ! empty( $update['changelog'] ) ) {
+				echo '<h4>Notas da versão</h4><div style="background:#f6f7f7;border:1px solid #dcdcde;padding:12px;border-radius:4px;margin-bottom:16px;white-space:pre-line;">' . esc_html( $update['changelog'] ) . '</div>';
+			}
 			echo '<form method="post" action="' . esc_url( admin_url( 'admin-post.php' ) ) . '"><input type="hidden" name="action" value="zetaflix_native_install">';
 			wp_nonce_field( 'zetaflix_native_install' );
 			echo '<p><label><input type="checkbox" name="database_backup_confirm" value="1" required> Confirmei que há um backup recente do banco de dados.</label></p>';
-			echo '<p><button class="button button-primary">Criar backup dos arquivos e instalar versão RC</button></p></form>';
+			echo '<p><button class="button button-primary button-large">Criar backup dos arquivos e instalar ' . esc_html( $update['new_version'] ) . '</button></p>';
+			echo '</form></div>';
+		} elseif ( is_array( $result ) && empty( $result['error'] ) ) {
+			echo '<div class="notice notice-info inline" style="max-width:960px;"><p>Seu tema já está na versão mais recente do canal <strong>' . esc_html( strtoupper( $channel ) ) . '</strong>.</p></div>';
 		}
-		echo '<form method="post" action="' . esc_url( admin_url( 'admin-post.php' ) ) . '"><input type="hidden" name="action" value="zetaflix_native_check">';
-		wp_nonce_field( 'zetaflix_native_check' );
-		echo '<p><button class="button">Verificar atualização RC</button></p></form><p>A instalação cria backup dos arquivos do tema e restaura os arquivos anteriores se a cópia falhar. Faça também backup do site e do banco antes de atualizar.</p></div>';
+
+		echo '<p class="description" style="max-width:960px;margin-top:16px;">A instalação cria backup automático dos arquivos do tema e restaura a versão anterior caso a cópia falhe.</p>';
+		echo '</div>';
 	}
 }
