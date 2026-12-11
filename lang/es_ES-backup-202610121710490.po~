@@ -1,0 +1,7007 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ZetaFlix\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-08-20 10:07+0000\n"
+"PO-Revision-Date: 2024-09-21 00:17+0000\n"
+"Last-Translator: \n"
+"Language-Team: Español\n"
+"Language: es_ES\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.6.11; wp-6.6.2\n"
+"X-Domain: zetaflix"
+
+#: inc/csf/options.video_player.php:295
+msgid " Position"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:119
+msgid "\"Original\" is normally the largest"
+msgstr ""
+
+#: inc/parts/modules/main-slider.php:123
+#, php-format
+msgid "#%s Trending on %s!"
+msgstr ""
+
+#: inc/zeta_comments.php:43 inc/zeta_init.php:1032
+#, php-format
+msgid "%1$s"
+msgstr ""
+
+#: footer.php:32
+#, php-format
+msgid "%s %s by %s. All Rights Reserved. Theme Design by %s"
+msgstr ""
+
+#: inc/zeta_admin.php:16
+#, php-format
+msgid "%s options"
+msgstr ""
+
+#: inc/parts/single/episodes.php:28 inc/parts/single/movies.php:31
+#: inc/parts/single/seasons.php:28 inc/parts/single/tvshows.php:29
+#, php-format
+msgid "%s Views"
+msgstr ""
+
+#: archive-requests.php:20
+msgid "+ Add new"
+msgstr ""
+
+#: inc/zeta_player.php:44 inc/zeta_player.php:61
+msgid "---------"
+msgstr ""
+
+#: inc/includes/rating/init.php:158
+msgid "0"
+msgstr ""
+
+#: inc/parts/single/episodes.php:28 inc/parts/single/movies.php:31
+#: inc/parts/single/seasons.php:28 inc/parts/single/tvshows.php:29
+msgid "0 Views"
+msgstr ""
+
+#: inc/csf/options.cookies.php:96
+msgid "1 month"
+msgstr ""
+
+#: inc/csf/options.cookies.php:95
+msgid "1 week"
+msgstr ""
+
+#: inc/csf/options.cookies.php:99
+msgid "1 year"
+msgstr ""
+
+#: inc/zeta_player.php:49
+msgid "1080P FHD"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:124
+msgid "1280px"
+msgstr ""
+
+#: inc/csf/options.posters.php:118 inc/core/omgdb/classes/helpers.php:606
+msgid "1280x1920"
+msgstr ""
+
+#: inc/csf/options.posters.php:133 inc/core/omgdb/classes/helpers.php:624
+msgid "1280x720"
+msgstr ""
+
+#: inc/csf/options.posters.php:113 inc/core/omgdb/classes/helpers.php:601
+msgid "154x231"
+msgstr ""
+
+#: inc/csf/options.posters.php:128 inc/core/omgdb/classes/helpers.php:619
+msgid "154x87"
+msgstr ""
+
+#: inc/csf/options.posters.php:129 inc/core/omgdb/classes/helpers.php:620
+msgid "185x104"
+msgstr ""
+
+#: inc/csf/options.posters.php:114 inc/core/omgdb/classes/helpers.php:602
+msgid "185x278"
+msgstr ""
+
+#: inc/zeta_player.php:45
+msgid "240P SD"
+msgstr ""
+
+#: inc/csf/options.cookies.php:97
+msgid "3 months"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:183
+msgid "3 seconds"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:182
+msgid "3.5 seconds"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:122
+msgid "300px"
+msgstr ""
+
+#: inc/csf/options.posters.php:130 inc/core/omgdb/classes/helpers.php:621
+msgid "300x169"
+msgstr ""
+
+#: inc/csf/options.posters.php:115 inc/core/omgdb/classes/helpers.php:603
+msgid "300x450"
+msgstr ""
+
+#: inc/zeta_player.php:46
+msgid "360P SD"
+msgstr ""
+
+#: inc/core/omgdb/classes/inboxes.php:247
+msgid "3Guest"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:181
+msgid "4 seconds"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:180
+msgid "4.5 seconds"
+msgstr ""
+
+#: inc/zeta_player.php:47
+msgid "480P SD"
+msgstr ""
+
+#: inc/zeta_player.php:50
+msgid "4K UHD"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:179
+msgid "5 seconds"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:178
+msgid "5.5 seconds"
+msgstr ""
+
+#: inc/csf/options.posters.php:131 inc/core/omgdb/classes/helpers.php:622
+msgid "500x281"
+msgstr ""
+
+#: inc/csf/options.posters.php:116 inc/core/omgdb/classes/helpers.php:604
+msgid "500x750"
+msgstr ""
+
+#: inc/csf/options.cookies.php:98
+msgid "6 months"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:177
+msgid "6 seconds"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:176
+msgid "6.5 seconds"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:175
+msgid "7 seconds"
+msgstr ""
+
+#: inc/zeta_player.php:48
+msgid "720P HD"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:123
+msgid "780px"
+msgstr ""
+
+#: inc/csf/options.posters.php:117 inc/core/omgdb/classes/helpers.php:605
+msgid "780x1170"
+msgstr ""
+
+#: inc/csf/options.posters.php:132 inc/core/omgdb/classes/helpers.php:623
+msgid "780x439"
+msgstr ""
+
+#: inc/csf/options.posters.php:112 inc/core/omgdb/classes/helpers.php:600
+msgid "92x138"
+msgstr ""
+
+#: inc/csf/options.posters.php:127 inc/core/omgdb/classes/helpers.php:618
+msgid "92x52"
+msgstr ""
+
+#: inc/core/zetathemes/init.php:63
+#, php-format
+msgid ""
+"<strong>%1$s %2$s</strong> is available. <a href=\"%3$s\" class=\"thickbox\" "
+"title=\"%4s\">Check out what's new</a> or <a href=\"%5$s\"%6$s>update now</a>"
+"."
+msgstr ""
+
+#: inc/parts/comments.php:38
+#, php-format
+msgid "<strong>Disqus:</strong> add shortname your comunity %s"
+msgstr ""
+
+#: inc/csf/options.video_player.php:101
+msgid ""
+"<strong>Fake Player as Player must be enabled</strong>! If not, \"First item "
+"on player navigation\" will be used by default."
+msgstr ""
+
+#: inc/csf/options.video_player.php:95
+msgid ""
+"<strong>Trailer as Player must be enabled</strong>! If not, \"First item on "
+"player navigation\" will be used by default."
+msgstr ""
+
+#: inc/core/omgdb/classes/requests.php:144
+msgid "A"
+msgstr ""
+
+#: inc/zeta_auth.php:99
+msgid "A username is required for registration"
+msgstr ""
+
+#: inc/widgets/content_widget.php:16
+msgid "A widget to show content in the sidebar"
+msgstr ""
+
+#: inc/widgets/content_widget_random.php:16
+msgid "A widget to show random content in the sidebar"
+msgstr ""
+
+#: inc/widgets/content_widget_related.php:16
+msgid "A widget to show related content in the sidebar"
+msgstr ""
+
+#: inc/core/omgdb/tpl/admin_app.php:135
+#, php-format
+msgid "About %s results (%s seconds)"
+msgstr ""
+
+#: inc/csf/options.video_player.php:205
+msgid "About text"
+msgstr ""
+
+#: inc/zeta_database.php:178 inc/csf/options.pages.php:22
+#: inc/csf/options.site_pages.php:59
+msgid "Account"
+msgstr ""
+
+#: inc/core/omgdb/classes/helpers.php:683
+msgid "Action"
+msgstr ""
+
+#: inc/core/omgdb/classes/helpers.php:717
+msgid "Action & Adventure"
+msgstr ""
+
+#: inc/zeta_scripts.php:996
+msgid "Action completed"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_general.php:54
+msgid "Activate Auto scroll for results"
+msgstr ""
+
+#: inc/core/zetathemes/init.php:48
+msgid "Activate License"
+msgstr ""
+
+#: inc/core/zetathemes/class.php:120 inc/core/zetathemes/class.php:151
+msgid "Activate license"
+msgstr ""
+
+#: inc/widgets/content_widget.php:113 inc/widgets/content_widget_home.php:148
+#: inc/widgets/content_widget_home_years.php:147
+#: inc/widgets/content_widget_random.php:109
+#: inc/widgets/content_widget_related.php:141
+msgid "Activate random order"
+msgstr ""
+
+#: inc/core/zetathemes/class.php:140
+msgid "Activate your license to install future updates."
+msgstr ""
+
+#: inc/parts/admin/ads_tool.php:2 inc/core/omgdb/tpl/dashboard_widget.php:66
+msgid "Ad code manager"
+msgstr ""
+
+#: inc/csf/options.video_player.php:313
+msgid "Ad Label"
+msgstr ""
+
+#: inc/parts/links_editor.php:30
+msgid "Add a link per line"
+msgstr ""
+
+#: inc/zeta_notices.php:83
+msgid "Add API key for OmegaDB"
+msgstr ""
+
+#: inc/csf/options.video_player.php:324
+msgid ""
+"Add as many ad links as you wish, these are displayed randomly in the Fake "
+"Player"
+msgstr ""
+
+#: inc/csf/options.links_module.php:31 inc/csf/options.links_module.php:40
+msgid "Add comma separated values"
+msgstr ""
+
+#: inc/core/omgdb/classes/metaboxes.php:114
+#: inc/core/omgdb/classes/metaboxes.php:302
+#: inc/core/omgdb/classes/metaboxes.php:431
+#: inc/core/omgdb/classes/metaboxes.php:506
+msgid "Add id Youtube video"
+msgstr ""
+
+#: inc/csf/options.video_player.php:329
+msgid "Add link"
+msgstr "Añadir enlace"
+
+#: inc/zeta_scripts.php:886 inc/parts/links_editor.php:34
+#: inc/parts/links_editor.php:38 inc/parts/single/links.php:93
+msgid "Add Links"
+msgstr "Añadir enlaces"
+
+#: inc/csf/options.more.php:34
+msgid "add main keywords for site info"
+msgstr ""
+
+#: inc/csf/options.video_player.php:330
+msgid "Add new link"
+msgstr ""
+
+#: inc/parts/player_editor.php:115
+msgid "Add new row"
+msgstr "Añadir nueva fila"
+
+#: inc/csf/options.links_module.php:156 inc/csf/options.links_module.php:157
+msgid "Add new shortener"
+msgstr ""
+
+#: inc/csf/options.customize.php:276
+msgid "Add only CSS code"
+msgstr ""
+
+#: inc/zeta_scripts.php:884
+msgid "Add Row"
+msgstr "Nueva Fila"
+
+#: inc/parts/single/links.php:95
+msgid "Add row"
+msgstr "Añadir fila"
+
+#: inc/csf/options.module_episodes.php:17
+#: inc/csf/options.module_featured.php:17 inc/csf/options.module_movies.php:17
+#: inc/csf/options.module_seasons.php:17 inc/csf/options.module_trending.php:17
+#: inc/csf/options.module_tvshows.php:17 inc/csf/options.top_imdb.php:17
+msgid "Add title to show"
+msgstr ""
+
+#: inc/zeta_collection.php:129
+msgid "Add to favorites"
+msgstr ""
+
+#: inc/zeta_collection.php:86 inc/zeta_init.php:1818 inc/zeta_scripts.php:830
+#: inc/parts/modules/main-slider.php:95 inc/parts/single/relacionados.php:118
+msgid "Add to List"
+msgstr ""
+
+#: inc/core/omgdb/classes/requests.php:144
+msgid "Add to list of requests"
+msgstr ""
+
+#: inc/csf/options.video_player.php:243 inc/csf/options.video_player.php:275
+msgid "Add trailer on list of player option."
+msgstr ""
+
+#: inc/core/omgdb/classes/metaboxes.php:76
+#: inc/core/omgdb/classes/metaboxes.php:82
+#: inc/core/omgdb/classes/metaboxes.php:93
+#: inc/core/omgdb/classes/metaboxes.php:99
+#: inc/core/omgdb/classes/metaboxes.php:264
+#: inc/core/omgdb/classes/metaboxes.php:270
+#: inc/core/omgdb/classes/metaboxes.php:281
+#: inc/core/omgdb/classes/metaboxes.php:287
+#: inc/core/omgdb/classes/metaboxes.php:409
+#: inc/core/omgdb/classes/metaboxes.php:415
+#: inc/core/omgdb/classes/metaboxes.php:485
+#: inc/core/omgdb/classes/metaboxes.php:491
+msgid "Add url image"
+msgstr ""
+
+#: inc/csf/options.comments.php:198
+msgid "Add user or user ID to manage comment"
+msgstr ""
+
+#: inc/widgets/widgets.php:47 inc/widgets/widgets.php:62
+#: inc/widgets/widgets.php:76 inc/widgets/widgets.php:91
+#: inc/widgets/widgets.php:105 inc/widgets/widgets.php:119
+#: inc/widgets/widgets.php:133 inc/widgets/widgets.php:148
+#: inc/widgets/widgets.php:163
+msgid "Add widgets here to appear in your sidebar."
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_general.php:19
+msgid "Add your API key to be able to generate data with our importers"
+msgstr ""
+
+#: inc/zeta_links.php:575 inc/csf/options.links_module.php:83
+#: inc/parts/links_editor.php:51
+msgid "Added"
+msgstr ""
+
+#: inc/csf/options.comments.php:197
+msgid "Admin user"
+msgstr ""
+
+#: inc/csf/options.links_module.php:51 inc/csf/options.links_module.php:65
+#: inc/core/omgdb/tpl/form_setting_requests.php:27
+msgid "Administrator"
+msgstr ""
+
+#: inc/core/omgdb/tpl/admin_settings.php:9
+msgid "Advanced"
+msgstr ""
+
+#: inc/core/omgdb/classes/helpers.php:684
+msgid "Adventure"
+msgstr ""
+
+#: inc/zeta_player.php:670
+msgid "Advertisement"
+msgstr ""
+
+#: inc/csf/options.homepage.php:93
+msgid "Advertisement 1"
+msgstr ""
+
+#: inc/csf/options.homepage.php:94
+msgid "Advertisement 2"
+msgstr ""
+
+#: inc/csf/options.homepage.php:95
+msgid "Advertisement 3"
+msgstr ""
+
+#: inc/csf/options.more.php:79
+msgid "Advertising"
+msgstr ""
+
+#: inc/csf/options.video_player.php:320
+msgid "Advertising links for fake player"
+msgstr ""
+
+#: inc/csf/options.comments.php:50
+msgid "Afrikaans"
+msgstr ""
+
+#: inc/csf/options.video_player.php:266
+msgid "After last video"
+msgstr ""
+
+#: inc/core/omgdb/classes/metaboxes.php:437
+#: inc/core/omgdb/classes/metaboxes.php:512
+msgid "Air date"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:173
+msgid "Ajax"
+msgstr ""
+
+#: inc/csf/options.video_player.php:61 inc/csf/options.watch_settings.php:109
+msgid "Ajax Mode"
+msgstr ""
+
+#: inc/csf/options.comments.php:51
+msgid "Akan"
+msgstr ""
+
+#: inc/csf/options.comments.php:161
+msgid "Albanian"
+msgstr ""
+
+#: inc/parts/single/listas/episode_navigation.php:28
+msgid "ALL"
+msgstr "TODO"
+
+#: archive-requests.php:27 pages/rating.php:25
+#: inc/widgets/content_widget_home.php:105
+#: inc/widgets/content_widget_home_years.php:104
+#: inc/widgets/content_widget_popular.php:131
+#: inc/widgets/content_widget_random.php:84
+#: inc/parts/single/listas/episode_navigator.php:28
+msgid "All"
+msgstr "Todo"
+
+#: inc/core/omgdb/classes/helpers.php:682
+#: inc/core/omgdb/classes/helpers.php:716
+msgid "All genres"
+msgstr "Todos los géneros"
+
+#: inc/csf/options.comments.php:28
+msgid "Allow comments on all pages?"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_general.php:57
+msgid "Allow repeated content"
+msgstr ""
+
+#: inc/core/omgdb/classes/requests.php:283
+msgid "Already exists"
+msgstr ""
+
+#: inc/csf/options.more.php:27
+msgid "Alternative name"
+msgstr ""
+
+#: inc/includes/rating/content.php:21
+msgid "Amazing"
+msgstr ""
+
+#: inc/csf/options.comments.php:52
+msgid "Amharic"
+msgstr ""
+
+#: inc/core/omgdb/classes/helpers.php:685
+#: inc/core/omgdb/classes/helpers.php:718
+msgid "Animation"
+msgstr ""
+
+#: inc/includes/rating/init.php:401
+msgid "Anonymous"
+msgstr ""
+
+#: inc/core/omgdb/classes/dashboard.php:205
+msgid "Answer"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_general.php:8
+msgid "API Key for Omegadb"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_general.php:16
+msgid "API Key for Themoviedb"
+msgstr ""
+
+#: inc/core/omgdb/classes/enqueues.php:69
+msgid "Api key invalid or blocked"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_general.php:45
+msgid "App capabilities"
+msgstr ""
+
+#: inc/csf/options.comments.php:39
+msgid "App ID"
+msgstr ""
+
+#: inc/csf/options.comments.php:47
+msgid "APP language"
+msgstr ""
+
+#: inc/csf/options.comments.php:53 inc/core/omgdb/classes/helpers.php:636
+msgid "Arabic"
+msgstr ""
+
+#: inc/parts/admin/ads_tool.php:68
+msgid "Archive > Ad Block - Bottom [Desktop]"
+msgstr ""
+
+#: inc/parts/admin/ads_tool.php:70
+msgid "Archive > Ad Block - Bottom [Mobile]"
+msgstr ""
+
+#: inc/parts/admin/ads_tool.php:63
+msgid "Archive > Ad Block - Top [Desktop]"
+msgstr ""
+
+#: inc/parts/admin/ads_tool.php:65
+msgid "Archive > Ad Block - Top [Mobile]"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:79 inc/csf/options.main_settings.php:90
+msgid "Archive pages show at most"
+msgstr ""
+
+#: inc/parts/admin/ads_tool.php:11
+msgid "Archives"
+msgstr ""
+
+#: inc/csf/options.comments.php:104
+msgid "Armenian"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:109 inc/csf/options.module_episodes.php:73
+#: inc/csf/options.module_featured.php:98 inc/csf/options.module_movies.php:73
+#: inc/csf/options.module_seasons.php:73 inc/csf/options.module_tvshows.php:79
+#: inc/widgets/content_widget.php:108 inc/widgets/content_widget_home.php:142
+#: inc/widgets/content_widget_home_years.php:141
+#: inc/widgets/content_widget_random.php:104
+#: inc/widgets/content_widget_related.php:136
+msgid "Ascending"
+msgstr ""
+
+#: inc/csf/options.comments.php:54
+msgid "Assamese"
+msgstr ""
+
+#: inc/csf/options.wp_mail.php:137
+msgid "Assign an email address if you want to be notified"
+msgstr ""
+
+#: inc/csf/options.wp_mail.php:123
+msgid "Assign who can use report form"
+msgstr ""
+
+#: inc/core/omgdb/classes/dashboard.php:98
+#: inc/core/omgdb/classes/dashboard.php:125
+#: inc/core/omgdb/classes/inboxes.php:283
+msgid "Authentication error"
+msgstr ""
+
+#: inc/csf/options.links_module.php:53 inc/csf/options.links_module.php:67
+#: inc/core/omgdb/tpl/form_setting_requests.php:29
+msgid "Author"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_general.php:1
+msgid "Authorize Application"
+msgstr "Autorizar aplicación"
+
+#: inc/csf/options.video_player.php:47 inc/csf/options.watch_settings.php:118
+msgid "Auto Load"
+msgstr ""
+
+#: inc/csf/options.video_player.php:143
+msgid "Auto Play"
+msgstr ""
+
+#: inc/csf/options.links_module.php:62
+msgid "Auto Publish"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_requests.php:24
+msgid "Auto publish"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_general.php:64
+msgid "Auto Scroll Results limits"
+msgstr ""
+
+#: inc/csf/options.video_player.php:147
+msgid "Auto-play JWPlayer videos"
+msgstr ""
+
+#: inc/csf/options.video_player.php:146
+msgid "Auto-play YouTube videos"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:162
+msgid "Autoplay"
+msgstr ""
+
+#: inc/csf/options.avatars.php:19
+msgid "Avatar Galleries"
+msgstr ""
+
+#: inc/csf/options.avatars.php:9
+msgid "Avatars"
+msgstr ""
+
+#: inc/core/omgdb/classes/metaboxes.php:129
+#: inc/core/omgdb/classes/metaboxes.php:191
+#: inc/core/omgdb/classes/metaboxes.php:340
+msgid "Average / votes"
+msgstr ""
+
+#: inc/csf/options.comments.php:55
+msgid "Aymara"
+msgstr ""
+
+#: inc/csf/options.comments.php:56
+msgid "Azerbaijani"
+msgstr ""
+
+#: inc/core/omgdb/classes/requests.php:147
+msgid "B"
+msgstr ""
+
+#: pages/sections/account.php:143
+msgid "Back"
+msgstr ""
+
+#: inc/csf/options.posters.php:93 inc/csf/options.posters.php:168
+#: inc/csf/options.posters.php:213 inc/core/omgdb/classes/helpers.php:588
+#: inc/core/omgdb/tpl/form_setting_featimg.php:66
+msgid "Backdrop Image"
+msgstr ""
+
+#: inc/csf/options.posters.php:125
+#: inc/core/omgdb/tpl/form_setting_featimg.php:25
+msgid "Backdrop Size"
+msgstr ""
+
+#: inc/csf/options.watch_settings.php:31
+msgid "Backdrop URL"
+msgstr ""
+
+#: inc/core/omgdb/classes/metaboxes.php:106
+#: inc/core/omgdb/classes/metaboxes.php:294
+#: inc/core/omgdb/classes/metaboxes.php:422
+#: inc/core/omgdb/classes/metaboxes.php:498
+msgid "Backdrops"
+msgstr ""
+
+#: inc/csf/options.cookies.php:110
+msgid "Background color"
+msgstr ""
+
+#: inc/csf/options.more.php:97
+msgid "Backup"
+msgstr ""
+
+#: inc/csf/options.more.php:16
+msgid "Basic SEO"
+msgstr ""
+
+#: inc/csf/options.comments.php:85
+msgid "Basque"
+msgstr ""
+
+#: inc/csf/options.video_player.php:265
+msgid "Before first video"
+msgstr ""
+
+#: inc/parts/admin/database_tool.php:4
+msgid ""
+"Before proceeding with any action that you wish to execute from this tool, "
+"we recommend making a backup of your database, all elimination processes are "
+"irreversible."
+msgstr ""
+
+#: inc/csf/options.comments.php:57
+msgid "Belarusian"
+msgstr ""
+
+#: inc/csf/options.comments.php:59
+msgid "Bengali"
+msgstr ""
+
+#: inc/csf/options.video_player.php:157
+msgid "Bigger size"
+msgstr ""
+
+#: inc/csf/options.more.php:58
+msgid "Bing Webmaster Tools"
+msgstr ""
+
+#: inc/csf/options.wp_mail.php:217
+msgid "Blacklist"
+msgstr ""
+
+#: inc/csf/options.wp_mail.php:218
+msgid "Block the sending of reports and contact messages"
+msgstr ""
+
+#: inc/zeta_database.php:188 inc/parts/single/post.php:15
+msgid "Blog"
+msgstr ""
+
+#: inc/csf/options.customize.php:85 inc/csf/options.pages.php:85
+#: inc/csf/options.site_pages.php:33
+msgid "Blog Archive"
+msgstr ""
+
+#: inc/csf/options.site_pages.php:44
+msgid "Blog Heading"
+msgstr ""
+
+#: inc/csf/options.site_pages.php:28
+msgid "Blog Pages"
+msgstr ""
+
+#: inc/csf/options.customize.php:86
+msgid "Blog Single"
+msgstr ""
+
+#: inc/parts/modal_report.php:20 inc/core/omgdb/classes/helpers.php:30
+msgid "Blurry, cuts out, or looks strange in some way"
+msgstr "Imagen borrosa, se corta o no está en buenas condiciones"
+
+#: inc/includes/rating/content.php:18
+msgid "Bored"
+msgstr ""
+
+#: inc/csf/options.comments.php:61 inc/core/omgdb/classes/helpers.php:637
+msgid "Bosnian"
+msgstr ""
+
+#: inc/csf/options.video_player.php:225
+msgid "Bottom left"
+msgstr ""
+
+#: inc/csf/options.video_player.php:226
+msgid "Bottom right"
+msgstr ""
+
+#: inc/core/omgdb/classes/helpers.php:660
+msgid "Brazilian Portuguese"
+msgstr ""
+
+#: inc/csf/options.comments.php:60
+msgid "Breton"
+msgstr ""
+
+#: inc/parts/modal_report.php:34 inc/core/omgdb/classes/helpers.php:50
+msgid "Buffering or connection problem"
+msgstr "Problema de almacenamiento en búfer o conexión"
+
+#: inc/csf/options.comments.php:58 inc/core/omgdb/classes/helpers.php:638
+msgid "Bulgarian"
+msgstr ""
+
+#: inc/core/omgdb/tpl/admin_app.php:106
+msgid "Bulk import"
+msgstr ""
+
+#: inc/zeta_scripts.php:988
+msgid "Bulk Update"
+msgstr ""
+
+#: inc/csf/options.comments.php:134
+msgid "Burmese"
+msgstr ""
+
+#: inc/includes/rating/init.php:306
+msgid "Busted!"
+msgstr ""
+
+#: inc/csf/options.links_module.php:130
+msgid "Button text"
+msgstr ""
+
+#: inc/core/omgdb/classes/requests.php:149
+msgid "C"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:249
+msgid "Cache cleaning"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:267
+msgid "Cache Timeout"
+msgstr ""
+
+#: inc/zeta_comments.php:82 inc/zeta_links.php:240
+#: inc/parts/links_editor.php:33 inc/core/omgdb/tpl/import_seaepis.php:19
+msgid "Cancel"
+msgstr ""
+
+#: inc/includes/slugs.php:35 inc/core/omgdb/classes/metaboxes.php:210
+#: inc/core/omgdb/classes/metaboxes.php:358
+#: inc/core/omgdb/classes/taxonomies.php:135
+#: inc/core/omgdb/classes/taxonomies.php:136
+#: inc/core/omgdb/classes/taxonomies.php:137
+msgid "Cast"
+msgstr ""
+
+#: inc/csf/options.comments.php:62
+msgid "Catalan"
+msgstr ""
+
+#: inc/widgets/content_widget_blog_category.php:60
+msgid "Categories"
+msgstr ""
+
+#: category.php:77 tag.php:77 pages/blog.php:51
+msgid "Category"
+msgstr ""
+
+#: inc/parts/admin/database_tool.php:3
+msgid "Caution, any process that runs from this tool is irreversible"
+msgstr ""
+
+#: inc/csf/options.wp_mail.php:181 inc/csf/options.wp_mail.php:198
+msgid "Caution, you have enabled more than 50 unread records per IP address."
+msgstr ""
+
+#: inc/csf/options.comments.php:67
+msgid "Cebuano"
+msgstr ""
+
+#: pages/sections/account.php:90
+msgid "Change Icon"
+msgstr ""
+
+#: inc/core/omgdb/tpl/dashboard_widget.php:74
+msgid "Changelog"
+msgstr ""
+
+#: inc/zeta_metafields.php:221
+msgid "Check duplicate content"
+msgstr ""
+
+#: inc/csf/options.video_player.php:144
+msgid "Check if you want the videos to play automatically"
+msgstr ""
+
+#: inc/csf/options.links_module.php:49
+msgid "Check the user roles that can be published from Front-end"
+msgstr ""
+
+#: inc/csf/options.module_featured.php:24
+msgid "Check to enable selected modules."
+msgstr ""
+
+#: inc/csf/options.main_slider.php:160
+msgid "Check to enable selected options."
+msgstr ""
+
+#: inc/csf/options.customize.php:69 inc/csf/options.main_settings.php:125
+#: inc/csf/options.main_settings.php:156 inc/csf/options.main_slider.php:18
+msgid "Check whether to activate or deactivate"
+msgstr ""
+
+#: inc/csf/options.comments.php:64
+msgid "Cherokee"
+msgstr ""
+
+#: inc/csf/options.comments.php:141
+msgid "Chewa"
+msgstr ""
+
+#: inc/zeta_player.php:62
+msgid "Chinese"
+msgstr ""
+
+#: inc/csf/options.video_player.php:183
+msgid "Choose a color"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:51
+msgid "Classic Editor"
+msgstr ""
+
+#: inc/csf/options.comments.php:98
+msgid "Classical Greek"
+msgstr ""
+
+#: inc/core/omgdb/tpl/admin_app.php:123
+msgid "Clean"
+msgstr ""
+
+#: inc/zeta_cache.php:261
+msgid "Clear all transient options"
+msgstr ""
+
+#: inc/zeta_cache.php:198
+msgid "Clear featured transients"
+msgstr ""
+
+#: inc/zeta_cache.php:206
+msgid "Clear genres transients"
+msgstr ""
+
+#: inc/zeta_cache.php:230
+msgid "Clear movies transients"
+msgstr ""
+
+#: inc/zeta_cache.php:182
+msgid "Clear slider transients"
+msgstr ""
+
+#: inc/zeta_cache.php:214
+msgid "Clear topidmb transients"
+msgstr ""
+
+#: inc/parts/admin/database_tool.php:43
+msgid "Clear Transient Options"
+msgstr ""
+
+#: inc/zeta_cache.php:190
+msgid "Clear trending transients"
+msgstr ""
+
+#: inc/zeta_cache.php:254
+msgid "Clear tvshows > episodes transients"
+msgstr ""
+
+#: inc/zeta_cache.php:246
+msgid "Clear tvshows > seasons transients"
+msgstr ""
+
+#: inc/zeta_cache.php:238
+msgid "Clear tvshows transients"
+msgstr ""
+
+#: inc/zeta_cache.php:222
+msgid "Clear years transients"
+msgstr ""
+
+#: inc/zeta_notices.php:83 inc/core/omgdb/tpl/admin_settings.php:15
+#: inc/core/omgdb/tpl/admin_settings.php:23
+msgid "Click here"
+msgstr ""
+
+#: inc/zeta_notices.php:91 inc/zeta_notices.php:100 inc/zeta_notices.php:108
+msgid "click here"
+msgstr ""
+
+#: inc/zeta_notices.php:67 inc/zeta_notices.php:75
+msgid "click here to update"
+msgstr ""
+
+#: single-zt_links.php:35 inc/csf/options.links_module.php:139
+msgid "Click on the button to continue"
+msgstr ""
+
+#: inc/csf/options.links_module.php:121
+msgid "Clicking on a button"
+msgstr ""
+
+#: author.php:203 inc/zeta_links.php:574 inc/zeta_links.php:724
+#: inc/csf/options.links_module.php:82 inc/parts/links_editor.php:49
+#: pages/sections/account.php:243
+msgid "Clicks"
+msgstr ""
+
+#: inc/zeta_player.php:446 inc/core/omgdb/classes/dashboard.php:170
+#: inc/core/omgdb/classes/dashboard.php:206
+msgid "Close"
+msgstr ""
+
+#: inc/parts/admin/ads_tool.php:8
+msgid "Code integrations"
+msgstr ""
+
+#: inc/core/omgdb/tpl/admin_app.php:76
+msgid "Collapse"
+msgstr ""
+
+#: inc/zeta_init.php:1835
+msgid "Collapse Player"
+msgstr ""
+
+#: inc/csf/options.customize.php:43
+msgid "Color Preset"
+msgstr ""
+
+#: inc/csf/options.comments.php:204
+msgid "Color Scheme"
+msgstr ""
+
+#: inc/core/omgdb/classes/helpers.php:686
+#: inc/core/omgdb/classes/helpers.php:719
+msgid "Comedy"
+msgstr ""
+
+#: author.php:122 comments.php:20 inc/zeta_init.php:1837
+#: inc/csf/options.comments.php:8 pages/sections/account.php:135
+msgid "Comments"
+msgstr "Comentarios"
+
+#: inc/csf/options.comments.php:27
+msgid "Comments on pages"
+msgstr ""
+
+#: inc/csf/options.comments.php:15
+msgid "Comments system"
+msgstr ""
+
+#: inc/csf/options.customize.php:177 inc/csf/options.watch_settings.php:100
+msgid "Complete"
+msgstr ""
+
+#: inc/core/omgdb/classes/ajax.php:96 inc/core/omgdb/classes/ajax.php:182
+#: inc/core/omgdb/classes/ajax.php:210 inc/core/omgdb/classes/ajax.php:240
+#: inc/core/omgdb/classes/ajax.php:329 inc/core/omgdb/classes/importers.php:746
+#: inc/core/omgdb/classes/importers.php:885
+msgid "Complete required data"
+msgstr ""
+
+#: inc/csf/options.wp_mail.php:41
+msgid "Configure an SMTP server for WordPress to send verified emails"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_featimg.php:2
+msgid "Configure the images that are generated and imported as featured image"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_titles.php:2
+msgid "Configure the titles that are generated in importers"
+msgstr ""
+
+#: inc/core/omgdb/classes/enqueues.php:68
+msgid "Connection error"
+msgstr ""
+
+#: inc/zeta_database.php:183 inc/csf/options.pages.php:107
+#: inc/csf/options.site_pages.php:174 inc/csf/options.wp_mail.php:154
+#: inc/core/omgdb/tpl/dashboard_widget.php:4
+#: inc/core/omgdb/tpl/dashboard_widget.php:53
+msgid "Contact"
+msgstr ""
+
+#: pages/contact.php:8 inc/csf/options.wp_mail.php:129
+msgid "Contact Form"
+msgstr ""
+
+#: pages/contact.php:49
+msgid "Contact form disabled"
+msgstr ""
+
+#: inc/core/omgdb/classes/inboxes.php:130
+msgid "Contact Key"
+msgstr ""
+
+#: inc/core/omgdb/tpl/dashboard_widget.php:31
+msgid "Contact messages"
+msgstr ""
+
+#: inc/csf/options.wp_mail.php:187
+msgid "Contact messages limit"
+msgstr ""
+
+#: inc/widgets/content_widget_random.php:82
+msgid "Content"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_titles.php:51
+msgid "Content for movies"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_titles.php:66
+msgid "Content for shows"
+msgstr ""
+
+#: inc/widgets/content_widget.php:105 inc/widgets/content_widget_random.php:101
+#: inc/widgets/content_widget_related.php:133
+msgid "Content order"
+msgstr ""
+
+#: inc/core/omgdb/classes/metaboxes.php:331
+msgid "Content total posted"
+msgstr "Contenido total publicado"
+
+#: inc/widgets/content_widget.php:92 inc/widgets/content_widget_home.php:103
+#: inc/widgets/content_widget_home_years.php:102
+#: inc/widgets/content_widget_popular.php:129
+msgid "Content type"
+msgstr ""
+
+#: inc/csf/options.module_trending.php:22
+msgid "Contents"
+msgstr ""
+
+#: single-zt_links.php:34 inc/csf/options.links_module.php:132
+#: inc/parts/single/zeta_links.php:71 inc/core/omgdb/tpl/admin_app.php:33
+msgid "Continue"
+msgstr ""
+
+#: inc/csf/options.links_module.php:54 inc/csf/options.links_module.php:68
+#: inc/core/omgdb/tpl/form_setting_requests.php:30
+msgid "Contributor"
+msgstr ""
+
+#: inc/parts/player_editor.php:12
+msgid "Control"
+msgstr ""
+
+#: inc/core/omgdb/classes/requests.php:119
+msgid "Controls"
+msgstr ""
+
+#: inc/csf/options.cookies.php:92
+msgid "Cookie expiry"
+msgstr ""
+
+#: inc/csf/options.cookies.php:17
+msgid "Cookie Key"
+msgstr ""
+
+#: inc/csf/options.cookies.php:9
+msgid "Cookies Law"
+msgstr ""
+
+#: inc/csf/options.comments.php:65
+msgid "Corsican"
+msgstr ""
+
+#: inc/core/omgdb/classes/metaboxes.php:146
+#: inc/core/omgdb/classes/taxonomies.php:251
+#: inc/core/omgdb/classes/taxonomies.php:252
+#: inc/core/omgdb/classes/taxonomies.php:253
+msgid "Country"
+msgstr "Pais"
+
+#: inc/csf/options.wp_mail.php:205
+msgid "Create a safe list of IP addresses that can send reports without limits"
+msgstr ""
+
+#: inc/zeta_init.php:1415
+msgid "Create Account"
+msgstr "Crear Cuenta"
+
+#: inc/parts/login_form.php:10
+msgid "Create New Account"
+msgstr "Crear cuenta nueva"
+
+#: inc/zeta_init.php:790 inc/includes/slugs.php:36
+#: inc/core/omgdb/classes/metaboxes.php:352
+#: inc/core/omgdb/classes/taxonomies.php:106
+#: inc/core/omgdb/classes/taxonomies.php:107
+#: inc/core/omgdb/classes/taxonomies.php:108
+msgid "Creator"
+msgstr "Creador"
+
+#: inc/core/omgdb/tpl/admin_app.php:14
+msgid "Credits"
+msgstr ""
+
+#: inc/core/omgdb/classes/helpers.php:687
+#: inc/core/omgdb/classes/helpers.php:720
+msgid "Crime"
+msgstr ""
+
+#: inc/csf/options.comments.php:102 inc/core/omgdb/classes/helpers.php:639
+msgid "Croatian"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:34
+msgid "Currently your website is in <strong>offline mode</strong>"
+msgstr ""
+
+#: inc/csf/options.customize.php:267
+msgid "Custom CSS"
+msgstr ""
+
+#: inc/csf/options.cookies.php:38 inc/csf/options.cookies.php:51
+msgid "Custom Link"
+msgstr ""
+
+#: inc/csf/options.customize.php:7 inc/csf/options.customize.php:35
+msgid "Customize"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_titles.php:45
+msgid "Customize Content"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_featimg.php:1
+msgid "Customize Featured Image"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_titles.php:46
+msgid "Customize how content for movies and tvshows will be imported"
+msgstr ""
+
+#: inc/csf/options.watch_settings.php:98
+msgid "Customize how the list look."
+msgstr ""
+
+#: inc/csf/options.customize.php:140
+msgid "Customize logos"
+msgstr ""
+
+#: inc/csf/options.cookies.php:105
+msgid "Customize Notice"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_general.php:25
+msgid "Customize settings"
+msgstr ""
+
+#: inc/csf/options.links_module.php:131
+msgid "Customize the button"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_titles.php:1
+msgid "Customize titles"
+msgstr ""
+
+#: inc/csf/options.comments.php:66 inc/core/omgdb/classes/helpers.php:640
+msgid "Czech"
+msgstr ""
+
+#: inc/core/omgdb/classes/requests.php:151
+msgid "D"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:253
+msgid "Daily"
+msgstr ""
+
+#: inc/csf/options.comments.php:69 inc/core/omgdb/classes/helpers.php:641
+msgid "Danish"
+msgstr ""
+
+#: inc/csf/options.comments.php:208
+msgid "Dark color"
+msgstr ""
+
+#: inc/zeta_scripts.php:846
+msgid "Data send.."
+msgstr "Enviar datos.."
+
+#: inc/zeta_scripts.php:878 inc/zeta_scripts.php:880
+msgid "Data sent successfully."
+msgstr ""
+
+#: inc/csf/options.watch_settings.php:173
+#: inc/csf/options.watch_settings.php:202
+msgid "Data Source"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:243
+msgid "Database cache"
+msgstr ""
+
+#: inc/core/omgdb/tpl/dashboard_widget.php:64
+msgid "Database tool"
+msgstr ""
+
+#: inc/parts/admin/database_tool.php:2
+msgid "Database tool for ZetaFlix"
+msgstr ""
+
+#: author.php:175 pages/sections/account.php:215
+msgid "Date"
+msgstr ""
+
+#: inc/core/omgdb/classes/epsemboxes.php:150
+#: inc/core/omgdb/classes/epsemboxes.php:187
+msgid "date not defined"
+msgstr ""
+
+#: inc/core/omgdb/classes/enqueues.php:87
+msgid "Day"
+msgstr ""
+
+#: inc/core/omgdb/classes/enqueues.php:88
+msgid "Days"
+msgstr ""
+
+#: inc/core/zetathemes/init.php:47
+msgid "Deactivate License"
+msgstr ""
+
+#: inc/core/zetathemes/class.php:149
+msgid "Deactivate license"
+msgstr ""
+
+#: inc/csf/options.customize.php:134 inc/csf/options.module_episodes.php:83
+msgid "Default"
+msgstr ""
+
+#: inc/csf/options.watch_settings.php:177
+#: inc/csf/options.watch_settings.php:206
+msgid "Default post data"
+msgstr ""
+
+#: inc/csf/options.module_episodes.php:96 inc/csf/options.module_seasons.php:84
+#: inc/csf/options.posters.php:179 inc/csf/options.posters.php:225
+#: inc/csf/options.watch_settings.php:189
+#: inc/csf/options.watch_settings.php:219
+msgid "Default post image"
+msgstr ""
+
+#: inc/csf/options.video_player.php:68
+#: inc/widgets/content_widget_popular.php:137
+msgid "Default Selected"
+msgstr ""
+
+#: inc/csf/options.video_player.php:19
+msgid "Default Splash"
+msgstr ""
+
+#: inc/csf/options.module_featured.php:36
+msgid "Default Tab"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_advanced.php:45
+msgid "Define Post Status after using the importers"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_general.php:72
+msgid "Delay time"
+msgstr ""
+
+#: inc/zeta_links.php:241 inc/zeta_links.php:600 inc/zeta_links.php:657
+#: inc/zeta_links.php:698 inc/zeta_scripts.php:864 inc/parts/item_links.php:52
+#: inc/parts/item_links_admin.php:46 inc/core/omgdb/classes/epsemboxes.php:162
+#: inc/core/omgdb/classes/epsemboxes.php:196
+msgid "Delete"
+msgstr ""
+
+#: inc/zeta_cache.php:173
+msgid "Delete all cache"
+msgstr ""
+
+#: inc/core/omgdb/tpl/dashboard_widget.php:49
+msgid "Delete all messages"
+msgstr ""
+
+#: inc/parts/admin/database_tool.php:34
+msgid "Delete all the data that your license has registered in your database."
+msgstr ""
+
+#: inc/core/omgdb/tpl/admin_settings.php:53
+msgid "Delete cache"
+msgstr "Borrar caché"
+
+#: inc/zeta_cache.php:167
+msgid "Delete cache expired"
+msgstr ""
+
+#: inc/zeta_cache.php:160
+msgid "Delete cache this Entry"
+msgstr ""
+
+#: inc/csf/options.video_player.php:107 inc/csf/options.watch_settings.php:141
+msgid "Delivery method"
+msgstr ""
+
+#: inc/zeta_player.php:63
+msgid "Denmark"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:108 inc/csf/options.module_episodes.php:72
+#: inc/csf/options.module_featured.php:97 inc/csf/options.module_movies.php:72
+#: inc/csf/options.module_seasons.php:72 inc/csf/options.module_tvshows.php:78
+#: inc/widgets/content_widget.php:107 inc/widgets/content_widget_home.php:141
+#: inc/widgets/content_widget_home_years.php:140
+#: inc/widgets/content_widget_random.php:103
+#: inc/widgets/content_widget_related.php:135
+msgid "Descending"
+msgstr ""
+
+#: author.php:332 pages/sections/account.php:374
+msgid "Description"
+msgstr ""
+
+#: inc/csf/options.cookies.php:34
+msgid "Details page type"
+msgstr ""
+
+#: inc/zeta_init.php:759 inc/includes/slugs.php:37
+#: inc/core/omgdb/classes/metaboxes.php:202
+#: inc/core/omgdb/classes/taxonomies.php:77
+#: inc/core/omgdb/classes/taxonomies.php:78
+#: inc/core/omgdb/classes/taxonomies.php:79
+msgid "Director"
+msgstr ""
+
+#: inc/zeta_scripts.php:862 inc/csf/options.main_settings.php:148
+#: inc/csf/options.main_slider.php:20 inc/parts/item_links.php:47
+#: inc/parts/item_links_admin.php:41
+msgid "Disable"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:158
+msgid "Disable rating label"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:159
+msgid "Disable rating schema"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:174
+msgid "Disable view counting"
+msgstr ""
+
+#: inc/core/omgdb/tpl/admin_app.php:101
+msgid "Discover"
+msgstr ""
+
+#: inc/csf/options.comments.php:238
+msgid "Discussion Settings"
+msgstr ""
+
+#: inc/widgets/content_widget_random.php:90
+#: inc/widgets/content_widget_related.php:122
+msgid "Display"
+msgstr ""
+
+#: inc/csf/options.module_episodes.php:22
+#: inc/csf/options.module_featured.php:47 inc/csf/options.module_movies.php:22
+#: inc/csf/options.module_seasons.php:22 inc/csf/options.module_tvshows.php:28
+#: inc/csf/options.site_pages.php:71
+msgid "Display As"
+msgstr ""
+
+#: inc/widgets/content_widget_tags.php:71
+msgid "Display Count"
+msgstr ""
+
+#: inc/csf/options.site_pages.php:45
+msgid "Display header image in blog posts"
+msgstr ""
+
+#: inc/csf/options.site_pages.php:19
+msgid "Display header image in pages"
+msgstr ""
+
+#: inc/csf/options.watch_settings.php:54
+msgid "Display Location"
+msgstr ""
+
+#: inc/csf/options.links_module.php:23
+msgid "Display login notice to unregistered users"
+msgstr ""
+
+#: inc/zeta_comments.php:95
+msgid "Display Name"
+msgstr ""
+
+#: author.php:284 pages/sections/account.php:326
+msgid "Display name publicly as"
+msgstr ""
+
+#: inc/csf/options.watch_settings.php:48
+msgid "Display related content modules."
+msgstr ""
+
+#: inc/csf/options.module_tvshows.php:23
+msgid "Display Season & Episode count"
+msgstr ""
+
+#: inc/csf/options.customize.php:68
+msgid "Display Sidebar"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:17
+msgid "Display Slider"
+msgstr ""
+
+#: inc/widgets/content_widget_blog_recent.php:102
+#: inc/widgets/content_widget_blog_related.php:122
+msgid "Display Thumbnail"
+msgstr ""
+
+#: inc/widgets/content_widget_social.php:80
+msgid "Displays links to social networks in a stylish manner"
+msgstr ""
+
+#: inc/csf/options.comments.php:20
+msgid "Disqus"
+msgstr ""
+
+#: inc/csf/options.comments.php:225
+msgid "Disqus comments"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_general.php:55
+msgid "Do not import data until after publishing"
+msgstr ""
+
+#: pages/sections/register-form.php:26
+msgid "Do you already have an account?"
+msgstr "¿Ya tienes una cuenta?"
+
+#: inc/core/omgdb/tpl/dashboard_widget.php:51
+#: inc/core/omgdb/tpl/dashboard_widget.php:53
+msgid "Do you really want to continue?"
+msgstr ""
+
+#: inc/zeta_scripts.php:1000
+msgid "Do you really want to delete this item?"
+msgstr ""
+
+#: inc/zeta_scripts.php:882
+msgid "Do you really want to delete this link?"
+msgstr ""
+
+#: inc/zeta_scripts.php:1002
+msgid ""
+"Do you really want to delete this register, once completed this action will "
+"not recover the data again?"
+msgstr ""
+
+#: inc/core/omgdb/classes/metaboxes.php:70
+#: inc/core/omgdb/classes/metaboxes.php:258
+msgid "Do you want to add this to the Main Slider?"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_general.php:52
+msgid "Do you want to autocomplete genres"
+msgstr ""
+
+#: inc/core/omgdb/classes/metaboxes.php:59
+#: inc/core/omgdb/classes/metaboxes.php:247
+#: inc/core/omgdb/classes/metaboxes.php:391
+msgid "Do you want to mark this title as a featured item?"
+msgstr ""
+
+#: inc/zeta_scripts.php:1004
+msgid "Do you want to publish the links before continuing?"
+msgstr ""
+
+#: inc/core/omgdb/classes/helpers.php:688
+#: inc/core/omgdb/classes/helpers.php:721
+msgid "Documentary"
+msgstr ""
+
+#: inc/zeta_scripts.php:992
+msgid "Domain has already been registered"
+msgstr ""
+
+#: inc/zeta_links.php:70 inc/zeta_scripts.php:856 inc/parts/single/links.php:22
+#: inc/parts/single/links.php:22 inc/parts/single/links.php:32
+msgid "Download"
+msgstr "Descarga"
+
+#: inc/zeta_init.php:1824
+msgid "Downloads"
+msgstr "Descargas"
+
+#: inc/core/omgdb/classes/helpers.php:689
+#: inc/core/omgdb/classes/helpers.php:722
+msgid "Drama"
+msgstr ""
+
+#: inc/zeta_player.php:64 inc/csf/options.comments.php:139
+#: inc/core/omgdb/classes/helpers.php:642
+msgid "Dutch"
+msgstr ""
+
+#: inc/csf/options.comments.php:138
+msgid "Dutch (Belgie)"
+msgstr ""
+
+#: inc/widgets/content_widget_tags.php:66
+msgid "Dynamic"
+msgstr ""
+
+#: author.php:279 pages/sections/account.php:321
+msgid "E-mail"
+msgstr ""
+
+#: pages/sections/register-form.php:7
+msgid "E-mail address"
+msgstr ""
+
+#: inc/core/omgdb/classes/metaboxes.php:51
+msgid "E.g. http://www.imdb.com/title/<strong>tt2911666</strong>/"
+msgstr ""
+
+#: inc/core/omgdb/classes/metaboxes.php:233
+msgid ""
+"E.g. https://www.themoviedb.org/tv/<strong>1402</strong>-the-walking-dead"
+msgstr ""
+
+#: inc/core/omgdb/classes/metaboxes.php:383
+msgid ""
+"E.g. https://www.themoviedb.org/tv/<strong>1402</strong>-the-walking-"
+"dead/season/<strong>1</strong>/"
+msgstr ""
+
+#: inc/core/omgdb/classes/metaboxes.php:464
+msgid ""
+"E.g. https://www.themoviedb.org/tv/<strong>1402</strong>-the-walking-"
+"dead/season/<strong>1</strong>/episode/<strong>2</strong>"
+msgstr ""
+
+#: inc/zeta_links.php:599 inc/zeta_links.php:656 inc/zeta_links.php:697
+#: inc/parts/item_links.php:44 inc/core/omgdb/classes/dashboard.php:168
+#: inc/core/omgdb/classes/enqueues.php:78
+#: inc/core/omgdb/classes/epsemboxes.php:160
+#: inc/core/omgdb/classes/epsemboxes.php:194
+msgid "Edit"
+msgstr "Editar"
+
+#: inc/core/omgdb/classes/inboxes.php:253
+msgid "Edit Content"
+msgstr ""
+
+#: pages/sections/account.php:148
+msgid "Edit Icon"
+msgstr ""
+
+#: inc/parts/links_editor_single.php:10
+msgid "Edit Link"
+msgstr "Editar enlace"
+
+#: pages/sections/account.php:96 pages/sections/account.php:154
+msgid "Edit Profile"
+msgstr "Editar perfil"
+
+#: inc/csf/options.links_module.php:52 inc/csf/options.links_module.php:66
+#: inc/core/omgdb/tpl/form_setting_requests.php:28
+msgid "Editor"
+msgstr ""
+
+#: inc/zeta_player.php:67
+msgid "Egypt"
+msgstr ""
+
+#: inc/csf/options.wp_mail.php:136 inc/core/omgdb/classes/dashboard.php:165
+#: inc/core/omgdb/classes/inboxes.php:250
+#: inc/core/omgdb/tpl/form_setting_requests.php:8
+msgid "Email"
+msgstr ""
+
+#: inc/zeta_comments.php:100 pages/contact.php:21 pages/contact.php:28
+#: inc/core/omgdb/classes/dashboard.php:199
+#: inc/core/omgdb/classes/inboxes.php:129
+msgid "Email Address"
+msgstr ""
+
+#: inc/parts/modal_report.php:42
+msgid "Email address"
+msgstr ""
+
+#: inc/csf/options.wp_mail.php:142
+msgid "Email notifications"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:134
+msgid "Emoji disable"
+msgstr ""
+
+#: inc/zeta_scripts.php:860 inc/csf/options.main_settings.php:147
+#: inc/csf/options.main_slider.php:19 inc/parts/item_links.php:49
+#: inc/parts/item_links_admin.php:43
+msgid "Enable"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:52
+msgid "Enable classic editor in content editors"
+msgstr ""
+
+#: inc/csf/options.wp_mail.php:130
+msgid "Enable contact form"
+msgstr ""
+
+#: inc/csf/options.customize.php:61
+msgid "Enable fluid full body width"
+msgstr ""
+
+#: inc/csf/options.homepage.php:24
+msgid "Enable live search as your homepage"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:144
+msgid "Enable rating for posts"
+msgstr ""
+
+#: inc/csf/options.wp_mail.php:111
+msgid "Enable report form"
+msgstr ""
+
+#: inc/widgets/content_widget_meta_genres.php:60
+#: inc/widgets/content_widget_meta_releases.php:61
+msgid "Enable scrolling"
+msgstr ""
+
+#: inc/csf/options.wp_mail.php:40
+msgid "Enable SMTP"
+msgstr ""
+
+#: inc/zeta_player.php:65 inc/core/omgdb/classes/helpers.php:643
+msgid "English"
+msgstr ""
+
+#: inc/csf/options.comments.php:73
+msgid "English (India)"
+msgstr ""
+
+#: inc/csf/options.comments.php:74
+msgid "English (Pirate)"
+msgstr ""
+
+#: inc/csf/options.comments.php:72
+msgid "English (UK)"
+msgstr ""
+
+#: inc/csf/options.comments.php:75
+msgid "English (Upside Down)"
+msgstr ""
+
+#: inc/csf/options.comments.php:76
+msgid "English (US)"
+msgstr ""
+
+#: inc/zeta_player.php:66
+msgid "English British"
+msgstr ""
+
+#: inc/parts/admin/ads_tool.php:21
+msgid ""
+"Enter the code which you need to place before closing tag. (ex: Google "
+"Webmaster Tools verification, Bing Webmaster Center, BuySellAds Script, "
+"Alexa verification etc.)"
+msgstr ""
+
+#: inc/parts/admin/ads_tool.php:25
+msgid ""
+"Enter the codes which you need to place in your footer. (ex: Google "
+"Analytics, Clicky, STATCOUNTER, Woopra, Histats, etc.)"
+msgstr ""
+
+#: inc/core/zetathemes/init.php:44
+msgid "Enter your theme license key."
+msgstr ""
+
+#: pages/search.php:33 inc/core/omgdb/classes/tables.php:237
+msgid "Episode"
+msgstr "Episodio"
+
+#: inc/core/omgdb/classes/updater.php:675
+msgid "episode"
+msgstr "episodio"
+
+#: inc/core/omgdb/classes/metaboxes.php:29
+msgid "Episode Info"
+msgstr ""
+
+#: inc/csf/options.watch_settings.php:97
+msgid "Episode List"
+msgstr "Lista de Episodios"
+
+#: inc/core/omgdb/classes/metaboxes.php:346
+msgid "Episode runtime"
+msgstr "Dirección del episodio"
+
+#: inc/parts/single/episodes.php:133
+msgid "Episode Title"
+msgstr "Título del Episodio"
+
+#: inc/core/omgdb/classes/metaboxes.php:471
+msgid "Episode title"
+msgstr "Título del episodio"
+
+#: archive-episodes.php:21 inc/csf/options.module_episodes.php:16
+#: inc/csf/options.module_featured.php:29 inc/includes/slugs.php:29
+#: inc/widgets/content_widget.php:96 inc/parts/modules/episodes.php:16
+#: inc/parts/single/episodes.php:90 inc/parts/single/tvshows.php:111
+#: inc/core/omgdb/classes/epsemboxes.php:32
+#: inc/core/omgdb/classes/postypes.php:154
+#: inc/core/omgdb/classes/postypes.php:155
+#: inc/core/omgdb/classes/postypes.php:156
+#: inc/core/omgdb/classes/postypes.php:157
+#: inc/core/omgdb/classes/postypes.php:158
+#: inc/core/omgdb/classes/postypes.php:166
+#: inc/core/omgdb/tpl/form_setting_featimg.php:63
+#: inc/core/omgdb/tpl/form_setting_titles.php:35
+msgid "Episodes"
+msgstr "Episodios"
+
+#: inc/core/omgdb/classes/metaboxes.php:396
+msgid "Episodes control"
+msgstr ""
+
+#: inc/csf/options.watch_settings.php:196
+msgid "Episodes Data"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_advanced.php:67
+msgid "Episodes Importer"
+msgstr ""
+
+#: inc/core/omgdb/classes/postypes.php:167
+msgid "Episodes manage"
+msgstr ""
+
+#: inc/csf/options.posters.php:184
+msgid "Episodes Poster"
+msgstr ""
+
+#: 404.php:17
+msgid "ERROR"
+msgstr ""
+
+#: inc/zeta_scripts.php:850
+msgid "Error"
+msgstr ""
+
+#: inc/core/omgdb/classes/requests.php:307
+msgid "Error verification nonce"
+msgstr ""
+
+#: inc/core/omgdb/classes/importers.php:324
+#: inc/core/omgdb/classes/importers.php:606
+#: inc/core/omgdb/classes/importers.php:727
+#: inc/core/omgdb/classes/importers.php:866
+#: inc/core/omgdb/classes/inboxes.php:145
+#: inc/core/omgdb/classes/inboxes.php:265
+msgid "Error WordPress"
+msgstr ""
+
+#: inc/csf/options.comments.php:77
+msgid "Esperanto"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_requests.php:11
+msgid "Establish an email where you want to be notified of new requests"
+msgstr ""
+
+#: inc/csf/options.comments.php:84
+msgid "Estonian"
+msgstr ""
+
+#: inc/core/omgdb/classes/updater.php:77
+msgid "Every 1 minute"
+msgstr ""
+
+#: inc/core/omgdb/classes/updater.php:65
+msgid "Every 10 seconds"
+msgstr ""
+
+#: inc/core/omgdb/classes/updater.php:71
+msgid "Every 30 seconds"
+msgstr ""
+
+#: inc/core/omgdb/classes/updater.php:59
+msgid "Every 5 seconds"
+msgstr ""
+
+#: inc/csf/options.wp_mail.php:120
+msgid "Everyone"
+msgstr ""
+
+#: inc/includes/rating/content.php:22
+msgid "Excellent"
+msgstr ""
+
+#: inc/zeta_init.php:1136
+msgid "Excellent! this content is unique."
+msgstr ""
+
+#: inc/zeta_init.php:1835
+msgid "Expand Player"
+msgstr ""
+
+#: inc/core/omgdb/tpl/dashboard_widget.php:73
+msgid "Extended documentation"
+msgstr ""
+
+#: inc/csf/options.video_player.php:232
+msgid "Extra Players"
+msgstr ""
+
+#: inc/zeta_init.php:956 inc/zeta_init.php:990 inc/csf/options.comments.php:19
+#: inc/csf/options.customize.php:204
+msgid "Facebook"
+msgstr ""
+
+#: inc/csf/options.comments.php:33
+msgid "Facebook comments"
+msgstr ""
+
+#: inc/csf/options.comments.php:41
+msgid "Facebook developers"
+msgstr ""
+
+#: inc/zeta_init.php:885
+msgid "Facebook URL"
+msgstr ""
+
+#: author.php:321 pages/sections/account.php:363
+msgid "Facebook Url"
+msgstr ""
+
+#: pages/sections/login.php:5
+msgid "FAILED: Try again!"
+msgstr ""
+
+#: inc/csf/options.video_player.php:22
+msgid "Fake Player"
+msgstr ""
+
+#: inc/csf/options.video_player.php:274
+msgid "Fake Player as Player"
+msgstr ""
+
+#: inc/csf/options.video_player.php:74
+msgid "Fake Player as player"
+msgstr ""
+
+#: inc/csf/options.video_player.php:305
+msgid "Fake Player Settings"
+msgstr ""
+
+#: inc/core/omgdb/classes/helpers.php:690
+#: inc/core/omgdb/classes/helpers.php:723
+msgid "Family"
+msgstr ""
+
+#: inc/core/omgdb/classes/helpers.php:691
+msgid "Fantasy"
+msgstr ""
+
+#: inc/csf/options.comments.php:90
+msgid "Faroese"
+msgstr ""
+
+#: inc/csf/options.customize.php:151
+msgid "Favicon"
+msgstr ""
+
+#: inc/csf/options.homepage.php:86 inc/csf/options.homepage.php:109
+#: inc/csf/options.module_featured.php:8 inc/csf/options.module_featured.php:16
+#: inc/parts/modules/featured.php:20 inc/core/omgdb/classes/tables.php:78
+#: inc/core/omgdb/classes/tables.php:145 inc/core/omgdb/classes/tables.php:201
+msgid "Featured"
+msgstr ""
+
+#: inc/csf/options.posters.php:83 inc/csf/options.posters.php:158
+#: inc/csf/options.posters.php:203 inc/csf/options.site_pages.php:23
+#: inc/csf/options.site_pages.php:49 inc/csf/options.watch_settings.php:84
+#: inc/core/omgdb/tpl/admin_settings.php:5
+msgid "Featured Image"
+msgstr ""
+
+#: inc/core/omgdb/classes/metaboxes.php:58
+#: inc/core/omgdb/classes/metaboxes.php:246
+#: inc/core/omgdb/classes/metaboxes.php:390
+msgid "Featured Title"
+msgstr ""
+
+#: inc/zeta_links.php:272 inc/parts/links_editor.php:23
+#: inc/parts/links_editor_type.php:31 inc/parts/single/links.php:55
+#: inc/parts/single/links.php:83
+msgid "File size"
+msgstr ""
+
+#: inc/parts/links_editor_single.php:35
+msgid "File size (optional)"
+msgstr ""
+
+#: inc/csf/options.comments.php:172
+msgid "Filipino"
+msgstr ""
+
+#: inc/csf/options.module_trending.php:34
+msgid "Filter by"
+msgstr ""
+
+#: inc/csf/options.module_trending.php:35
+msgid "Filter items for this module"
+msgstr ""
+
+#: archive-requests.php:45
+msgid "Find a title you want to suggest"
+msgstr ""
+
+#: inc/includes/rating/content.php:19
+msgid "Fine"
+msgstr ""
+
+#: inc/csf/options.comments.php:89 inc/core/omgdb/classes/helpers.php:644
+msgid "Finnish"
+msgstr ""
+
+#: inc/csf/options.wp_mail.php:160
+msgid "Firewall"
+msgstr ""
+
+#: inc/csf/options.video_player.php:71
+msgid "First item on player navigation"
+msgstr ""
+
+#: author.php:312 pages/sections/account.php:354
+msgid "First Name"
+msgstr ""
+
+#: inc/csf/options.video_player.php:297
+msgid "First on list"
+msgstr ""
+
+#: inc/csf/options.video_player.php:72
+msgid "First real video on the player"
+msgstr ""
+
+#: inc/core/omgdb/classes/metaboxes.php:319
+msgid "Firt air date"
+msgstr ""
+
+#: inc/csf/options.customize.php:109 inc/csf/options.customize.php:124
+#: inc/widgets/content_widget_tags.php:65
+msgid "Fixed"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:151
+msgid "Fixed width"
+msgstr ""
+
+#: inc/widgets/content_widget_tags.php:63
+msgid "Font Size"
+msgstr ""
+
+#: inc/csf/options.customize.php:173
+msgid "Footer"
+msgstr ""
+
+#: inc/zeta_init.php:137
+msgid "Footer - column 1"
+msgstr ""
+
+#: inc/zeta_init.php:138
+msgid "Footer - column 2"
+msgstr ""
+
+#: inc/zeta_init.php:139
+msgid "Footer - column 3"
+msgstr ""
+
+#: inc/parts/admin/ads_tool.php:23
+msgid "Footer code integration"
+msgstr ""
+
+#: inc/csf/options.customize.php:183
+msgid "Footer copyright"
+msgstr ""
+
+#: inc/csf/options.customize.php:248 inc/csf/options.customize.php:255
+#: inc/csf/options.customize.php:262
+msgid "Footer menu"
+msgstr ""
+
+#: inc/csf/options.customize.php:168
+msgid "Footer settings"
+msgstr ""
+
+#: inc/csf/options.customize.php:196
+msgid "Footer text"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_general.php:2
+#: inc/core/omgdb/tpl/form_setting_requests.php:2
+msgid ""
+"For this application to function correctly add the required API credentials"
+msgstr ""
+
+#: inc/zeta_player.php:68 inc/core/omgdb/classes/helpers.php:645
+msgid "French"
+msgstr ""
+
+#: inc/csf/options.comments.php:91
+msgid "French (Canada)"
+msgstr ""
+
+#: inc/csf/options.comments.php:92
+msgid "French (France)"
+msgstr ""
+
+#: inc/parts/modal_report.php:35 inc/core/omgdb/classes/helpers.php:51
+msgid "Frequent rebuffering, playback won't start, or other problem"
+msgstr ""
+"Repetición de almacenamiento en búfer, la reproducción no empieza u otro "
+"problema"
+
+#: inc/csf/options.comments.php:93
+msgid "Frisian"
+msgstr ""
+
+#: inc/core/omgdb/classes/dashboard.php:198
+#: inc/core/omgdb/classes/inboxes.php:128
+msgid "From"
+msgstr ""
+
+#: inc/csf/options.wp_mail.php:82
+msgid "From Email Address"
+msgstr ""
+
+#: inc/csf/options.wp_mail.php:76
+msgid "From Name"
+msgstr ""
+
+#: inc/csf/options.links_module.php:48
+msgid "Front-End Links publishers"
+msgstr ""
+
+#: inc/csf/options.comments.php:88
+msgid "Fulah"
+msgstr ""
+
+#: inc/widgets/content_widget_blog_category.php:15
+msgid "Full list of blog categories"
+msgstr ""
+
+#: inc/widgets/content_widget_meta_genres.php:15
+msgid "Full list of genres"
+msgstr ""
+
+#: inc/widgets/content_widget_meta_releases.php:16
+msgid "Full list release year"
+msgstr ""
+
+#: inc/csf/options.customize.php:60
+msgid "Full Width"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:150
+msgid "Full width"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:149
+msgid "Fullscreen"
+msgstr ""
+
+#: inc/csf/options.customize.php:125
+msgid "Fullwidth"
+msgstr ""
+
+#: inc/csf/options.comments.php:95
+msgid "Galician"
+msgstr ""
+
+#: inc/csf/options.comments.php:120
+msgid "Ganda"
+msgstr ""
+
+#: author.php:272 inc/csf/options.main_settings.php:124
+#: pages/sections/account.php:314 inc/core/omgdb/tpl/admin_settings.php:4
+msgid "General"
+msgstr ""
+
+#: inc/zeta_notices.php:91
+msgid "Generate all the required pages"
+msgstr ""
+
+#: inc/parts/admin/database_tool.php:131
+msgid "Generate all the required pages."
+msgstr ""
+
+#: inc/parts/admin/database_tool.php:142
+msgid "Generate and set default widgets for all sidebars."
+msgstr ""
+
+#: inc/core/omgdb/classes/metaboxes.php:49
+#: inc/core/omgdb/classes/metaboxes.php:231
+#: inc/core/omgdb/classes/metaboxes.php:381
+#: inc/core/omgdb/classes/metaboxes.php:462
+msgid "Generate data"
+msgstr ""
+
+#: inc/core/omgdb/classes/metaboxes.php:50
+msgid "Generate data from <strong>imdb.com</strong>"
+msgstr ""
+
+#: inc/core/omgdb/classes/metaboxes.php:232
+#: inc/core/omgdb/classes/metaboxes.php:382
+#: inc/core/omgdb/classes/metaboxes.php:463
+msgid "Generate data from <strong>themoviedb.org</strong>"
+msgstr ""
+
+#: inc/core/omgdb/classes/epsemboxes.php:71
+msgid "Generate Episodes"
+msgstr ""
+
+#: inc/core/omgdb/classes/epsemboxes.php:71
+msgid "Generate new episodes"
+msgstr ""
+
+#: inc/core/omgdb/classes/epsemboxes.php:52
+msgid "Generate new seasons"
+msgstr ""
+
+#: inc/parts/admin/database_tool.php:129
+msgid "Generate Pages"
+msgstr ""
+
+#: inc/core/omgdb/classes/epsemboxes.php:52
+msgid "Generate Seasons"
+msgstr ""
+
+#: inc/parts/admin/database_tool.php:140
+msgid "Generate Widgets"
+msgstr ""
+
+#: inc/includes/slugs.php:31 inc/widgets/content_widget_home.php:96
+#: inc/widgets/content_widget_home.php:111
+msgid "Genre"
+msgstr "Género "
+
+#: inc/csf/options.main_slider.php:55
+msgid "Genre ID"
+msgstr ""
+
+#: inc/widgets/widgets.php:16
+msgid "Genre Modules [Homepage]"
+msgstr ""
+
+#: inc/widgets/content_widget_meta_genres.php:52
+#: inc/widgets/default/widget_archive.php:15
+#: inc/core/omgdb/classes/taxonomies.php:43
+msgid "Genres"
+msgstr "Géneros "
+
+#: inc/csf/options.homepage.php:90 inc/csf/options.homepage.php:110
+msgid "Genres Widget"
+msgstr ""
+
+#: inc/csf/options.comments.php:112
+msgid "Georgian"
+msgstr ""
+
+#: inc/zeta_player.php:69 inc/csf/options.comments.php:70
+#: inc/core/omgdb/classes/helpers.php:646
+msgid "German"
+msgstr ""
+
+#: inc/core/omgdb/tpl/admin_settings.php:23
+msgid "Get API Key (v3 auth) for Themoviedb"
+msgstr ""
+
+#: inc/core/omgdb/tpl/episodes_generator.php:2
+#: inc/core/omgdb/tpl/seasons_generator.php:2
+msgid "Get data"
+msgstr "Obtener datos"
+
+#: inc/core/omgdb/classes/epsemboxes.php:154
+#: inc/core/omgdb/classes/tables.php:175
+msgid "Get episodes"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:238
+msgid "Get Google reCAPTCHA"
+msgstr ""
+
+#: inc/core/omgdb/classes/tables.php:106
+msgid "Get seasons"
+msgstr ""
+
+#: inc/zeta_links.php:594
+msgid "Get Torrent"
+msgstr ""
+
+#: archive-requests.php:21
+msgid "Go back"
+msgstr ""
+
+#: inc/parts/modules/home_search.php:26
+msgid "Go to Homepage"
+msgstr "Ir al inicio"
+
+#: inc/includes/rating/content.php:20
+msgid "Good"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:68
+msgid "Google Analytics"
+msgstr ""
+
+#: inc/zeta_init.php:647
+msgid "Google Drive"
+msgstr ""
+
+#: inc/zeta_auth.php:113 inc/core/omgdb/classes/inboxes.php:163
+msgid "Google reCAPTCHA Error"
+msgstr ""
+
+#: inc/csf/options.more.php:51
+msgid "Google Search Console"
+msgstr ""
+
+#: inc/csf/options.avatars.php:20
+msgid "Gravatar"
+msgstr ""
+
+#: inc/csf/options.comments.php:71 inc/core/omgdb/classes/helpers.php:647
+msgid "Greek"
+msgstr ""
+
+#: inc/csf/options.module_episodes.php:26
+#: inc/csf/options.module_featured.php:51 inc/csf/options.module_movies.php:26
+#: inc/csf/options.module_seasons.php:26 inc/csf/options.module_tvshows.php:32
+#: inc/widgets/content_widget_home.php:126
+#: inc/widgets/content_widget_home_years.php:125
+msgid "Grid"
+msgstr ""
+
+#: inc/csf/options.module_episodes.php:45
+#: inc/csf/options.module_featured.php:70 inc/csf/options.module_movies.php:45
+#: inc/csf/options.module_seasons.php:45 inc/csf/options.module_tvshows.php:51
+msgid "Grid Items"
+msgstr ""
+
+#: inc/csf/options.comments.php:96
+msgid "Guarani"
+msgstr ""
+
+#: inc/core/omgdb/classes/dashboard.php:148
+msgid "Guest"
+msgstr ""
+
+#: inc/csf/options.comments.php:97
+msgid "Gujarati"
+msgstr ""
+
+#: inc/parts/modal_report.php:25 inc/core/omgdb/classes/helpers.php:37
+msgid "Hard to hear, not matched with video, or missing in some parts"
+msgstr ""
+"Difícil de escuchar, no va con la imagen del video, el sonido se pierde en "
+"algunas partes"
+
+#: inc/csf/options.comments.php:99
+msgid "Hausa"
+msgstr ""
+
+#: pages/contact.php:9
+msgid ""
+"Have something to notify our support team, fill the form and let's get it "
+"started."
+msgstr ""
+
+#: inc/csf/options.video_player.php:314
+msgid "HD Quality"
+msgstr "Calidad HD"
+
+#: inc/zeta_player.php:324 inc/csf/options.video_player.php:289
+msgid "HD Server"
+msgstr "Servidor HD"
+
+#: inc/parts/admin/ads_tool.php:19
+msgid "Header code integration"
+msgstr ""
+
+#: inc/csf/options.comments.php:100 inc/core/omgdb/classes/helpers.php:648
+msgid "Hebrew"
+msgstr ""
+
+#: inc/csf/options.wp_mail.php:30
+msgid "Hello {username}, Thank you for registering at {sitename}"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_advanced.php:11
+msgid "Help extend the execution time"
+msgstr ""
+
+#: inc/zeta_notices.php:59
+msgid "here"
+msgstr ""
+
+#: inc/csf/options.homepage.php:43
+msgid "Hide Header"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:160
+msgid "Hide vote count"
+msgstr ""
+
+#: inc/zeta_player.php:71 inc/csf/options.comments.php:101
+msgid "Hindi"
+msgstr ""
+
+#: inc/core/omgdb/classes/helpers.php:692
+msgid "History"
+msgstr ""
+
+#: inc/zeta_init.php:1541 inc/csf/options.customize.php:79
+msgid "Home"
+msgstr "Inicio"
+
+#: inc/zeta_database.php:203 inc/csf/options.homepage.php:10
+#: inc/csf/options.main_settings.php:62 inc/parts/admin/ads_tool.php:9
+msgid "Homepage"
+msgstr "Página de inicio"
+
+#: inc/parts/admin/ads_tool.php:29
+msgid "Homepage > Ad Block #1 [Desktop]"
+msgstr ""
+
+#: inc/parts/admin/ads_tool.php:31
+msgid "Homepage > Ad Block #1 [Mobile]"
+msgstr ""
+
+#: inc/parts/admin/ads_tool.php:34
+msgid "Homepage > Ad Block #2 [Desktop]"
+msgstr ""
+
+#: inc/parts/admin/ads_tool.php:36
+msgid "Homepage > Ad Block #2 [Mobile]"
+msgstr ""
+
+#: inc/parts/admin/ads_tool.php:39
+msgid "Homepage > Ad Block #3 [Desktop]"
+msgstr ""
+
+#: inc/parts/admin/ads_tool.php:41
+msgid "Homepage > Ad Block #3 [Mobile]"
+msgstr ""
+
+#: inc/csf/options.homepage.php:23
+msgid "Homepage Live Search"
+msgstr ""
+
+#: inc/csf/options.module_episodes.php:84 inc/csf/options.posters.php:72
+#: inc/csf/options.posters.php:147 inc/csf/options.posters.php:192
+msgid "Horizontal"
+msgstr ""
+
+#: inc/widgets/content_widget_random.php:92
+#: inc/widgets/content_widget_related.php:124
+msgid "Horizontal Poster"
+msgstr ""
+
+#: inc/core/omgdb/classes/helpers.php:693
+msgid "Horror"
+msgstr ""
+
+#: inc/core/omgdb/classes/enqueues.php:85
+msgid "Hour"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:255
+msgid "Hourly"
+msgstr ""
+
+#: inc/core/omgdb/classes/enqueues.php:86
+msgid "Hours"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:163
+msgid "Hover Pause"
+msgstr ""
+
+#: inc/csf/options.posters.php:31
+msgid "Hover Play Icon"
+msgstr ""
+
+#: inc/includes/rating/init.php:278
+msgid "HTTP/1.1 400 ID is empty"
+msgstr ""
+
+#: inc/includes/rating/init.php:275
+msgid "HTTP/1.1 400 Nonce is empty and/or invalid"
+msgstr ""
+
+#. Author URI of the theme
+msgid "https://zetathemes.com/"
+msgstr ""
+
+#. URI of the theme
+msgid "https://zetathemes.com/items/zetaflix/"
+msgstr ""
+
+#: inc/csf/options.comments.php:103 inc/core/omgdb/classes/helpers.php:649
+msgid "Hungarian"
+msgstr ""
+
+#: inc/core/omgdb/classes/metaboxes.php:397
+msgid "I generated episodes or add manually"
+msgstr ""
+
+#: inc/core/omgdb/classes/metaboxes.php:241
+msgid "I have generated seasons or I will manually"
+msgstr ""
+
+#: inc/zeta_collection.php:238 inc/zeta_scripts.php:844
+msgid "I saw it"
+msgstr ""
+
+#: inc/csf/options.comments.php:107 inc/core/omgdb/classes/helpers.php:650
+msgid "Icelandic"
+msgstr ""
+
+#: inc/zeta_player.php:118
+msgid "ID or URL Google Drive"
+msgstr ""
+
+#: inc/core/omgdb/classes/metaboxes.php:160
+#: inc/core/omgdb/classes/tables.php:141
+msgid "ID TMDb"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:142
+msgid ""
+"If Full Width is enabled in customized settings, only fullscreen layout will "
+"be used for the slider."
+msgstr ""
+
+#: inc/csf/options.video_player.php:88
+msgid ""
+"If there is no <strong>trailer video</strong> available, \"First item on "
+"player navigation\" will be selected."
+msgstr ""
+
+#: inc/csf/options.video_player.php:81
+msgid ""
+"If there is no <strong>video</strong> available, \"First item on player "
+"navigation\" will be selected."
+msgstr ""
+
+#: inc/csf/options.video_player.php:119 inc/csf/options.watch_settings.php:153
+msgid ""
+"If you have important traffic it would be advisable not to activate this "
+"function, if it is activated we recommend deactivating the Auto Load"
+msgstr ""
+
+#: inc/csf/options.comments.php:106
+msgid "Igbo"
+msgstr ""
+
+#: inc/csf/options.avatars.php:16
+msgid "Image Source"
+msgstr ""
+
+#: inc/core/omgdb/classes/metaboxes.php:87
+#: inc/core/omgdb/classes/metaboxes.php:275
+msgid "Images and trailer"
+msgstr ""
+
+#: inc/zeta_ajax.php:47 inc/parts/item_widget_popular.php:28
+#: inc/parts/modules/main-slider.php:109
+msgid "IMDb"
+msgstr ""
+
+#: inc/core/omgdb/classes/tables.php:76
+msgid "IMDb ID"
+msgstr ""
+
+#: inc/csf/options.module_trending.php:38
+msgid "Imdb Rating"
+msgstr ""
+
+#: inc/core/omgdb/classes/metaboxes.php:121
+msgid "IMDb.com data"
+msgstr ""
+
+#: inc/parts/single/movies.php:83
+msgid "IMDb:"
+msgstr ""
+
+#: inc/core/omgdb/classes/enqueues.php:63
+#: inc/core/omgdb/tpl/import_movies.php:7
+#: inc/core/omgdb/tpl/import_seaepis.php:18
+#: inc/core/omgdb/tpl/import_tvshows.php:9
+msgid "Import"
+msgstr ""
+
+#: inc/core/omgdb/classes/requests.php:149
+msgid "Import content"
+msgstr ""
+
+#: inc/core/omgdb/classes/requests.php:147
+msgid "Import content and remove request"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_featimg.php:8
+msgid "Import Image"
+msgstr ""
+
+#: inc/core/omgdb/classes/enqueues.php:76
+#: inc/core/omgdb/classes/importers.php:314
+#: inc/core/omgdb/classes/importers.php:596
+msgid "Imported"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_advanced.php:44
+msgid "Importers Post Status"
+msgstr ""
+
+#: inc/core/omgdb/classes/requests.php:260
+msgid "in"
+msgstr ""
+
+#: inc/core/omgdb/classes/updater.php:247
+msgid "Incomplete data"
+msgstr ""
+
+#: inc/zeta_player.php:70 inc/csf/options.comments.php:105
+#: inc/core/omgdb/classes/helpers.php:651
+msgid "Indonesian"
+msgstr ""
+
+#: inc/csf/options.cookies.php:100
+msgid "infinity"
+msgstr ""
+
+#: inc/csf/options.posters.php:54
+msgid "Info Position"
+msgstr ""
+
+#: inc/csf/options.watch_settings.php:72 inc/csf/options.watch_settings.php:83
+msgid "Inherit"
+msgstr ""
+
+#: inc/csf/options.module_episodes.php:95 inc/csf/options.posters.php:224
+#: inc/csf/options.watch_settings.php:218
+msgid "Inherit from Season"
+msgstr ""
+
+#: inc/csf/options.module_episodes.php:94 inc/csf/options.module_seasons.php:83
+#: inc/csf/options.posters.php:178 inc/csf/options.posters.php:223
+#: inc/csf/options.watch_settings.php:176
+#: inc/csf/options.watch_settings.php:188
+#: inc/csf/options.watch_settings.php:205
+#: inc/csf/options.watch_settings.php:217
+msgid "Inherit from TV Show"
+msgstr ""
+
+#: inc/csf/options.customize.php:121
+msgid "Input Style"
+msgstr ""
+
+#: inc/widgets/content_widget_social.php:95
+msgid "Insert the URLs to your social networks"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:69
+msgid "Insert tracking code to use this function"
+msgstr ""
+
+#: inc/csf/options.comments.php:40
+msgid "Insert you Facebook app ID"
+msgstr ""
+
+#: inc/csf/options.customize.php:216
+msgid "Instagram"
+msgstr ""
+
+#: inc/core/omgdb/classes/requests.php:310
+msgid "Insuffience data provided, reload the page and try again"
+msgstr ""
+
+#: inc/zeta_notices.php:59
+msgid ""
+"Invalid license, it is possible that some of the options may not work "
+"correctly"
+msgstr ""
+
+#: inc/zeta_links.php:501
+msgid "Invalid verification"
+msgstr ""
+
+#: inc/core/omgdb/classes/dashboard.php:166
+#: inc/core/omgdb/classes/dashboard.php:203
+#: inc/core/omgdb/classes/inboxes.php:131
+#: inc/core/omgdb/classes/inboxes.php:254
+msgid "IP Address"
+msgstr ""
+
+#: inc/csf/options.wp_mail.php:210 inc/csf/options.wp_mail.php:223
+msgid "IP adress"
+msgstr ""
+
+#: inc/csf/options.comments.php:94
+msgid "Irish"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:250
+msgid "It is important to clean expired cache at least once a day"
+msgstr ""
+
+#: inc/zeta_player.php:72 inc/csf/options.comments.php:108
+#: inc/core/omgdb/classes/helpers.php:652
+msgid "Italian"
+msgstr ""
+
+#: inc/widgets/content_widget_popular.php:144
+msgid "Items"
+msgstr ""
+
+#: inc/csf/options.module_trending.php:70
+msgid "Items Number"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:68 inc/csf/options.top_imdb.php:56
+#: inc/widgets/content_widget.php:101
+#: inc/widgets/content_widget_blog_recent.php:97
+#: inc/widgets/content_widget_blog_related.php:117
+#: inc/widgets/content_widget_home.php:119
+#: inc/widgets/content_widget_home_years.php:118
+#: inc/widgets/content_widget_random.php:97
+#: inc/widgets/content_widget_related.php:129
+msgid "Items number"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:78
+msgid "Items per page"
+msgstr ""
+
+#: inc/zeta_player.php:73 inc/csf/options.comments.php:109
+msgid "Japanese"
+msgstr ""
+
+#: inc/csf/options.comments.php:110
+msgid "Japanese (Kansai)"
+msgstr ""
+
+#: inc/csf/options.comments.php:111
+msgid "Javanese"
+msgstr ""
+
+#: author.php:92 pages/sections/account.php:99
+msgid "Joined Date"
+msgstr ""
+
+#: inc/zeta_database.php:312
+msgid "Just now"
+msgstr ""
+
+#: inc/zeta_database.php:198
+msgid "JW Player"
+msgstr ""
+
+#: inc/csf/options.video_player.php:174
+msgid "JW Player 7"
+msgstr ""
+
+#: inc/csf/options.video_player.php:190
+msgid "JW Player 7 (Self-Hosted)"
+msgstr ""
+
+#: inc/csf/options.video_player.php:173
+msgid "JW Player 8"
+msgstr ""
+
+#: inc/csf/options.video_player.php:198
+msgid "JW Player 8 (Self-Hosted)"
+msgstr ""
+
+#: inc/csf/options.video_player.php:206
+msgid "JW Player About text in right click"
+msgstr ""
+
+#: inc/csf/options.comments.php:115
+msgid "Kannada"
+msgstr ""
+
+#: inc/csf/options.comments.php:113
+msgid "Kazakh"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:28
+msgid "Keep this field activated"
+msgstr ""
+
+#: inc/core/omgdb/classes/taxonomies.php:298
+msgid "Keyword"
+msgstr "Palabra clave"
+
+#: inc/core/omgdb/classes/taxonomies.php:297
+#: inc/core/omgdb/classes/taxonomies.php:299
+msgid "Keywords"
+msgstr "Palabras clave"
+
+#: inc/csf/options.comments.php:114
+msgid "Khmer"
+msgstr ""
+
+#: inc/core/omgdb/classes/helpers.php:724
+msgid "Kids"
+msgstr ""
+
+#: inc/csf/options.comments.php:152
+msgid "Kinyarwanda"
+msgstr ""
+
+#: inc/csf/options.comments.php:173
+msgid "Klingon"
+msgstr ""
+
+#: inc/zeta_player.php:74 inc/csf/options.comments.php:116
+#: inc/core/omgdb/classes/helpers.php:653
+msgid "Korean"
+msgstr ""
+
+#: inc/csf/options.comments.php:117
+msgid "Kurdish (Kurmanji)"
+msgstr ""
+
+#: inc/csf/options.comments.php:118
+msgid "Kyrgyz"
+msgstr ""
+
+#: inc/parts/modal_report.php:14 inc/core/omgdb/classes/helpers.php:22
+msgid "Labeling problem"
+msgstr "Problema de etiquetado"
+
+#: author.php:173 inc/zeta_links.php:572 inc/zeta_links.php:722
+#: inc/csf/options.links_module.php:80 inc/parts/links_editor.php:46
+#: inc/parts/links_editor_type.php:39 inc/parts/player_editor.php:10
+#: pages/sections/account.php:213 inc/parts/single/links.php:54
+#: inc/parts/single/links.php:78 inc/core/omgdb/classes/taxonomies.php:280
+msgid "Language"
+msgstr "Idioma"
+
+#: inc/parts/links_editor_single.php:22
+msgid "Language:"
+msgstr "Idioma:"
+
+#: inc/csf/options.comments.php:123
+msgid "Lao"
+msgstr ""
+
+#: inc/core/omgdb/classes/metaboxes.php:324
+msgid "Last air date"
+msgstr ""
+
+#: inc/widgets/content_widget_home.php:134
+#: inc/widgets/content_widget_home_years.php:133
+msgid "Last Modified"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:99 inc/csf/options.module_episodes.php:63
+#: inc/csf/options.module_featured.php:88 inc/csf/options.module_movies.php:63
+#: inc/csf/options.module_seasons.php:63 inc/csf/options.module_tvshows.php:69
+msgid "Last modified"
+msgstr ""
+
+#: inc/csf/options.module_trending.php:46 inc/csf/options.top_imdb.php:34
+msgid "Last months"
+msgstr ""
+
+#: author.php:316 pages/sections/account.php:358
+msgid "Last Name"
+msgstr ""
+
+#: pages/sections/register-form.php:20
+msgid "Last name"
+msgstr ""
+
+#: inc/csf/options.video_player.php:298
+msgid "Last on list"
+msgstr ""
+
+#: inc/csf/options.comments.php:119
+msgid "Latin"
+msgstr ""
+
+#: inc/csf/options.comments.php:125
+msgid "Latvian"
+msgstr ""
+
+#: inc/widgets/content_widget.php:84
+msgid "Layout style"
+msgstr ""
+
+#: inc/csf/options.cookies.php:28
+msgid "Learn more about cookies."
+msgstr ""
+
+#: inc/csf/options.comments.php:87
+msgid "Leet Speak"
+msgstr ""
+
+#: inc/csf/options.customize.php:98
+msgid "Left"
+msgstr ""
+
+#: inc/core/omgdb/classes/helpers.php:654
+msgid "Letzeburgesch"
+msgstr ""
+
+#: inc/core/zetathemes/class.php:129
+msgid "License"
+msgstr ""
+
+#: inc/core/zetathemes/init.php:43
+msgid "license"
+msgstr ""
+
+#: inc/core/zetathemes/init.php:46
+msgid "License Action"
+msgstr ""
+
+#: inc/core/zetathemes/class.php:138
+msgid "License activated, thanks."
+msgstr ""
+
+#: inc/core/zetathemes/init.php:58
+msgid "License is inactive."
+msgstr ""
+
+#: inc/csf/options.video_player.php:189 inc/csf/options.video_player.php:197
+#: inc/core/zetathemes/init.php:45
+msgid "License Key"
+msgstr ""
+
+#: inc/core/zetathemes/init.php:55
+#, php-format
+msgid "License key expired %s."
+msgstr ""
+
+#: inc/core/zetathemes/init.php:56
+msgid "License key has expired."
+msgstr ""
+
+#: inc/core/zetathemes/init.php:52
+msgid "License key is active"
+msgstr ""
+
+#: inc/core/zetathemes/init.php:59
+msgid "License key is disabled."
+msgstr ""
+
+#: inc/core/zetathemes/init.php:57
+msgid "License keys do not match."
+msgstr ""
+
+#: inc/core/zetathemes/init.php:49 inc/core/zetathemes/init.php:61
+msgid "License status is unknown."
+msgstr ""
+
+#: inc/csf/options.comments.php:207
+msgid "Light color"
+msgstr ""
+
+#: inc/csf/options.comments.php:121
+msgid "Limburgish"
+msgstr ""
+
+#: inc/csf/options.comments.php:122
+msgid "Lingala"
+msgstr ""
+
+#: inc/csf/options.cookies.php:122
+msgid "Link color"
+msgstr ""
+
+#: inc/zeta_ajax.php:372
+msgid "Link disabled"
+msgstr ""
+
+#: inc/zeta_ajax.php:366
+msgid "Link enabled"
+msgstr ""
+
+#: inc/csf/options.cookies.php:128
+msgid "Link hover color"
+msgstr ""
+
+#: inc/zeta_ajax.php:377
+msgid "Link moved to trash"
+msgstr ""
+
+#: author.php:130 inc/zeta_init.php:1585 inc/zeta_links.php:98
+#: inc/zeta_links.php:99 inc/zeta_links.php:101 inc/zeta_links.php:102
+#: inc/zeta_links.php:111 inc/zeta_links.php:382 inc/zeta_links.php:383
+#: inc/zeta_links.php:384 inc/zeta_links.php:385 inc/zeta_links.php:386
+#: inc/includes/slugs.php:30 pages/sections/account.php:159
+#: inc/parts/single/links.php:16
+msgid "Links"
+msgstr "Enlaces"
+
+#: inc/zeta_links.php:100
+#, php-format
+msgid "Links %%PENDING_COUNT_LINK%%"
+msgstr ""
+
+#: inc/parts/admin/ads_tool.php:89
+msgid "Links > Ad Block - Bottom [Desktop]"
+msgstr ""
+
+#: inc/parts/admin/ads_tool.php:91
+msgid "Links > Ad Block - Bottom [Mobile]"
+msgstr ""
+
+#: inc/parts/admin/ads_tool.php:83
+msgid "Links > Ad Block - Top [Desktop]"
+msgstr ""
+
+#: inc/parts/admin/ads_tool.php:85
+msgid "Links > Ad Block - Top [Mobile]"
+msgstr ""
+
+#: inc/zeta_links.php:616
+msgid "Links are only visible to registered users."
+msgstr ""
+
+#: inc/csf/options.links_module.php:91
+msgid "Links Editor"
+msgstr ""
+
+#: inc/zeta_links.php:112
+msgid "Links manage"
+msgstr ""
+
+#: inc/csf/options.links_module.php:8
+msgid "Links Module"
+msgstr ""
+
+#: inc/csf/options.links_module.php:22
+msgid "Links Notice"
+msgstr ""
+
+#: inc/parts/admin/ads_tool.php:13
+msgid "Links redirection"
+msgstr ""
+
+#: inc/zeta_scripts.php:866
+msgid "Links Shared"
+msgstr ""
+
+#: author.php:128 pages/sections/account.php:157
+msgid "List"
+msgstr ""
+
+#: inc/csf/options.comments.php:124 inc/core/omgdb/classes/helpers.php:655
+msgid "Lithuanian"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:131
+msgid "Live search enable"
+msgstr ""
+
+#: inc/csf/options.watch_settings.php:110
+msgid "Load episodes on same page"
+msgstr ""
+
+#: inc/csf/options.video_player.php:34
+msgid "Load first actual video on the list"
+msgstr ""
+
+#: inc/csf/options.video_player.php:33
+msgid "Load first item on the list"
+msgstr ""
+
+#: inc/core/omgdb/classes/enqueues.php:62 inc/core/omgdb/tpl/admin_app.php:148
+msgid "Load More"
+msgstr ""
+
+#: author.php:145 author.php:155 author.php:155 author.php:191 author.php:191
+#: author.php:214 author.php:214 pages/sections/account.php:178
+#: pages/sections/account.php:178 pages/sections/account.php:193
+#: pages/sections/account.php:193 pages/sections/account.php:231
+#: pages/sections/account.php:231 pages/sections/account.php:254
+#: pages/sections/account.php:254 inc/core/omgdb/tpl/dashboard_widget.php:24
+#: inc/core/omgdb/tpl/dashboard_widget.php:42
+msgid "Load more"
+msgstr ""
+
+#: inc/csf/options.video_player.php:48
+msgid "Load the first element of video player with the page"
+msgstr ""
+
+#: inc/csf/options.watch_settings.php:120
+msgid "Load the first video available of the loaded episode"
+msgstr ""
+
+#: inc/core/omgdb/tpl/admin_app.php:138
+#, php-format
+msgid "Loaded pages %s"
+msgstr ""
+
+#: inc/zeta_scripts.php:894
+msgid "Loading player.."
+msgstr "Cargando reproductor.."
+
+#: inc/zeta_scripts.php:828 inc/core/omgdb/classes/enqueues.php:61
+#: inc/core/omgdb/tpl/import_seaepis.php:20
+msgid "Loading.."
+msgstr "Cargando.."
+
+#: author.php:145 author.php:155 author.php:191 author.php:214
+#: inc/zeta_scripts.php:984 pages/sections/account.php:178
+#: pages/sections/account.php:193 pages/sections/account.php:231
+#: pages/sections/account.php:254 pages/sections/zt_foot.php:7
+msgid "Loading..."
+msgstr "Cargando..."
+
+#: inc/core/omgdb/classes/enqueues.php:75
+msgid "Log cleaned"
+msgstr ""
+
+#: inc/zeta_init.php:1411 inc/parts/login_form.php:8 inc/parts/login_form.php:8
+#: pages/sections/login-form.php:15 pages/sections/login.php:9
+msgid "Log in"
+msgstr "Acceder"
+
+#: inc/csf/options.wp_mail.php:121
+msgid "Logged-in users only"
+msgstr ""
+
+#: inc/csf/options.customize.php:163
+msgid "Login / Register / WP-Admin"
+msgstr ""
+
+#: pages/sections/register-form.php:26
+msgid "Login here"
+msgstr "Acceder aquí"
+
+#: inc/csf/options.customize.php:189
+msgid "Logo footer"
+msgstr ""
+
+#: inc/csf/options.customize.php:145
+msgid "Logo header"
+msgstr ""
+
+#: inc/csf/options.video_player.php:213
+msgid "Logo player"
+msgstr ""
+
+#: inc/csf/options.video_player.php:220
+msgid "Logo position"
+msgstr ""
+
+#: inc/zeta_init.php:1588
+msgid "Logout"
+msgstr "Cerrar sesión "
+
+#: inc/core/omgdb/classes/inboxes.php:157
+#: inc/core/omgdb/classes/inboxes.php:277
+msgid "Logs limit exceeded, please try again later."
+msgstr ""
+
+#: inc/csf/options.comments.php:128
+msgid "Macedonian"
+msgstr ""
+
+#: inc/core/omgdb/classes/metaboxes.php:98
+#: inc/core/omgdb/classes/metaboxes.php:286
+#: inc/core/omgdb/classes/metaboxes.php:414
+#: inc/core/omgdb/classes/metaboxes.php:490
+msgid "Main Backdrop"
+msgstr ""
+
+#: inc/csf/options.video_player.php:182
+msgid "Main color"
+msgstr ""
+
+#: inc/csf/options.more.php:33
+msgid "Main keywords"
+msgstr ""
+
+#: inc/csf/options.homepage.php:29
+msgid "Main Page"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_general.php:29
+msgid "Main Settings"
+msgstr "Ajustes de Importación"
+
+#: inc/csf/options.main_settings.php:20
+msgid "Main settings"
+msgstr ""
+
+#: inc/csf/options.homepage.php:107 inc/csf/options.main_slider.php:10
+#: inc/core/omgdb/classes/metaboxes.php:64
+#: inc/core/omgdb/classes/metaboxes.php:69
+#: inc/core/omgdb/classes/metaboxes.php:252
+#: inc/core/omgdb/classes/metaboxes.php:257
+msgid "Main Slider"
+msgstr ""
+
+#: pages/letter.php:9 pages/search.php:63
+msgid "Make sure all words are spelled correctly."
+msgstr ""
+
+#: inc/csf/options.comments.php:126
+msgid "Malagasy"
+msgstr ""
+
+#: inc/csf/options.comments.php:132
+msgid "Malay"
+msgstr ""
+
+#: inc/csf/options.comments.php:129
+msgid "Malayalam"
+msgstr ""
+
+#: inc/csf/options.comments.php:133
+msgid "Maltese"
+msgstr ""
+
+#: author.php:178 author.php:205 inc/zeta_links.php:578
+#: inc/parts/links_editor.php:52 pages/sections/account.php:218
+#: pages/sections/account.php:245
+msgid "Manage"
+msgstr ""
+
+#: inc/csf/options.more.php:85
+msgid "Manage integration codes and ads"
+msgstr ""
+
+#: inc/zeta_scripts.php:868
+msgid "Manage pending links"
+msgstr ""
+
+#: inc/core/omgdb/classes/helpers.php:656
+msgid "Mandarin"
+msgstr ""
+
+#: inc/csf/options.comments.php:127
+msgid "Maori"
+msgstr ""
+
+#: inc/csf/options.comments.php:131
+msgid "Marathi"
+msgstr ""
+
+#: inc/zeta_collection.php:92 inc/zeta_init.php:1819 inc/zeta_scripts.php:834
+msgid "Mark as Seen"
+msgstr ""
+
+#: inc/csf/options.links_module.php:63
+msgid "Mark the roles of users who can post links without being moderated"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_requests.php:33
+msgid "Mark user roles that do not require content moderation"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_general.php:58
+msgid "Massively import safely"
+msgstr ""
+
+#: inc/zeta_init.php:135
+msgid "Menu footer"
+msgstr ""
+
+#: inc/zeta_init.php:134
+msgid "Menu main header"
+msgstr ""
+
+#: inc/csf/options.wp_mail.php:29
+msgid "Message"
+msgstr ""
+
+#: inc/csf/options.more.php:40
+msgid "Meta description"
+msgstr ""
+
+#: inc/csf/options.posters.php:89 inc/csf/options.posters.php:164
+#: inc/csf/options.posters.php:209
+msgid "Meta Source"
+msgstr ""
+
+#: inc/core/omgdb/tpl/admin_app.php:42 inc/core/omgdb/tpl/admin_settings.php:7
+msgid "Meta Updater"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_updater.php:1
+msgid "Metadata Updater"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_updater.php:7
+msgid "Method"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:169
+msgid "Methods for counting views in content"
+msgstr ""
+
+#: inc/zeta_ajax.php:56 inc/zeta_ajax.php:451 inc/zeta_ajax.php:451
+#: inc/parts/item_widget_blog_recent.php:52
+#: inc/parts/item_widget_popular.php:37 inc/parts/single/episodes.php:121
+#: inc/parts/single/movies.php:88 inc/parts/single/seasons.php:111
+#: inc/parts/single/tvshows.php:90
+msgid "min"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:135
+msgid "Minify HTML"
+msgstr ""
+
+#: inc/csf/options.module_trending.php:58 inc/csf/options.top_imdb.php:45
+msgid "Minimum votes"
+msgstr ""
+
+#: inc/core/omgdb/classes/enqueues.php:83
+msgid "Minute"
+msgstr ""
+
+#: inc/core/omgdb/classes/enqueues.php:84
+msgid "Minutes"
+msgstr ""
+
+#: inc/parts/modal_report.php:30 inc/core/omgdb/classes/helpers.php:44
+msgid ""
+"Missing, hard to read, not matched with sound, misspellings, or poor "
+"translations"
+msgstr ""
+"Faltan, son difíciles de leer, no van con el sonido, tienen faltas de "
+"ortografía o malas traducciones"
+
+#: inc/csf/options.customize.php:184
+msgid "Modify or remove copyright text"
+msgstr ""
+
+#: pages/account.php:23
+msgid "Module disabled"
+msgstr ""
+
+#: inc/csf/options.module_episodes.php:15
+#: inc/csf/options.module_featured.php:15 inc/csf/options.module_movies.php:15
+#: inc/csf/options.module_seasons.php:15 inc/csf/options.module_trending.php:15
+#: inc/csf/options.module_tvshows.php:15 inc/csf/options.top_imdb.php:15
+msgid "Module Title"
+msgstr ""
+
+#: inc/csf/options.homepage.php:104
+msgid "Module Transients"
+msgstr ""
+
+#: inc/csf/options.homepage.php:76
+msgid "Modules"
+msgstr ""
+
+#: inc/csf/options.homepage.php:99
+msgid "Modules disabled"
+msgstr ""
+
+#: inc/csf/options.module_featured.php:23
+msgid "Modules Display"
+msgstr ""
+
+#: inc/csf/options.homepage.php:98
+msgid "Modules enabled"
+msgstr ""
+
+#: inc/csf/options.comments.php:130
+msgid "Mongolian"
+msgstr ""
+
+#: inc/core/omgdb/classes/enqueues.php:91
+msgid "Month"
+msgstr ""
+
+#: inc/core/omgdb/classes/helpers.php:551
+msgid "Monthly"
+msgstr ""
+
+#: inc/core/omgdb/classes/enqueues.php:92
+msgid "Months"
+msgstr ""
+
+#: inc/core/omgdb/tpl/dashboard_widget.php:5
+msgid "More"
+msgstr ""
+
+#: inc/core/omgdb/classes/metaboxes.php:308
+msgid "More data"
+msgstr ""
+
+#: inc/csf/options.comments.php:233 inc/parts/comments.php:32
+msgid "more info"
+msgstr ""
+
+#: pages/search.php:30 inc/core/omgdb/classes/importers.php:313
+#: inc/core/omgdb/classes/postypes.php:32
+#: inc/core/omgdb/classes/requests.php:137
+#: inc/core/omgdb/classes/requests.php:331
+msgid "Movie"
+msgstr ""
+
+#: inc/core/omgdb/classes/updater.php:430
+msgid "movie"
+msgstr ""
+
+#: inc/core/omgdb/classes/metaboxes.php:26
+msgid "Movie Info"
+msgstr ""
+
+#: archive-movies.php:25 archive-requests.php:23 archive.php:25
+#: pages/rating.php:26 inc/csf/options.homepage.php:83
+#: inc/csf/options.homepage.php:113 inc/csf/options.module_featured.php:26
+#: inc/csf/options.module_featured.php:39 inc/csf/options.module_movies.php:8
+#: inc/csf/options.module_movies.php:16 inc/csf/options.module_trending.php:26
+#: inc/csf/options.watch_settings.php:57 inc/includes/slugs.php:26
+#: inc/widgets/content_widget.php:94 inc/widgets/content_widget_home.php:106
+#: inc/widgets/content_widget_home_years.php:105
+#: inc/widgets/content_widget_popular.php:50
+#: inc/widgets/content_widget_popular.php:139 inc/parts/modules/featured.php:69
+#: inc/parts/modules/movies.php:20 inc/parts/modules/top-imdb-page.php:85
+#: inc/parts/modules/top-imdb-page.php:106 inc/parts/single/movies.php:56
+#: inc/core/omgdb/classes/postypes.php:31
+#: inc/core/omgdb/classes/postypes.php:33
+#: inc/core/omgdb/classes/postypes.php:34
+#: inc/core/omgdb/classes/postypes.php:35
+#: inc/core/omgdb/classes/postypes.php:43 inc/core/omgdb/tpl/admin_app.php:54
+#: inc/core/omgdb/tpl/form_setting_featimg.php:39
+#: inc/core/omgdb/tpl/form_setting_titles.php:8
+#: inc/core/omgdb/tpl/form_setting_updater.php:17
+msgid "Movies"
+msgstr "Películas"
+
+#: inc/csf/options.module_trending.php:28
+msgid "Movies & TV Shows"
+msgstr ""
+
+#: inc/widgets/content_widget.php:97
+msgid "Movies and Shows"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:84 inc/csf/options.top_imdb.php:25
+#: inc/parts/modules/main-slider.php:70
+msgid "Movies and TV Shows"
+msgstr "Películas y Series de TV "
+
+#: inc/core/omgdb/tpl/form_setting_advanced.php:49
+msgid "Movies Importer"
+msgstr ""
+
+#: inc/core/omgdb/classes/postypes.php:44
+msgid "Movies manage"
+msgstr ""
+
+#: inc/widgets/content_widget_popular.php:132
+#: inc/widgets/content_widget_random.php:85
+msgid "Movies only"
+msgstr ""
+
+#: inc/csf/options.site_pages.php:75
+msgid "Multi Page"
+msgstr ""
+
+#: inc/core/omgdb/classes/helpers.php:694
+msgid "Music"
+msgstr ""
+
+#: author.php:108 inc/zeta_init.php:1583 pages/sections/account.php:117
+msgid "My List"
+msgstr "Mi Lista"
+
+#: inc/core/omgdb/classes/helpers.php:695
+#: inc/core/omgdb/classes/helpers.php:725
+msgid "Mystery"
+msgstr ""
+
+#: pages/contact.php:18 pages/contact.php:25
+#: pages/sections/register-form.php:16
+msgid "Name"
+msgstr ""
+
+#: inc/csf/options.comments.php:136
+msgid "Ndebele"
+msgstr ""
+
+#: inc/csf/options.comments.php:137
+msgid "Nepali"
+msgstr ""
+
+#: inc/includes/slugs.php:33
+msgid "Network"
+msgstr "Cadena"
+
+#: inc/core/omgdb/classes/taxonomies.php:193
+#: inc/core/omgdb/classes/taxonomies.php:194
+#: inc/core/omgdb/classes/taxonomies.php:195
+msgid "Networks"
+msgstr "Cadenas"
+
+#: inc/core/omgdb/classes/helpers.php:553
+msgid "Never"
+msgstr ""
+
+#: inc/core/omgdb/classes/inboxes.php:135
+msgid "New contact message"
+msgstr ""
+
+#: author.php:338 pages/sections/account.php:380
+msgid "New Password"
+msgstr "Nueva Contraseña"
+
+#: inc/core/omgdb/classes/inboxes.php:234
+msgid "New report registered"
+msgstr ""
+
+#: inc/core/omgdb/classes/requests.php:400
+#, php-format
+msgid "New request: %s"
+msgstr ""
+
+#: inc/core/omgdb/classes/helpers.php:726
+msgid "News"
+msgstr ""
+
+#: inc/parts/single/listas/episode_navigation.php:30
+msgid "NEXT"
+msgstr "SIGUIENTE"
+
+#: inc/parts/single/listas/episode_navigator.php:29
+msgid "Next"
+msgstr "Siguiente"
+
+#: inc/core/omgdb/classes/ajax.php:155
+msgid "No changes to save"
+msgstr ""
+
+#: inc/zeta_ajax.php:279 inc/zeta_ajax.php:308 inc/zeta_ajax.php:335
+#: inc/zeta_init.php:1339 inc/zeta_init.php:1361 inc/zeta_init.php:1381
+msgid "No content"
+msgstr ""
+
+#: archive-episodes.php:23 archive-movies.php:27 archive-seasons.php:22
+#: archive-tvshows.php:23 archive.php:27 category.php:46 search.php:25
+#: tag.php:46 taxonomy.php:25
+msgid "No Content Available"
+msgstr ""
+
+#: inc/core/omgdb/classes/enqueues.php:79
+msgid "No content available"
+msgstr ""
+
+#: inc/zeta_init.php:1315
+msgid "No content available on your list."
+msgstr ""
+
+#: inc/zeta_ajax.php:402 inc/zeta_ajax.php:470
+msgid "No data nonce"
+msgstr ""
+
+#: inc/core/omgdb/classes/filters.php:203
+msgid "No date"
+msgstr ""
+
+#: inc/parts/single/listas/seasons_episodes.php:92
+msgid "No episodes available on selected season"
+msgstr "Episodios no disponibles en la temporada seleccionada"
+
+#: inc/zeta_ajax.php:194
+msgid "No icon was selected, reload the page and try again."
+msgstr ""
+
+#: inc/zeta_links.php:639
+msgid "No link has been added yet"
+msgstr ""
+
+#: inc/zeta_ajax.php:249
+msgid "No more content to show."
+msgstr ""
+
+#: category.php:102 tag.php:102 pages/blog.php:75 inc/parts/modules/blog.php:48
+msgid "No posts to show"
+msgstr ""
+
+#: inc/zeta_ajax.php:455 inc/zeta_ajax.php:498
+#: inc/core/omgdb/classes/requests.php:257
+msgid "No results"
+msgstr ""
+
+#: inc/includes/rating/init.php:598
+msgid "No results found."
+msgstr ""
+
+#: pages/letter.php:6 pages/search.php:60
+msgid "No results to show with"
+msgstr ""
+
+#: inc/zeta_ajax.php:512 inc/zeta_player.php:780
+msgid "No video available."
+msgstr ""
+
+#: inc/csf/options.comments.php:21 inc/csf/options.site_pages.php:22
+#: inc/csf/options.site_pages.php:48
+msgid "None"
+msgstr ""
+
+#: inc/csf/options.cookies.php:66
+msgid "none"
+msgstr ""
+
+#: inc/csf/options.comments.php:155
+msgid "Northern Sami"
+msgstr ""
+
+#: inc/csf/options.comments.php:135
+msgid "Norwegian (bokmal)"
+msgstr ""
+
+#: inc/csf/options.comments.php:140
+msgid "Norwegian (nynorsk)"
+msgstr ""
+
+#: inc/zeta_init.php:1414
+msgid "Not registered yet?"
+msgstr ""
+
+#: inc/csf/options.wp_mail.php:155
+msgid "Notify new contact messages by email"
+msgstr ""
+
+#: inc/csf/options.wp_mail.php:148
+msgid "Notify new reports by email"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:69 inc/csf/options.module_episodes.php:34
+#: inc/csf/options.module_episodes.php:46
+#: inc/csf/options.module_featured.php:59
+#: inc/csf/options.module_featured.php:71 inc/csf/options.module_movies.php:34
+#: inc/csf/options.module_movies.php:46 inc/csf/options.module_seasons.php:34
+#: inc/csf/options.module_seasons.php:46 inc/csf/options.module_trending.php:71
+#: inc/csf/options.module_tvshows.php:40 inc/csf/options.module_tvshows.php:52
+#: inc/csf/options.top_imdb.php:57
+msgid "Number of items to show"
+msgstr ""
+
+#: inc/csf/options.comments.php:215
+msgid "Number of Posts"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:61
+msgid ""
+"Numeric IDs must be separated by a comma, use only numeric IDs of an "
+"existing genre"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:49
+msgid ""
+"Numeric IDs must be separated by a comma, use only numeric IDs of content "
+"that are established as Movies or TV Shows."
+msgstr ""
+
+#: inc/zeta_init.php:501 inc/zeta_init.php:539
+msgid "of"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:40
+msgid "Offline Message"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:43
+msgid "Offline mode message here"
+msgstr ""
+
+#: inc/core/omgdb/classes/adminpage.php:100
+msgid "Omegadb"
+msgstr ""
+
+#: inc/core/omgdb/classes/adminpage.php:101
+msgid "Omegadb - Settings"
+msgstr ""
+
+#: inc/core/omgdb/tpl/dashboard_widget.php:60
+msgid "Omegadb importer"
+msgstr ""
+
+#: inc/core/omgdb/tpl/dashboard_widget.php:61
+msgid "Omegadb settings"
+msgstr ""
+
+#: inc/widgets/widgets.php:18
+msgid "Only for [Zetaflix - Genre Module] widget."
+msgstr ""
+
+#: inc/widgets/widgets.php:32
+msgid "Only for [Zetaflix - Year Module] widget."
+msgstr ""
+
+#: inc/csf/options.main_slider.php:85 inc/csf/options.top_imdb.php:26
+msgid "Only Movies"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:86 inc/csf/options.top_imdb.php:27
+msgid "Only TV Shows"
+msgstr "Solamente Series de TV "
+
+#: inc/csf/options.cookies.php:71
+msgid "Opens the linked document in a new window or tab."
+msgstr ""
+
+#: inc/csf/options.cookies.php:86
+msgid "Opens the linked document in the full body of the window."
+msgstr ""
+
+#: inc/csf/options.cookies.php:81
+msgid "Opens the linked document in the parent frame."
+msgstr ""
+
+#: inc/csf/options.cookies.php:76
+msgid ""
+"Opens the linked document in the same frame as it was clicked (this is "
+"default)."
+msgstr ""
+
+#: inc/zeta_links.php:570
+msgid "Options"
+msgstr ""
+
+#: inc/core/omgdb/tpl/dashboard_widget.php:52
+msgid "or"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:106 inc/csf/options.module_episodes.php:70
+#: inc/csf/options.module_featured.php:95 inc/csf/options.module_movies.php:70
+#: inc/csf/options.module_seasons.php:70 inc/csf/options.module_tvshows.php:76
+msgid "Order"
+msgstr ""
+
+#: inc/widgets/content_widget_home.php:130
+#: inc/widgets/content_widget_home_years.php:129
+msgid "Order By"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:93 inc/csf/options.module_episodes.php:57
+#: inc/csf/options.module_featured.php:82 inc/csf/options.module_movies.php:57
+#: inc/csf/options.module_seasons.php:57 inc/csf/options.module_tvshows.php:63
+msgid "Order by"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_advanced.php:36
+msgid "Order Episodes"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:94 inc/csf/options.module_episodes.php:58
+#: inc/csf/options.module_featured.php:83 inc/csf/options.module_movies.php:58
+#: inc/csf/options.module_seasons.php:58 inc/csf/options.module_tvshows.php:64
+msgid "Order items for this module"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_advanced.php:30
+msgid "Order Seasons"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:125
+msgid "Original"
+msgstr ""
+
+#: inc/core/omgdb/classes/metaboxes.php:314
+msgid "Original Name"
+msgstr ""
+
+#: inc/core/omgdb/classes/metaboxes.php:169
+msgid "Original title"
+msgstr ""
+
+#: inc/csf/options.comments.php:142
+msgid "Oriya"
+msgstr ""
+
+#: inc/core/omgdb/classes/enqueues.php:58
+msgid "Our services are out of line, please try again later"
+msgstr ""
+
+#: inc/zeta_init.php:501 inc/zeta_init.php:539
+#: inc/core/omgdb/tpl/admin_app.php:82
+msgid "Page"
+msgstr ""
+
+#: inc/csf/options.site_pages.php:18
+msgid "Page Heading"
+msgstr ""
+
+#: inc/csf/options.video_player.php:164
+msgid "Page jwplayer"
+msgstr ""
+
+#: inc/csf/options.cookies.php:44 inc/csf/options.cookies.php:59
+msgid "Page Link"
+msgstr ""
+
+#: inc/csf/options.cookies.php:37
+msgid "Page link"
+msgstr ""
+
+#: 404.php:18
+msgid "Page not found"
+msgstr ""
+
+#: inc/csf/options.pages.php:10 inc/csf/options.site_pages.php:11
+msgid "Pages"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:111
+msgid "Pagination Range"
+msgstr ""
+
+#: inc/zeta_links.php:720 inc/parts/links_editor_type.php:5
+msgid "Parent"
+msgstr ""
+
+#: inc/csf/options.comments.php:145
+msgid "Pashto"
+msgstr ""
+
+#: author.php:273 inc/zeta_init.php:1405 inc/csf/options.wp_mail.php:99
+#: inc/parts/login_form.php:3 pages/sections/account.php:315
+#: pages/sections/login-form.php:7 pages/sections/register-form.php:11
+msgid "Password"
+msgstr "Contraseña"
+
+#: inc/core/omgdb/tpl/import_movies.php:6
+msgid "Paste URL of IMDb or TMDb"
+msgstr ""
+
+#: inc/core/omgdb/tpl/import_tvshows.php:8
+msgid "Paste URL of TMDb"
+msgstr ""
+
+#: inc/core/omgdb/tpl/admin_app.php:38
+msgid "Pause"
+msgstr ""
+
+#: pages/sections/account.php:151
+msgid "Pending"
+msgstr ""
+
+#: inc/csf/options.pages.php:65 inc/csf/options.site_pages.php:114
+msgid "Pending Links"
+msgstr ""
+
+#: inc/core/omgdb/classes/helpers.php:1017
+msgid "Pending process"
+msgstr ""
+
+#: inc/zeta_scripts.php:854
+msgid "Pending review"
+msgstr ""
+
+#: author.php:162 pages/sections/account.php:202
+msgid "Pendings"
+msgstr ""
+
+#: inc/core/omgdb/classes/inboxes.php:252
+msgid "Permalink"
+msgstr ""
+
+#: inc/core/omgdb/tpl/dashboard_widget.php:65
+msgid "Permalinks"
+msgstr ""
+
+#: inc/csf/options.comments.php:86 inc/core/omgdb/classes/helpers.php:657
+msgid "Persian"
+msgstr ""
+
+#: inc/zeta_player.php:75
+msgid "Philippines"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_advanced.php:1
+msgid "PHP Limits"
+msgstr ""
+
+#: inc/core/omgdb/classes/metaboxes.php:107
+#: inc/core/omgdb/classes/metaboxes.php:295
+#: inc/core/omgdb/classes/metaboxes.php:423
+#: inc/core/omgdb/classes/metaboxes.php:499
+msgid "Place each image url below another"
+msgstr ""
+
+#: inc/csf/options.wp_mail.php:66
+msgid "Plain text"
+msgstr ""
+
+#: inc/csf/options.video_player.php:312
+msgid "Play button"
+msgstr ""
+
+#: inc/csf/options.video_player.php:171
+msgid "Player"
+msgstr ""
+
+#: inc/csf/options.video_player.php:153
+msgid "Player size"
+msgstr ""
+
+#: inc/core/omgdb/classes/requests.php:220
+msgid "Please <a class=\"clicklogin\">sign in</a> to continue"
+msgstr "Inicie sesión para continuar"
+
+#: inc/core/zetathemes/init.php:60
+msgid "Please activate a valid license."
+msgstr ""
+
+#: inc/parts/single/zeta_links.php:74
+msgid "Please wait until time runs out."
+msgstr ""
+
+#: pages/sections/zt_foot.php:5
+msgid "please wait..."
+msgstr ""
+
+#: inc/csf/options.video_player.php:175
+msgid "Plyr.io"
+msgstr ""
+
+#: inc/zeta_player.php:78 inc/csf/options.comments.php:144
+#: inc/core/omgdb/classes/helpers.php:658
+msgid "Polish"
+msgstr ""
+
+#: inc/core/omgdb/tpl/admin_app.php:87
+msgid "Popularity asc"
+msgstr ""
+
+#: inc/core/omgdb/tpl/admin_app.php:86
+msgid "Popularity desc"
+msgstr ""
+
+#: inc/core/omgdb/classes/helpers.php:659
+msgid "Portuguese"
+msgstr ""
+
+#: inc/csf/options.comments.php:146
+msgid "Portuguese (Brazil)"
+msgstr ""
+
+#: inc/csf/options.comments.php:147
+msgid "Portuguese (Portugal)"
+msgstr ""
+
+#: inc/zeta_player.php:77
+msgid "Portuguese Brazil"
+msgstr ""
+
+#: inc/zeta_player.php:76
+msgid "Portuguese Portugal"
+msgstr ""
+
+#: inc/csf/options.video_player.php:263
+msgid "Position"
+msgstr ""
+
+#: pages/search.php:32
+msgid "Post"
+msgstr ""
+
+#: inc/zeta_comments.php:78
+msgid "Post comment"
+msgstr "Publicar comentario"
+
+#: inc/csf/options.main_slider.php:97 inc/csf/options.module_episodes.php:61
+#: inc/csf/options.module_featured.php:86 inc/csf/options.module_movies.php:61
+#: inc/csf/options.module_seasons.php:61 inc/csf/options.module_tvshows.php:67
+#: inc/widgets/content_widget_home.php:132
+#: inc/widgets/content_widget_home_years.php:131
+msgid "Post date"
+msgstr ""
+
+#: inc/csf/options.posters.php:82 inc/csf/options.posters.php:157
+#: inc/csf/options.posters.php:202
+msgid "Post Meta"
+msgstr ""
+
+#: inc/includes/metabox.php:16
+msgid "Post meta"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:89
+msgid "Post per page in blog"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:143
+msgid "Post Rating"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:98 inc/csf/options.module_episodes.php:62
+#: inc/csf/options.module_featured.php:87 inc/csf/options.module_movies.php:62
+#: inc/csf/options.module_seasons.php:62 inc/csf/options.module_tvshows.php:68
+#: inc/widgets/content_widget_home.php:133
+#: inc/widgets/content_widget_home_years.php:132
+msgid "Post title"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:80
+#: inc/core/omgdb/tpl/form_setting_updater.php:14
+msgid "Post Types"
+msgstr ""
+
+#: inc/core/omgdb/classes/metaboxes.php:92
+#: inc/core/omgdb/classes/metaboxes.php:280
+#: inc/core/omgdb/classes/metaboxes.php:408
+#: inc/core/omgdb/classes/metaboxes.php:484
+msgid "Poster"
+msgstr ""
+
+#: inc/csf/options.posters.php:64
+msgid "Poster Display"
+msgstr ""
+
+#: inc/csf/options.posters.php:92 inc/csf/options.posters.php:167
+#: inc/csf/options.posters.php:212 inc/core/omgdb/classes/helpers.php:587
+#: inc/core/omgdb/tpl/form_setting_featimg.php:58
+msgid "Poster Image"
+msgstr ""
+
+#: inc/csf/options.watch_settings.php:80
+msgid "Poster image source for similar module."
+msgstr ""
+
+#: inc/csf/options.posters.php:43
+msgid "Poster Info"
+msgstr ""
+
+#: inc/csf/options.posters.php:110
+#: inc/core/omgdb/tpl/form_setting_featimg.php:17
+msgid "Poster Size"
+msgstr ""
+
+#: inc/csf/options.module_episodes.php:92 inc/csf/options.module_seasons.php:81
+#: inc/csf/options.posters.php:79 inc/csf/options.posters.php:154
+#: inc/csf/options.posters.php:175 inc/csf/options.posters.php:199
+#: inc/csf/options.posters.php:220 inc/csf/options.watch_settings.php:185
+#: inc/csf/options.watch_settings.php:214
+msgid "Poster Source"
+msgstr ""
+
+#: inc/csf/options.module_episodes.php:81 inc/csf/options.posters.php:69
+#: inc/csf/options.posters.php:144 inc/csf/options.posters.php:189
+msgid "Poster Style"
+msgstr ""
+
+#: inc/csf/options.watch_settings.php:69
+msgid "Poster style for similar module."
+msgstr ""
+
+#: inc/csf/options.posters.php:24
+msgid "Posters"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:43
+msgid "Posts ID"
+msgstr ""
+
+#: inc/zeta_player.php:323 inc/csf/options.video_player.php:282
+msgid "Premium"
+msgstr ""
+
+#: inc/parts/single/listas/episode_navigation.php:26
+msgid "PREV"
+msgstr "ANTERIOR"
+
+#: inc/parts/single/listas/episode_navigator.php:27
+msgid "Prev"
+msgstr "Anterior"
+
+#: inc/core/omgdb/classes/helpers.php:58
+msgid "Problem not specified"
+msgstr "Problema no especificado"
+
+#: inc/core/omgdb/classes/enqueues.php:71 inc/core/omgdb/classes/filters.php:66
+msgid "Process Completed"
+msgstr ""
+
+#: inc/core/omgdb/classes/updater.php:143
+msgid "Process finished, the metadata update was incomplete"
+msgstr ""
+
+#: inc/zeta_scripts.php:870
+msgid "Processing report.."
+msgstr ""
+
+#: inc/core/omgdb/classes/enqueues.php:56
+msgid "Processing.."
+msgstr ""
+
+#: inc/zeta_scripts.php:990
+msgid "Processsed"
+msgstr ""
+
+#: pages/sections/account.php:145
+msgid "Profile"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_general.php:53
+msgid "Publish content with the release date"
+msgstr ""
+
+#: inc/csf/options.comments.php:143
+msgid "Punjabi"
+msgstr ""
+
+#: author.php:172 inc/zeta_links.php:571 inc/zeta_links.php:723
+#: inc/csf/options.links_module.php:79 inc/csf/options.posters.php:47
+#: inc/includes/slugs.php:38 inc/parts/links_editor.php:47
+#: inc/parts/links_editor_type.php:49 inc/parts/player_editor.php:11
+#: pages/sections/account.php:212 inc/parts/single/links.php:53
+#: inc/parts/single/links.php:72 inc/core/omgdb/classes/taxonomies.php:60
+msgid "Quality"
+msgstr "Calidad"
+
+#: inc/parts/links_editor_single.php:28
+msgid "Quality:"
+msgstr "Calidad:"
+
+#: inc/core/omgdb/classes/helpers.php:552
+msgid "Quarterly"
+msgstr ""
+
+#: inc/csf/options.comments.php:148
+msgid "Quechua"
+msgstr ""
+
+#: inc/core/omgdb/tpl/dashboard_widget.php:57
+msgid "Quick access"
+msgstr ""
+
+#: inc/csf/options.site_pages.php:207 inc/widgets/content_widget_home.php:135
+#: inc/widgets/content_widget_home_years.php:134
+msgid "Random"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:100 inc/csf/options.module_episodes.php:64
+#: inc/csf/options.module_featured.php:89 inc/csf/options.module_movies.php:64
+#: inc/csf/options.module_seasons.php:64 inc/csf/options.module_tvshows.php:70
+msgid "Random entry"
+msgstr ""
+
+#: inc/core/omgdb/classes/metaboxes.php:137
+msgid "Rated"
+msgstr ""
+
+#: inc/core/omgdb/classes/tables.php:75 inc/core/omgdb/classes/tables.php:142
+msgid "Rating"
+msgstr ""
+
+#: inc/core/omgdb/classes/metaboxes.php:128
+msgid "Rating IMDb"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:155
+msgid "Rating Options"
+msgstr ""
+
+#: inc/core/omgdb/classes/metaboxes.php:190
+#: inc/core/omgdb/classes/metaboxes.php:339
+msgid "Rating TMDb"
+msgstr ""
+
+#: inc/includes/rating/init.php:589
+msgid "Rating:"
+msgstr ""
+
+#: inc/zeta_database.php:173 inc/csf/options.pages.php:96
+#: inc/csf/options.site_pages.php:163
+msgid "Ratings"
+msgstr ""
+
+#: category.php:73 tag.php:73 pages/blog.php:47
+msgid "Read More"
+msgstr ""
+
+#: inc/core/omgdb/classes/requests.php:288
+msgid "Read on TMDB"
+msgstr ""
+
+#: inc/zeta_scripts.php:872
+msgid "Ready"
+msgstr ""
+
+#: inc/core/omgdb/classes/helpers.php:727
+msgid "Reality"
+msgstr ""
+
+#: inc/zeta_scripts.php:890
+msgid "Really you want to restart all data?"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:192
+msgid "reCaptcha"
+msgstr ""
+
+#: inc/csf/options.customize.php:190
+msgid "Recommended image size is 300 x 75"
+msgstr ""
+
+#: inc/csf/options.links_module.php:122
+msgid "Redirecting the page automatically"
+msgstr ""
+
+#: inc/csf/options.links_module.php:102
+msgid "Redirection page"
+msgstr ""
+
+#: inc/core/omgdb/classes/dashboard.php:202
+#: inc/core/omgdb/classes/inboxes.php:133
+msgid "Reference"
+msgstr ""
+
+#: inc/core/omgdb/tpl/admin_settings.php:15
+msgid "Register on our platform to obtain an API key"
+msgstr ""
+
+#: inc/zeta_auth.php:110
+msgid "Registration completed successfully"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:172
+msgid "Regular"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:180
+msgid ""
+"Regular view count may consume resources from your server in a moderate way, "
+"consider disabling it if your server has limited processes."
+msgstr ""
+
+#: inc/includes/slugs.php:32
+msgid "Release"
+msgstr ""
+
+#: inc/core/omgdb/classes/metaboxes.php:183
+msgid "Release Date"
+msgstr ""
+
+#: inc/widgets/content_widget_meta_releases.php:53
+msgid "Release year"
+msgstr "Año de lanzamiento "
+
+#: inc/parts/links_editor.php:39
+msgid "Reload List"
+msgstr "Actualizar lista"
+
+#: inc/zeta_scripts.php:986
+msgid "Reloading.."
+msgstr ""
+
+#: inc/zeta_init.php:1407 inc/parts/login_form.php:5
+msgid "Remember Me"
+msgstr "Recordarme"
+
+#: inc/zeta_collection.php:107 inc/zeta_collection.php:238
+#: inc/zeta_scripts.php:842 inc/parts/player_editor.php:47
+#: inc/parts/player_editor.php:80 inc/parts/player_editor.php:109
+#: inc/parts/simple_item_favorites.php:6 inc/parts/simple_item_views.php:6
+msgid "Remove"
+msgstr ""
+
+#: inc/parts/admin/database_tool.php:78
+msgid "Remove all user reports"
+msgstr ""
+
+#: inc/zeta_collection.php:129
+msgid "Remove of favorites"
+msgstr ""
+
+#: inc/zeta_collection.php:86 inc/zeta_init.php:1818 inc/zeta_scripts.php:832
+#: inc/parts/modules/main-slider.php:95
+msgid "Remove of List"
+msgstr ""
+
+#: inc/zeta_collection.php:92 inc/zeta_init.php:1819 inc/zeta_scripts.php:836
+msgid "Remove of Seen"
+msgstr ""
+
+#: inc/core/omgdb/classes/requests.php:151
+msgid "Remove request"
+msgstr ""
+
+#: inc/parts/admin/database_tool.php:45
+msgid "Removing transient options can help solve some system problems."
+msgstr ""
+
+#: inc/core/zetathemes/init.php:50
+msgid "Renew?"
+msgstr ""
+
+#: inc/zeta_links.php:70 inc/parts/single/links.php:25
+#: inc/parts/single/links.php:25 inc/parts/single/links.php:35
+msgid "Rent or Buy"
+msgstr ""
+
+#: author.php:343 pages/sections/account.php:385
+msgid "Repeat Password"
+msgstr "Repetir Contraseña"
+
+#: inc/core/omgdb/classes/dashboard.php:190
+msgid "Reply"
+msgstr ""
+
+#: inc/csf/options.wp_mail.php:105
+msgid "Report & Contact"
+msgstr ""
+
+#: inc/csf/options.wp_mail.php:117
+msgid "Report Access"
+msgstr ""
+
+#: inc/csf/options.report_contact.php:8
+msgid "Report and contact"
+msgstr "Reportar y contactar"
+
+#: inc/core/omgdb/classes/dashboard.php:155
+#: inc/core/omgdb/classes/inboxes.php:235
+msgid "Report details"
+msgstr ""
+
+#: inc/zeta_init.php:1842
+msgid "Report Issue"
+msgstr "Reportar problema"
+
+#: inc/csf/options.wp_mail.php:170
+msgid "Report limit"
+msgstr ""
+
+#: inc/core/omgdb/classes/inboxes.php:260
+msgid "Report sent successfully"
+msgstr ""
+
+#: inc/core/omgdb/tpl/dashboard_widget.php:13
+msgid "Reported content"
+msgstr ""
+
+#: inc/csf/options.wp_mail.php:147 inc/core/omgdb/tpl/dashboard_widget.php:3
+#: inc/core/omgdb/tpl/dashboard_widget.php:51
+msgid "Reports"
+msgstr "Reportes"
+
+#: inc/csf/options.wp_mail.php:110
+msgid "Reports Form"
+msgstr ""
+
+#: inc/zeta_scripts.php:874 inc/core/omgdb/classes/requests.php:283
+#: inc/core/omgdb/classes/requests.php:283
+msgid "Request"
+msgstr ""
+
+#: inc/zeta_scripts.php:876
+msgid "Request sent"
+msgstr ""
+
+#: inc/core/omgdb/classes/requests.php:420
+msgid "Requested By:"
+msgstr ""
+
+#: archive-requests.php:17 inc/includes/slugs.php:24
+#: inc/core/omgdb/classes/requests.php:41
+#: inc/core/omgdb/classes/requests.php:42
+#: inc/core/omgdb/classes/requests.php:43
+#: inc/core/omgdb/classes/requests.php:44
+#: inc/core/omgdb/classes/requests.php:45
+#: inc/core/omgdb/classes/requests.php:54 inc/core/omgdb/tpl/admin_app.php:16
+#: inc/core/omgdb/tpl/admin_settings.php:8
+msgid "Requests"
+msgstr ""
+
+#: inc/core/omgdb/classes/requests.php:43
+#, php-format
+msgid "Requests %%PENDING_REQUEST%%"
+msgstr ""
+
+#: inc/core/omgdb/classes/requests.php:55
+msgid "Requests manage"
+msgstr ""
+
+#: inc/csf/options.links_module.php:15
+msgid "Require Login"
+msgstr ""
+
+#: inc/zeta_comments.php:76
+msgid "Required"
+msgstr ""
+
+#: inc/core/zetathemes/class.php:118
+msgid "requires a valid license to activate all functions."
+msgstr ""
+
+#: inc/parts/admin/database_tool.php:100
+msgid ""
+"Reset all the content that was added to the main slider start a new list."
+msgstr ""
+
+#: inc/parts/admin/database_tool.php:119
+msgid "Reset Home Modules"
+msgstr ""
+
+#: inc/parts/admin/database_tool.php:32
+msgid "Reset License"
+msgstr ""
+
+#: inc/parts/admin/database_tool.php:98
+msgid "Reset Main Slider"
+msgstr ""
+
+#: inc/zeta_init.php:1408
+msgid "Reset Password"
+msgstr "Reiniciar Contraseña"
+
+#: inc/parts/admin/database_tool.php:108
+msgid "Reset Post Views"
+msgstr ""
+
+#: inc/parts/admin/database_tool.php:89
+msgid "Reset rating counter on all content."
+msgstr ""
+
+#: inc/parts/admin/database_tool.php:121
+msgid "Reset the homepage modules to default."
+msgstr ""
+
+#: inc/parts/admin/database_tool.php:56
+msgid "Reset the list of all your users."
+msgstr ""
+
+#: inc/parts/admin/database_tool.php:54
+msgid "Reset User List"
+msgstr ""
+
+#: inc/parts/admin/database_tool.php:87
+msgid "Reset User Ratings"
+msgstr ""
+
+#: inc/parts/admin/database_tool.php:76
+msgid "Reset User Reports"
+msgstr ""
+
+#: inc/parts/admin/database_tool.php:65
+msgid "Reset User Seen"
+msgstr ""
+
+#: inc/parts/admin/database_tool.php:110
+msgid "Reset views counter on all content."
+msgstr ""
+
+#: inc/parts/admin/database_tool.php:67
+msgid "Restore the list of seen of all your users."
+msgstr ""
+
+#: inc/core/omgdb/classes/requests.php:260
+msgid "results"
+msgstr ""
+
+#: pages/search.php:2
+msgid "Results found:"
+msgstr ""
+
+#: inc/csf/options.customize.php:131
+msgid "Results Style"
+msgstr ""
+
+#: inc/csf/options.customize.php:97
+msgid "Right"
+msgstr ""
+
+#: inc/core/omgdb/classes/helpers.php:696
+msgid "Romance"
+msgstr ""
+
+#: inc/zeta_player.php:79 inc/csf/options.comments.php:150
+#: inc/core/omgdb/classes/helpers.php:661
+msgid "Romanian"
+msgstr ""
+
+#: inc/csf/options.comments.php:149
+msgid "Romansh"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_general.php:56
+msgid "Run additional check for episodes generator"
+msgstr ""
+
+#: inc/parts/admin/database_tool.php:37 inc/parts/admin/database_tool.php:48
+#: inc/parts/admin/database_tool.php:59 inc/parts/admin/database_tool.php:70
+#: inc/parts/admin/database_tool.php:81 inc/parts/admin/database_tool.php:92
+#: inc/parts/admin/database_tool.php:102 inc/parts/admin/database_tool.php:113
+#: inc/parts/admin/database_tool.php:123 inc/parts/admin/database_tool.php:134
+#: inc/parts/admin/database_tool.php:145
+msgid "Run process"
+msgstr ""
+
+#: inc/parts/admin/database_tool.php:113
+msgid ""
+"Running this process will erase all post views data. It's irreversible, do "
+"you want to continue?"
+msgstr ""
+
+#: inc/parts/admin/database_tool.php:59
+msgid ""
+"Running this process will erase all user list data. It's irreversible, do "
+"you want to continue?"
+msgstr ""
+
+#: inc/parts/admin/database_tool.php:92
+msgid ""
+"Running this process will erase all user ratings data. It's irreversible, do "
+"you want to continue?"
+msgstr ""
+
+#: inc/parts/admin/database_tool.php:81
+msgid ""
+"Running this process will erase all user reports data. It's irreversible, do "
+"you want to continue?"
+msgstr ""
+
+#: inc/parts/admin/database_tool.php:70
+msgid ""
+"Running this process will erase all user seen lists data. It's irreversible, "
+"do you want to continue?"
+msgstr ""
+
+#: inc/parts/admin/database_tool.php:37
+msgid ""
+"Running this process will erase all zetaflix data. It's irreversible, do you "
+"want to continue?"
+msgstr ""
+
+#: inc/parts/admin/database_tool.php:134
+msgid ""
+"Running this process will might create duplicate pages if it already exist, "
+"do you want to continue?"
+msgstr ""
+
+#: inc/parts/admin/database_tool.php:123
+msgid ""
+"Running this process will override existing modules on your homepage. It's "
+"irreversible, do you want to continue?"
+msgstr ""
+
+#: inc/parts/admin/database_tool.php:145
+msgid ""
+"Running this process will overwrite any existing widgets you may have on "
+"your widgets. It's irreversible, do you want to continue?"
+msgstr ""
+
+#: inc/parts/admin/database_tool.php:102
+msgid ""
+"Running this process will remove all contents added to the main slider. It's "
+"irreversible, do you want to continue?"
+msgstr ""
+
+#: inc/parts/admin/database_tool.php:48
+msgid ""
+"Running this process will transient options. It's irreversible, do you want "
+"to continue?"
+msgstr ""
+
+#: inc/core/omgdb/classes/metaboxes.php:197
+msgid "Runtime"
+msgstr ""
+
+#: inc/zeta_player.php:89
+msgid "Rusian"
+msgstr ""
+
+#: inc/csf/options.comments.php:151 inc/core/omgdb/classes/helpers.php:662
+msgid "Russian"
+msgstr ""
+
+#: inc/csf/options.comments.php:153
+msgid "Sanskrit"
+msgstr ""
+
+#: inc/csf/options.comments.php:154
+msgid "Sardinian"
+msgstr ""
+
+#: inc/parts/links_editor_single.php:38 inc/core/omgdb/classes/enqueues.php:64
+msgid "Save"
+msgstr ""
+
+#: inc/zeta_links.php:239
+msgid "Save and publish"
+msgstr ""
+
+#: author.php:261 author.php:348 pages/sections/account.php:303
+#: pages/sections/account.php:390 inc/core/omgdb/classes/enqueues.php:65
+#: inc/core/omgdb/tpl/admin_settings.php:52
+msgid "Save Changes"
+msgstr "Guardar Cambios"
+
+#: inc/zeta_links.php:239 inc/core/zetathemes/class.php:144
+#: inc/parts/admin/ads_tool.php:97 inc/parts/admin/ads_tool.php:97
+msgid "Save changes"
+msgstr "Guardar cambios"
+
+#: inc/core/omgdb/classes/enqueues.php:66
+msgid "Saving.."
+msgstr ""
+
+#: inc/csf/options.main_settings.php:248
+msgid "Scheduler"
+msgstr ""
+
+#: inc/core/omgdb/classes/helpers.php:728
+msgid "Sci-Fi & Fantasy"
+msgstr ""
+
+#: inc/core/omgdb/classes/helpers.php:697
+msgid "Science Fiction"
+msgstr ""
+
+#: inc/zeta_player.php:80
+msgid "Scotland"
+msgstr ""
+
+#: inc/csf/options.customize.php:110
+msgid "Scrollable"
+msgstr ""
+
+#: archive-requests.php:35
+msgid "Search a title.."
+msgstr ""
+
+#: inc/csf/options.customize.php:116
+msgid "Search bar"
+msgstr ""
+
+#: search.php:23
+msgid "Search results for"
+msgstr "Buscar resultados para"
+
+#: inc/core/omgdb/tpl/admin_app.php:61
+msgid "Search.."
+msgstr "Buscar.."
+
+#: header.php:200 searchform.php:2 pages/search.php:7
+#: inc/parts/modules/home_search.php:21
+msgid "Search..."
+msgstr "Buscar..."
+
+#: pages/search.php:34 inc/parts/single/listas/seasons_episodes.php:49
+msgid "Season"
+msgstr "Temporada"
+
+#: inc/core/omgdb/classes/updater.php:610
+msgid "season"
+msgstr "Temporada"
+
+#: inc/csf/options.module_tvshows.php:22
+msgid "Season & Episode Number"
+msgstr ""
+
+#: inc/core/omgdb/classes/metaboxes.php:28
+msgid "Season Info"
+msgstr ""
+
+#: archive-seasons.php:20 inc/csf/options.module_featured.php:28
+#: inc/csf/options.module_seasons.php:16 inc/includes/slugs.php:28
+#: inc/parts/modules/featured.php:71 inc/parts/modules/seasons.php:20
+#: inc/parts/single/seasons.php:77 inc/parts/single/tvshows.php:105
+#: inc/core/omgdb/classes/epsemboxes.php:31
+#: inc/core/omgdb/classes/postypes.php:113
+#: inc/core/omgdb/classes/postypes.php:114
+#: inc/core/omgdb/classes/postypes.php:115
+#: inc/core/omgdb/classes/postypes.php:116
+#: inc/core/omgdb/classes/postypes.php:117
+#: inc/core/omgdb/classes/postypes.php:125
+#: inc/core/omgdb/classes/tables.php:143
+#: inc/core/omgdb/tpl/form_setting_featimg.php:55
+#: inc/core/omgdb/tpl/form_setting_titles.php:26
+msgid "Seasons"
+msgstr "Temporadas"
+
+#: inc/core/omgdb/classes/metaboxes.php:332
+msgid "Seasons / Episodes"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_advanced.php:25
+msgid "Seasons and Episodes Order"
+msgstr ""
+
+#: inc/core/omgdb/classes/metaboxes.php:240
+msgid "Seasons control"
+msgstr ""
+
+#: inc/csf/options.watch_settings.php:167
+msgid "Seasons Data"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_advanced.php:61
+msgid "Seasons Importer"
+msgstr ""
+
+#: inc/core/omgdb/classes/postypes.php:126
+msgid "Seasons manage"
+msgstr ""
+
+#: inc/csf/options.posters.php:139
+msgid "Seasons Poster"
+msgstr ""
+
+#: inc/core/omgdb/classes/enqueues.php:81
+msgid "Second"
+msgstr ""
+
+#: inc/core/omgdb/classes/enqueues.php:82
+msgid "Seconds"
+msgstr ""
+
+#: inc/core/omgdb/classes/requests.php:260
+msgid "seconds"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:233
+msgid "Secret key"
+msgstr ""
+
+#: inc/parts/modules/blog.php:30
+msgid "See all"
+msgstr ""
+
+#: author.php:129 pages/sections/account.php:158
+msgid "Seen"
+msgstr "Vistos"
+
+#: author.php:112 inc/csf/options.pages.php:47
+#: inc/csf/options.site_pages.php:96 pages/sections/account.php:123
+msgid "Seen List"
+msgstr ""
+
+#: inc/csf/options.video_player.php:221
+msgid "Select a postion for logo player"
+msgstr ""
+
+#: inc/csf/options.video_player.php:154
+msgid "Select a specific size for video player"
+msgstr ""
+
+#: inc/zeta_scripts.php:896
+msgid "Select a video player"
+msgstr ""
+
+#: inc/zeta_scripts.php:822 inc/zeta_scripts.php:852
+msgid "Select an episode to watch"
+msgstr "Seleccione un episodio para ver"
+
+#: inc/csf/options.links_module.php:119
+msgid "Select an output type upon completion of the wait time"
+msgstr ""
+
+#: inc/csf/options.posters.php:44
+msgid "Select contents to display"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:28
+msgid "Select filter for slider contents"
+msgstr ""
+
+#: inc/csf/options.customize.php:106
+msgid "Select how the sidebar is shown"
+msgstr ""
+
+#: inc/csf/options.comments.php:48
+msgid "Select language for the app of facebook"
+msgstr ""
+
+#: inc/csf/options.top_imdb.php:22
+msgid "Select Layout"
+msgstr ""
+
+#: inc/csf/options.video_player.php:165
+msgid "Select page to display player"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:173
+msgid "Select speed slider in secons"
+msgstr ""
+
+#: inc/csf/options.module_episodes.php:23
+#: inc/csf/options.module_featured.php:48 inc/csf/options.module_movies.php:23
+#: inc/csf/options.module_tvshows.php:29
+msgid "Select style of this module"
+msgstr ""
+
+#: inc/csf/options.module_seasons.php:23
+msgid "Select style of this modulee"
+msgstr ""
+
+#: inc/csf/options.module_featured.php:37
+msgid "Select the default active tab"
+msgstr ""
+
+#: inc/csf/options.links_module.php:77
+msgid "Select the items that you want to show in the links table"
+msgstr ""
+
+#: inc/csf/options.video_player.php:108 inc/csf/options.watch_settings.php:142
+msgid "Select the most convenient delivery method for your website."
+msgstr ""
+
+#: inc/csf/options.main_settings.php:101
+msgid "Select the number of items to the page TOP IMDb"
+msgstr ""
+
+#: inc/csf/options.customize.php:76
+msgid "Select the pages to display the sidebar"
+msgstr ""
+
+#: inc/csf/options.customize.php:94
+msgid "Select the spot to display the sidebar"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:81
+msgid "Select the type of content you want to display"
+msgstr ""
+
+#: inc/csf/options.top_imdb.php:23
+msgid "Select the type of module to display"
+msgstr ""
+
+#: inc/csf/options.posters.php:55
+msgid "Select where to display data"
+msgstr ""
+
+#: inc/csf/options.watch_settings.php:174
+#: inc/csf/options.watch_settings.php:203
+msgid "Select which data to display on season page."
+msgstr ""
+
+#: inc/csf/options.homepage.php:105
+msgid "Select which modules can use transient options"
+msgstr ""
+
+#: inc/csf/options.watch_settings.php:128
+msgid "Select which page to use ajax episodes"
+msgstr ""
+
+#: inc/csf/options.watch_settings.php:55
+msgid "Select which post types to display the module on"
+msgstr ""
+
+#: inc/csf/options.watch_settings.php:215
+msgid "Select which poster image to display on episode page."
+msgstr ""
+
+#: inc/csf/options.watch_settings.php:186
+msgid "Select which poster image to display on season page."
+msgstr ""
+
+#: inc/parts/single/links.php:96
+msgid "Send link(s)"
+msgstr "Enviar enlace(s)"
+
+#: pages/contact.php:41
+msgid "Send message"
+msgstr "Enviar mensaje"
+
+#: inc/parts/modal_report.php:46
+msgid "Send report"
+msgstr "Enviar reporte"
+
+#: inc/core/omgdb/classes/dashboard.php:164
+#: inc/core/omgdb/classes/inboxes.php:247
+msgid "Sender"
+msgstr ""
+
+#: inc/zeta_scripts.php:858
+msgid "Sending data"
+msgstr ""
+
+#: inc/csf/options.more.php:8
+msgid "SEO"
+msgstr ""
+
+#: inc/csf/options.more.php:15
+msgid "SEO Features"
+msgstr ""
+
+#: inc/csf/options.comments.php:162
+msgid "Serbian"
+msgstr ""
+
+#: inc/parts/single/episodes.php:139
+msgid "Serie"
+msgstr ""
+
+#: inc/core/omgdb/classes/metaboxes.php:402
+#: inc/core/omgdb/classes/metaboxes.php:477
+msgid "Serie name"
+msgstr "Nombre de la serie"
+
+#: author.php:200 inc/zeta_ajax.php:557 inc/zeta_links.php:721
+#: inc/zeta_player.php:535 inc/zeta_player.php:781
+#: inc/parts/links_editor.php:45 pages/sections/account.php:240
+msgid "Server"
+msgstr "Servidor"
+
+#: inc/csf/options.main_settings.php:112
+msgid "Set a range of items to display in the paginator"
+msgstr ""
+
+#: inc/csf/options.homepage.php:30
+msgid "Set homepage replacement"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_general.php:36
+msgid "Set Language"
+msgstr ""
+
+#: inc/csf/options.links_module.php:30
+msgid "Set languages"
+msgstr ""
+
+#: inc/csf/options.wp_mail.php:188
+msgid "Set limit of unread contact messages by IP address"
+msgstr ""
+
+#: inc/csf/options.wp_mail.php:171
+msgid "Set limit of unread reports by IP address"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_advanced.php:16
+msgid "Set memory limit"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_advanced.php:26
+msgid "Set order in which you want to display the lists of these contents"
+msgstr ""
+
+#: inc/csf/options.pages.php:108 inc/csf/options.site_pages.php:175
+msgid "Set page to display the contact form"
+msgstr ""
+
+#: inc/csf/options.pages.php:97 inc/csf/options.site_pages.php:164
+msgid "Set page to show content rated by users"
+msgstr ""
+
+#: inc/csf/options.site_pages.php:219
+msgid "Set page to show contents on current year"
+msgstr ""
+
+#: inc/csf/options.site_pages.php:208
+msgid "Set page to show random contents"
+msgstr ""
+
+#: inc/csf/options.pages.php:119 inc/csf/options.site_pages.php:186
+msgid "Set page to show the best qualified content in IMDb"
+msgstr ""
+
+#: inc/csf/options.pages.php:86 inc/csf/options.site_pages.php:34
+msgid "Set page to show the entries in blog"
+msgstr ""
+
+#: inc/csf/options.pages.php:130 inc/csf/options.site_pages.php:197
+msgid "Set page to show the most rated content"
+msgstr ""
+
+#: inc/csf/options.site_pages.php:153
+msgid "Set page to show trend content"
+msgstr ""
+
+#: inc/csf/options.site_pages.php:142
+msgid "Set play watch page"
+msgstr ""
+
+#: inc/zeta_notices.php:108
+msgid "Set recommended widgets for sidebars"
+msgstr ""
+
+#: inc/csf/options.links_module.php:39
+msgid "Set resolutions quality"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_general.php:67
+msgid ""
+"Set the maximum number of results that can be obtained with the Infinite "
+"Scroll"
+msgstr ""
+
+#: inc/csf/options.module_trending.php:59
+msgid "Set the minimum number of imdb votes required to be on the list"
+msgstr ""
+
+#: inc/csf/options.top_imdb.php:46
+msgid "Set the minimum number of votes so that the content appears in the list"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_general.php:26
+msgid "Set the settings of your preference for data import"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:268
+msgid "Set the time in seconds"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_advanced.php:8
+msgid "Set time limit"
+msgstr ""
+
+#: inc/csf/options.pages.php:23 inc/csf/options.site_pages.php:60
+msgid "Set User Account page"
+msgstr ""
+
+#: inc/zeta_init.php:1587 inc/csf/options.homepage.php:16
+#: inc/csf/options.homepage.php:41 inc/csf/options.main_settings.php:10
+#: inc/csf/options.pages.php:74 inc/csf/options.site_pages.php:123
+#: pages/sections/account.php:160 inc/includes/rating/init.php:63
+#: inc/core/omgdb/classes/adminpage.php:101
+msgid "Settings"
+msgstr "Ajustes"
+
+#: inc/csf/options.more.php:52 inc/csf/options.more.php:59
+#: inc/csf/options.more.php:66
+msgid "Settings here"
+msgstr ""
+
+#: inc/core/omgdb/classes/ajax.php:149
+msgid "Settings saved"
+msgstr ""
+
+#: inc/zeta_init.php:984
+msgid "Share"
+msgstr ""
+
+#: inc/csf/options.homepage.php:44 inc/csf/options.main_settings.php:132
+msgid "Share Buttons"
+msgstr ""
+
+#: inc/zeta_init.php:990
+msgid "Share on Facebook"
+msgstr ""
+
+#: inc/zeta_init.php:993
+msgid "Share on Pinterest"
+msgstr ""
+
+#: inc/zeta_init.php:991
+msgid "Share on Twitter"
+msgstr ""
+
+#: inc/zeta_init.php:992
+msgid "Share on Whatsapp"
+msgstr ""
+
+#: inc/zeta_init.php:954
+msgid "Shared"
+msgstr ""
+
+#: author.php:118 pages/sections/account.php:131
+msgid "Shared Links"
+msgstr ""
+
+#: inc/csf/options.comments.php:159
+msgid "Shona"
+msgstr ""
+
+#: inc/includes/metabox.php:29
+msgid "Short description"
+msgstr ""
+
+#: inc/zeta_player.php:105 inc/zeta_player.php:119
+msgid "Shortcode or HTML"
+msgstr ""
+
+#: inc/csf/options.links_module.php:144
+msgid "Shorteners"
+msgstr ""
+
+#: inc/csf/options.comments.php:231
+msgid "Shortname"
+msgstr ""
+
+#: inc/core/omgdb/classes/updater.php:564
+msgid "show"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:127
+msgid "Show admin bar"
+msgstr ""
+
+#: inc/csf/options.watch_settings.php:32
+msgid ""
+"Show background image by default if the system did not find an image in the "
+"content"
+msgstr ""
+
+#: inc/csf/options.video_player.php:310
+msgid "Show in Fake Player"
+msgstr ""
+
+#: inc/csf/options.links_module.php:76
+msgid "Show in list"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:164
+msgid "Show Indicator"
+msgstr ""
+
+#: inc/csf/options.links_module.php:92
+msgid "Show link editor, if the main entry has not yet been published"
+msgstr ""
+
+#: inc/csf/options.links_module.php:16
+msgid "Show links module for registered users only"
+msgstr ""
+
+#: inc/widgets/content_widget_blog_recent.php:16
+msgid "Show list of recent blog posts"
+msgstr ""
+
+#: inc/widgets/content_widget_blog_related.php:16
+msgid "Show related blog posts"
+msgstr ""
+
+#: inc/core/omgdb/tpl/admin_app.php:55
+msgid "Shows"
+msgstr ""
+
+#: inc/widgets/widgets.php:74
+msgid "Sidebar Archive"
+msgstr ""
+
+#: inc/widgets/widgets.php:161
+msgid "Sidebar Blog Archive"
+msgstr ""
+
+#: inc/widgets/widgets.php:146
+msgid "Sidebar Blog Page"
+msgstr ""
+
+#: inc/widgets/widgets.php:131
+msgid "Sidebar Episodes"
+msgstr ""
+
+#: inc/widgets/widgets.php:45
+msgid "Sidebar Homepage"
+msgstr ""
+
+#: inc/csf/options.customize.php:105
+msgid "Sidebar Layout"
+msgstr ""
+
+#: inc/csf/options.customize.php:75
+msgid "Sidebar Location"
+msgstr ""
+
+#: inc/widgets/widgets.php:89
+msgid "Sidebar Movies"
+msgstr ""
+
+#: inc/csf/options.customize.php:93
+msgid "Sidebar Position"
+msgstr ""
+
+#: inc/widgets/widgets.php:117
+msgid "Sidebar Seasons"
+msgstr ""
+
+#: inc/widgets/widgets.php:103
+msgid "Sidebar TVShows"
+msgstr ""
+
+#: inc/widgets/widgets.php:60
+msgid "Sidebar Watch Page"
+msgstr ""
+
+#: inc/zeta_init.php:1575 inc/zeta_scripts.php:838
+msgid "Sign In"
+msgstr "Iniciar Sesión"
+
+#: pages/sections/login-form.php:15
+msgid "Sign in"
+msgstr "Iniciar sesión"
+
+#: pages/sections/register-form.php:25
+msgid "Sign up"
+msgstr "Registrarse"
+
+#: inc/csf/options.comments.php:166
+msgid "Silesian"
+msgstr ""
+
+#: inc/csf/options.homepage.php:45
+msgid "Silhouette Background"
+msgstr ""
+
+#: inc/csf/options.watch_settings.php:42
+msgid "Similar Contents"
+msgstr ""
+
+#: inc/csf/options.watch_settings.php:68
+msgid "Similar Poster"
+msgstr ""
+
+#: inc/csf/options.watch_settings.php:79
+msgid "Similar Source"
+msgstr ""
+
+#: inc/csf/options.watch_settings.php:47
+msgid "Similar Titles"
+msgstr ""
+
+#: inc/csf/options.customize.php:176 inc/csf/options.watch_settings.php:101
+msgid "Simple"
+msgstr ""
+
+#: inc/csf/options.comments.php:185
+msgid "Simplified Chinese (China)"
+msgstr ""
+
+#: inc/core/zetathemes/init.php:53
+#, php-format
+msgid "since %s."
+msgstr ""
+
+#: inc/parts/admin/ads_tool.php:56
+msgid "Single > Ad Block - Bottom [Desktop]"
+msgstr ""
+
+#: inc/parts/admin/ads_tool.php:58
+msgid "Single > Ad Block - Bottom [Mobile]"
+msgstr ""
+
+#: inc/parts/admin/ads_tool.php:51
+msgid "Single > Ad Block - Middle [Desktop]"
+msgstr ""
+
+#: inc/parts/admin/ads_tool.php:53
+msgid "Single > Ad Block - Middle [Mobile]"
+msgstr ""
+
+#: inc/parts/admin/ads_tool.php:46
+msgid "Single > Ad Block - Top [Desktop]"
+msgstr ""
+
+#: inc/parts/admin/ads_tool.php:48
+msgid "Single > Ad Block - Top [Mobile]"
+msgstr ""
+
+#: inc/csf/options.site_pages.php:74
+msgid "Single Page"
+msgstr ""
+
+#: inc/parts/admin/ads_tool.php:10
+msgid "Single Post"
+msgstr ""
+
+#: inc/csf/options.comments.php:156
+msgid "Sinhala"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:227
+msgid "Site key"
+msgstr ""
+
+#: inc/zeta_init.php:105
+msgid "Site offline"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:27
+msgid "Site Online"
+msgstr ""
+
+#: inc/csf/options.pages.php:17 inc/csf/options.site_pages.php:136
+msgid "Site Pages"
+msgstr ""
+
+#: inc/csf/options.module_trending.php:40
+msgid "Site Ratings"
+msgstr ""
+
+#: inc/csf/options.more.php:45
+msgid "Site verification"
+msgstr ""
+
+#: inc/csf/options.module_trending.php:39
+msgid "Site Views"
+msgstr ""
+
+#: inc/zeta_links.php:573 inc/csf/options.links_module.php:81
+#: inc/parts/links_editor.php:48
+msgid "Size"
+msgstr "Tamaño"
+
+#: inc/parts/links_editor_single.php:34
+msgid "Size:"
+msgstr "Tamaño:"
+
+#: inc/core/omgdb/classes/metaboxes.php:81
+#: inc/core/omgdb/classes/metaboxes.php:269
+msgid "Slide Backdrop"
+msgstr ""
+
+#: inc/csf/options.module_episodes.php:33
+#: inc/csf/options.module_featured.php:58 inc/csf/options.module_movies.php:33
+#: inc/csf/options.module_seasons.php:33 inc/csf/options.module_tvshows.php:39
+msgid "Slide Items"
+msgstr ""
+
+#: inc/core/omgdb/classes/metaboxes.php:75
+#: inc/core/omgdb/classes/metaboxes.php:263
+msgid "Slide Logo"
+msgstr ""
+
+#: inc/csf/options.module_episodes.php:25
+#: inc/csf/options.module_featured.php:50 inc/csf/options.module_movies.php:25
+#: inc/csf/options.module_seasons.php:25 inc/csf/options.module_tvshows.php:31
+#: inc/widgets/content_widget_home.php:125
+#: inc/widgets/content_widget_home_years.php:124
+#: inc/core/omgdb/classes/tables.php:79 inc/core/omgdb/classes/tables.php:146
+msgid "Slider"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:118
+msgid "Slider Image Size"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:147
+msgid "Slider Layout"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:159
+msgid "Slider Options"
+msgstr ""
+
+#: inc/csf/options.comments.php:157 inc/core/omgdb/classes/helpers.php:663
+msgid "Slovak"
+msgstr ""
+
+#: inc/csf/options.comments.php:158
+msgid "Slovenian"
+msgstr ""
+
+#: inc/csf/options.video_player.php:156
+msgid "Smaller size"
+msgstr ""
+
+#: inc/csf/options.wp_mail.php:87
+msgid "SMTP Authentication"
+msgstr ""
+
+#: inc/csf/options.wp_mail.php:54
+msgid "SMTP Port"
+msgstr ""
+
+#: inc/csf/options.wp_mail.php:47
+msgid "SMTP Server"
+msgstr ""
+
+#: inc/csf/options.wp_mail.php:35
+msgid "SMTP Settings"
+msgstr ""
+
+#: inc/core/omgdb/classes/helpers.php:729
+msgid "Soap"
+msgstr ""
+
+#: inc/csf/options.comments.php:160
+msgid "Somali"
+msgstr ""
+
+#: inc/csf/options.comments.php:63
+msgid "Sorani Kurdish"
+msgstr ""
+
+#: inc/zeta_auth.php:105
+msgid "Sorry, that email address is already used"
+msgstr ""
+
+#: inc/zeta_auth.php:101
+msgid "Sorry, that username already exists"
+msgstr ""
+
+#: inc/widgets/content_widget_home_years.php:16
+msgid "Sort content by  year"
+msgstr ""
+
+#: inc/widgets/content_widget_home.php:16
+#: inc/widgets/content_widget_popular.php:16
+msgid "Sort content by genres"
+msgstr ""
+
+#: inc/parts/modal_report.php:24 inc/core/omgdb/classes/helpers.php:36
+msgid "Sound Problem"
+msgstr "Problema de sonido"
+
+#: author.php:170 inc/zeta_player.php:533 pages/sections/account.php:210
+msgid "Source"
+msgstr ""
+
+#: inc/csf/options.video_player.php:256 inc/csf/options.video_player.php:288
+msgid "Source Name"
+msgstr ""
+
+#: inc/parts/links_editor_single.php:18
+msgid "Source:"
+msgstr ""
+
+#: inc/core/omgdb/classes/helpers.php:664
+msgid "Spanish"
+msgstr ""
+
+#: inc/csf/options.comments.php:78
+msgid "Spanish (Chile)"
+msgstr ""
+
+#: inc/csf/options.comments.php:79
+msgid "Spanish (Colombia)"
+msgstr ""
+
+#: inc/csf/options.comments.php:81
+msgid "Spanish (Latin America)"
+msgstr ""
+
+#: inc/csf/options.comments.php:82
+msgid "Spanish (Mexico)"
+msgstr ""
+
+#: inc/csf/options.comments.php:80
+msgid "Spanish (Spain)"
+msgstr ""
+
+#: inc/csf/options.comments.php:83
+msgid "Spanish (Venezuela)"
+msgstr ""
+
+#: inc/zeta_player.php:83
+msgid "Spanish Argentina"
+msgstr ""
+
+#: inc/zeta_player.php:85
+msgid "Spanish Chile"
+msgstr ""
+
+#: inc/zeta_player.php:86
+msgid "Spanish Colombia"
+msgstr ""
+
+#: inc/core/omgdb/classes/helpers.php:665
+msgid "Spanish LA"
+msgstr ""
+
+#: inc/zeta_player.php:82
+msgid "Spanish Mexico"
+msgstr ""
+
+#: inc/zeta_player.php:84
+msgid "Spanish Peru"
+msgstr ""
+
+#: inc/zeta_player.php:81
+msgid "Spanish Spain"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:172
+msgid "Speed Slider"
+msgstr ""
+
+#: inc/csf/options.video_player.php:21
+msgid "Splash Image"
+msgstr ""
+
+#: inc/csf/options.video_player.php:30
+msgid "Splash On-Click"
+msgstr ""
+
+#: inc/csf/options.video_player.php:14
+msgid "Splash Screen"
+msgstr ""
+
+#: inc/csf/options.wp_mail.php:67
+msgid "SSL"
+msgstr ""
+
+#: inc/core/omgdb/tpl/admin_app.php:42
+msgid "Start Meta Updater"
+msgstr ""
+
+#: inc/core/omgdb/classes/enqueues.php:73
+msgid "Started"
+msgstr ""
+
+#: author.php:176 author.php:204 pages/sections/account.php:216
+#: pages/sections/account.php:244
+msgid "Status"
+msgstr ""
+
+#: pages/sections/login-form.php:11
+msgid "Stay logged in"
+msgstr ""
+
+#: inc/core/omgdb/tpl/admin_app.php:32
+msgid "Stop"
+msgstr ""
+
+#: inc/core/omgdb/classes/enqueues.php:74
+msgid "Stopped"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:261
+msgid "Storing cache as long as possible can be a very good idea"
+msgstr ""
+
+#: inc/csf/options.customize.php:80
+msgid "Stream Archives"
+msgstr ""
+
+#: inc/csf/options.customize.php:84
+msgid "Stream Episodes"
+msgstr ""
+
+#: inc/csf/options.customize.php:81
+msgid "Stream Movies"
+msgstr ""
+
+#: inc/csf/options.customize.php:83
+msgid "Stream Seasons"
+msgstr ""
+
+#: inc/csf/options.customize.php:82
+msgid "Stream TVShows"
+msgstr ""
+
+#: inc/includes/slugs.php:34 inc/core/omgdb/classes/taxonomies.php:164
+#: inc/core/omgdb/classes/taxonomies.php:165
+#: inc/core/omgdb/classes/taxonomies.php:166
+msgid "Studio"
+msgstr "Estudio"
+
+#: inc/widgets/content_widget_home.php:123
+#: inc/widgets/content_widget_home.php:139
+#: inc/widgets/content_widget_home_years.php:122
+#: inc/widgets/content_widget_home_years.php:138
+msgid "Style"
+msgstr ""
+
+#: inc/widgets/content_widget.php:86
+msgid "Style 1 - image Backdrop"
+msgstr ""
+
+#: inc/widgets/content_widget.php:87
+msgid "Style 2 - image Poster"
+msgstr ""
+
+#: inc/widgets/content_widget.php:88
+msgid "Style 3 - no image"
+msgstr ""
+
+#: pages/contact.php:34 inc/csf/options.wp_mail.php:23
+msgid "Subject"
+msgstr ""
+
+#: inc/csf/options.links_module.php:55 inc/csf/options.links_module.php:69
+#: inc/core/omgdb/tpl/form_setting_requests.php:31
+msgid "Subscriber"
+msgstr ""
+
+#: inc/parts/player_editor.php:9
+msgid "Subtitle URL"
+msgstr ""
+
+#: inc/parts/modal_report.php:29 inc/core/omgdb/classes/helpers.php:43
+msgid "Subtitles or captions problem"
+msgstr "Problema de subtítulos"
+
+#: pages/letter.php:7 pages/search.php:61
+msgid "Suggestions"
+msgstr ""
+
+#: inc/core/omgdb/tpl/dashboard_widget.php:69
+msgid "Support"
+msgstr ""
+
+#: inc/core/omgdb/tpl/dashboard_widget.php:72
+msgid "Support Forums"
+msgstr ""
+
+#: inc/csf/options.comments.php:164
+msgid "Swahili"
+msgstr ""
+
+#: inc/zeta_player.php:87
+msgid "Sweden"
+msgstr ""
+
+#: inc/csf/options.comments.php:163 inc/core/omgdb/classes/helpers.php:666
+msgid "Swedish"
+msgstr ""
+
+#: inc/csf/options.comments.php:165
+msgid "Syriac"
+msgstr ""
+
+#: inc/core/omgdb/classes/metaboxes.php:178
+msgid "Tag line"
+msgstr ""
+
+#: category.php:44 tag.php:44
+msgid "Tag: "
+msgstr ""
+
+#: category.php:85 tag.php:85 pages/blog.php:59
+#: inc/widgets/content_widget_tags.php:56 inc/parts/single/post.php:39
+msgid "Tags"
+msgstr ""
+
+#: inc/widgets/content_widget_tags.php:15
+msgid "Tags cloud for Blog posts"
+msgstr ""
+
+#: inc/csf/options.comments.php:169
+msgid "Tajik"
+msgstr ""
+
+#: inc/core/omgdb/classes/helpers.php:730
+msgid "Talk"
+msgstr ""
+
+#: inc/csf/options.comments.php:176
+msgid "Tamazight"
+msgstr ""
+
+#: inc/csf/options.comments.php:167
+msgid "Tamil"
+msgstr ""
+
+#: inc/csf/options.comments.php:175
+msgid "Tatar"
+msgstr ""
+
+#: inc/csf/options.comments.php:168
+msgid "Telugu"
+msgstr ""
+
+#: inc/csf/options.cookies.php:116
+msgid "Text color"
+msgstr ""
+
+#: inc/csf/options.cookies.php:23
+msgid "Text notice"
+msgstr ""
+
+#: inc/csf/options.cookies.php:29
+msgid "Text Read more"
+msgstr ""
+
+#: inc/csf/options.links_module.php:138
+msgid "Text under button"
+msgstr ""
+
+#: inc/csf/options.customize.php:197
+msgid "Text under footer logo"
+msgstr ""
+
+#: inc/csf/options.comments.php:170 inc/core/omgdb/classes/helpers.php:667
+msgid "Thai"
+msgstr ""
+
+#: inc/includes/rating/init.php:259
+msgid "Thanks for your vote!"
+msgstr ""
+
+#: inc/csf/options.video_player.php:54
+msgid ""
+"The first element of the player will be loaded between 0 and 4 seconds after "
+"completing the total load of the page"
+msgstr ""
+
+#: inc/zeta_scripts.php:998
+msgid "The links field is empty"
+msgstr ""
+
+#: pages/contact.php:37
+msgid "The more descriptive you can be the better we can help."
+msgstr ""
+
+#: inc/zeta_ajax.php:140
+msgid "The passwords you entered do not match.  Your password was not updated."
+msgstr ""
+
+#: inc/csf/options.video_player.php:125 inc/csf/options.watch_settings.php:159
+msgid ""
+"The selected delivery method is unsafe but very agile, if you have "
+"significant traffic we recommend disabling automatic loading"
+msgstr ""
+
+#: inc/core/omgdb/classes/requests.php:424
+#, php-format
+msgid "The title %s has been added to the list of requests correctly"
+msgstr ""
+
+#: inc/core/omgdb/classes/requests.php:428
+#, php-format
+msgid ""
+"The title %s has been suggested to be added to the list of requests, enter "
+"wp-admin to verify it. %s"
+msgstr ""
+
+#: inc/core/omgdb/classes/enqueues.php:59
+msgid "The title does not exist or resources are not available at this time"
+msgstr ""
+
+#: inc/core/omgdb/classes/importers.php:330
+#: inc/core/omgdb/classes/importers.php:612
+msgid "The title is not defined"
+msgstr ""
+
+#: inc/core/omgdb/tpl/dashboard_widget.php:63
+msgid "Theme license"
+msgstr ""
+
+#: inc/core/omgdb/tpl/dashboard_widget.php:62
+msgid "Theme options"
+msgstr ""
+
+#: inc/core/omgdb/classes/metaboxes.php:151
+msgid "Themoviedb.org data"
+msgstr ""
+
+#: inc/core/omgdb/classes/enqueues.php:70
+msgid "There are not enough credits to continue"
+msgstr ""
+
+#: inc/parts/single/listas/episodes.php:62
+#: inc/parts/single/listas/seasons.php:60
+msgid "There are still no episodes this season"
+msgstr "Todavía no hay episodios de esta temporada"
+
+#: inc/core/omgdb/classes/updater.php:129
+msgid "There is no content to update"
+msgstr ""
+
+#: inc/core/omgdb/classes/enqueues.php:57
+msgid "There is no Internet connection"
+msgstr ""
+
+#: inc/core/omgdb/classes/epsemboxes.php:57
+#: inc/core/omgdb/classes/epsemboxes.php:76
+msgid "There is not yet content to show"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_advanced.php:2
+msgid "These adjustments will only be established for the functions of Omegadb"
+msgstr ""
+
+#: inc/zeta_scripts.php:892
+msgid "They sure have added content manually?"
+msgstr ""
+
+#: inc/core/omgdb/classes/importers.php:879
+msgid "This episode already exists in database"
+msgstr ""
+
+#: inc/csf/options.video_player.php:63 inc/csf/options.watch_settings.php:112
+msgid "This function delivers data safely and agile with WP-JSON"
+msgstr ""
+
+#: inc/parts/admin/ads_tool.php:50 inc/parts/admin/ads_tool.php:55
+#: inc/parts/admin/ads_tool.php:67 inc/parts/admin/ads_tool.php:72
+#: inc/parts/admin/ads_tool.php:80 inc/parts/admin/ads_tool.php:87
+#: inc/parts/admin/ads_tool.php:93
+msgid "This is an optional field"
+msgstr ""
+
+#: inc/csf/options.links_module.php:97
+msgid ""
+"This is not a secure method of adding links, there is a very high "
+"probability of data loss."
+msgstr ""
+
+#: inc/csf/options.comments.php:232
+msgid ""
+"This is used to uniquely identify your website on Disqus. It cannot be "
+"changed"
+msgstr ""
+
+#: inc/core/omgdb/classes/importers.php:342
+#: inc/core/omgdb/classes/importers.php:630
+msgid "This link is not valid"
+msgstr ""
+
+#: inc/csf/options.video_player.php:111 inc/csf/options.watch_settings.php:145
+msgid "This method is safe but not very agile"
+msgstr ""
+
+#: inc/csf/options.video_player.php:112 inc/csf/options.watch_settings.php:146
+msgid "This method is simplified and very agile."
+msgstr ""
+
+#: inc/parts/admin/database_tool.php:13
+msgid ""
+"This new version require that you update the content for the links module, "
+"the process is safe"
+msgstr ""
+
+#: inc/zeta_database.php:72
+msgid "this process was never executed"
+msgstr ""
+
+#: inc/core/omgdb/classes/importers.php:740
+msgid "This season already exists in database"
+msgstr ""
+
+#: inc/core/omgdb/classes/importers.php:336
+#: inc/core/omgdb/classes/importers.php:624
+msgid "This title already exists in the database"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_updater.php:2
+msgid ""
+"This tool updates and repairs metadata of all content published or imported "
+"by Omegadb"
+msgstr ""
+
+#: inc/zeta_notices.php:100
+msgid "This version requires you to update the links module"
+msgstr ""
+
+#: inc/csf/options.cookies.php:22
+msgid "This Website uses cookies to make its website easier to use."
+msgstr ""
+
+#: inc/zeta_notices.php:108
+msgid ""
+"This will replace any existing widgets you may have, Are you sure you want "
+"to continue?"
+msgstr ""
+
+#: inc/csf/options.site_pages.php:218
+msgid "This Year"
+msgstr "Este año"
+
+#: inc/core/omgdb/classes/helpers.php:699
+msgid "Thriller"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_general.php:75
+msgid "Time in milliseconds to execute the next importation"
+msgstr ""
+
+#: inc/csf/options.video_player.php:132
+msgid "Time to wait in seconds before displaying Video Player"
+msgstr ""
+
+#: inc/csf/options.links_module.php:107 inc/csf/options.video_player.php:131
+msgid "Timeout"
+msgstr ""
+
+#: inc/csf/options.links_module.php:108
+msgid "Timeout in seconds before redirecting the page automatically"
+msgstr ""
+
+#: author.php:171 author.php:201 inc/csf/options.posters.php:46
+#: inc/csf/options.video_player.php:249 inc/csf/options.video_player.php:281
+#: inc/parts/player_editor.php:6 inc/widgets/content_widget_popular.php:125
+#: pages/sections/account.php:211 pages/sections/account.php:241
+msgid "Title"
+msgstr ""
+
+#: inc/csf/options.customize.php:247
+msgid "Title column 1"
+msgstr ""
+
+#: inc/csf/options.customize.php:254
+msgid "Title column 2"
+msgstr ""
+
+#: inc/csf/options.customize.php:261
+msgid "Title column 3"
+msgstr ""
+
+#: inc/widgets/content_widget.php:80
+#: inc/widgets/content_widget_blog_category.php:63
+#: inc/widgets/content_widget_blog_recent.php:93
+#: inc/widgets/content_widget_blog_related.php:113
+#: inc/widgets/content_widget_home.php:99
+#: inc/widgets/content_widget_home_years.php:98
+#: inc/widgets/content_widget_meta_genres.php:55
+#: inc/widgets/content_widget_meta_releases.php:56
+#: inc/widgets/content_widget_random.php:78
+#: inc/widgets/content_widget_related.php:118
+#: inc/widgets/content_widget_tags.php:59
+msgid "Title:"
+msgstr ""
+
+#: inc/core/omgdb/tpl/admin_settings.php:6
+msgid "Titles and Content"
+msgstr ""
+
+#: inc/zeta_ajax.php:47 inc/parts/item_widget_popular.php:28
+msgid "TMDb"
+msgstr ""
+
+#: inc/core/omgdb/classes/requests.php:117
+#: inc/core/omgdb/classes/tables.php:198 inc/core/omgdb/classes/tables.php:238
+msgid "TMDb ID"
+msgstr ""
+
+#: inc/core/omgdb/classes/importers.php:348
+#: inc/core/omgdb/classes/importers.php:636
+msgid "TMDb ID is not defined"
+msgstr ""
+
+#: inc/parts/single/seasons.php:105 inc/parts/single/tvshows.php:84
+msgid "TMDb:"
+msgstr ""
+
+#: inc/csf/options.links_module.php:150
+msgid "To invalidate this function do not add any shortener"
+msgstr ""
+
+#: inc/csf/options.links_module.php:149
+msgid "To obtain the link, use the <code>{{url}}</code> tag"
+msgstr ""
+
+#: inc/parts/modules/main-slider.php:119
+msgid "TOP"
+msgstr ""
+
+#: inc/csf/options.module_trending.php:16 inc/parts/modules/trending.php:23
+msgid "Top 20"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:134
+msgid "Top Icon"
+msgstr ""
+
+#: inc/zeta_database.php:193 inc/csf/options.homepage.php:85
+#: inc/csf/options.top_imdb.php:8 inc/csf/options.top_imdb.php:16
+msgid "TOP IMDb"
+msgstr ""
+
+#: inc/csf/options.homepage.php:112 inc/csf/options.pages.php:118
+#: inc/csf/options.site_pages.php:185
+msgid "Top IMDb"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:100
+msgid "TOP IMDb items"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:135
+msgid "Top Information"
+msgstr ""
+
+#: inc/csf/options.posters.php:57
+msgid "Top Left"
+msgstr ""
+
+#: inc/csf/options.video_player.php:223
+msgid "Top left"
+msgstr ""
+
+#: inc/parts/modules/top-imdb.php:99 inc/parts/modules/top-imdb.php:121
+msgid "TOP Movies"
+msgstr ""
+
+#: inc/csf/options.site_pages.php:196
+msgid "Top Rated"
+msgstr ""
+
+#: inc/csf/options.posters.php:58
+msgid "Top Right"
+msgstr ""
+
+#: inc/csf/options.video_player.php:224
+msgid "Top right"
+msgstr ""
+
+#: inc/parts/modules/top-imdb.php:108 inc/parts/modules/top-imdb.php:134
+msgid "TOP TVShows"
+msgstr ""
+
+#: inc/zeta_links.php:70 inc/zeta_links.php:457 inc/zeta_links.php:494
+#: inc/zeta_links.php:593 inc/zeta_links.php:594 inc/zeta_links.php:651
+#: inc/zeta_links.php:692 inc/zeta_links.php:745 inc/zeta_links.php:747
+#: inc/zeta_links.php:747 inc/parts/item_links.php:28
+#: inc/parts/item_links.php:29 inc/parts/item_links_admin.php:27
+#: inc/parts/item_links_admin.php:28 inc/parts/item_links_profile.php:26
+#: inc/parts/item_links_profile.php:27 inc/parts/single/links.php:23
+#: inc/parts/single/links.php:23 inc/parts/single/links.php:33
+msgid "Torrent"
+msgstr ""
+
+#: inc/csf/options.customize.php:157
+msgid "Touch icon APP"
+msgstr ""
+
+#: inc/csf/options.comments.php:186
+msgid "Traditional Chinese (Hong Kong)"
+msgstr ""
+
+#: inc/csf/options.comments.php:187
+msgid "Traditional Chinese (Taiwan)"
+msgstr ""
+
+#: inc/zeta_init.php:848 inc/zeta_init.php:1822 inc/zeta_player.php:316
+#: inc/parts/single/movies.php:79
+msgid "Trailer"
+msgstr ""
+
+#: inc/csf/options.video_player.php:242
+msgid "Trailer as Player"
+msgstr ""
+
+#: inc/csf/options.video_player.php:73
+msgid "Trailer as player"
+msgstr ""
+
+#: inc/zeta_database.php:168 inc/csf/options.homepage.php:108
+#: inc/csf/options.module_trending.php:8 inc/csf/options.pages.php:129
+#: inc/csf/options.site_pages.php:152
+msgid "Trending"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:132
+msgid "Trending Spot"
+msgstr ""
+
+#: pages/letter.php:10 pages/search.php:64
+msgid "Try different keywords."
+msgstr ""
+
+#: pages/letter.php:11 pages/search.php:65
+msgid "Try more general keywords."
+msgstr ""
+
+#: inc/csf/options.wp_mail.php:68
+msgid "TSL"
+msgstr ""
+
+#: inc/zeta_player.php:88 inc/csf/options.comments.php:174
+#: inc/core/omgdb/classes/helpers.php:668
+msgid "Turkish"
+msgstr ""
+
+#: inc/csf/options.comments.php:171
+msgid "Turkmen"
+msgstr ""
+
+#: pages/search.php:31
+msgid "TV"
+msgstr ""
+
+#: inc/core/omgdb/classes/helpers.php:698
+msgid "TV Movie"
+msgstr ""
+
+#: inc/core/omgdb/classes/postypes.php:85
+msgid "TV series manage"
+msgstr ""
+
+#: inc/core/omgdb/classes/postypes.php:84
+#: inc/core/omgdb/classes/requests.php:138
+#: inc/core/omgdb/classes/tables.php:199
+msgid "TV Show"
+msgstr "Serie de TV"
+
+#: inc/csf/options.watch_settings.php:91
+msgid "TV Show Settings"
+msgstr "Ajustes de Series de TV"
+
+#: archive-tvshows.php:21 pages/rating.php:27 inc/csf/options.homepage.php:84
+#: inc/csf/options.homepage.php:114 inc/csf/options.module_featured.php:27
+#: inc/csf/options.module_featured.php:40 inc/csf/options.module_tvshows.php:8
+#: inc/csf/options.module_tvshows.php:16 inc/csf/options.watch_settings.php:58
+#: inc/csf/options.watch_settings.php:130 inc/widgets/content_widget.php:95
+#: inc/widgets/content_widget_home.php:107
+#: inc/widgets/content_widget_home_years.php:106
+#: inc/widgets/content_widget_popular.php:53
+#: inc/widgets/content_widget_popular.php:140 inc/parts/modules/featured.php:70
+#: inc/parts/modules/tvshows.php:19 inc/parts/single/tvshows.php:55
+#: inc/core/omgdb/classes/postypes.php:72
+#: inc/core/omgdb/classes/postypes.php:73
+#: inc/core/omgdb/classes/postypes.php:74
+#: inc/core/omgdb/classes/postypes.php:75
+#: inc/core/omgdb/classes/postypes.php:76
+#: inc/core/omgdb/tpl/form_setting_featimg.php:47
+#: inc/core/omgdb/tpl/form_setting_updater.php:18
+msgid "TV Shows"
+msgstr "Series de TV"
+
+#: inc/csf/options.homepage.php:92 inc/csf/options.homepage.php:116
+#: inc/csf/options.module_episodes.php:8 inc/csf/options.watch_settings.php:60
+#: inc/csf/options.watch_settings.php:132
+#: inc/core/omgdb/tpl/form_setting_updater.php:20
+msgid "TV Shows > Episodes"
+msgstr ""
+
+#: inc/csf/options.homepage.php:91 inc/csf/options.homepage.php:115
+#: inc/csf/options.module_seasons.php:8 inc/csf/options.watch_settings.php:59
+#: inc/csf/options.watch_settings.php:131
+#: inc/core/omgdb/tpl/form_setting_updater.php:19
+msgid "TV Shows > Seasons"
+msgstr ""
+
+#: inc/widgets/content_widget_popular.php:133
+#: inc/widgets/content_widget_random.php:86
+msgid "TV Shows only"
+msgstr "Solamente Series de TV "
+
+#: inc/core/omgdb/classes/requests.php:332
+msgid "TVShow"
+msgstr ""
+
+#: inc/core/omgdb/classes/metaboxes.php:27
+msgid "TVShow Info"
+msgstr "Información de Serie de TV"
+
+#: archive-requests.php:24 inc/csf/options.module_trending.php:27
+#: inc/includes/slugs.php:27 inc/parts/modules/top-imdb-page.php:94
+#: inc/parts/modules/top-imdb-page.php:118
+#: inc/core/omgdb/tpl/form_setting_titles.php:17
+msgid "TVShows"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_advanced.php:55
+msgid "TVShows Importer"
+msgstr ""
+
+#: inc/core/omgdb/classes/helpers.php:669
+msgid "Twi"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:254
+msgid "Twice daily"
+msgstr ""
+
+#: inc/zeta_init.php:958 inc/zeta_init.php:991
+#: inc/csf/options.customize.php:210
+msgid "Twitter"
+msgstr ""
+
+#: inc/zeta_init.php:884
+msgid "Twitter URL"
+msgstr ""
+
+#: author.php:325 pages/sections/account.php:367
+msgid "Twitter Url"
+msgstr ""
+
+#: inc/parts/links_editor.php:44 inc/parts/links_editor_type.php:13
+#: inc/parts/player_editor.php:7 inc/parts/single/links.php:51
+#: inc/core/omgdb/classes/requests.php:118
+msgid "Type"
+msgstr "Tipo"
+
+#: inc/csf/options.module_trending.php:23
+msgid "Type of contents for this module"
+msgstr ""
+
+#: inc/csf/options.wp_mail.php:64
+msgid "Type of Encryption"
+msgstr ""
+
+#: inc/csf/options.links_module.php:118
+msgid "Type Output"
+msgstr ""
+
+#: inc/parts/links_editor_single.php:12
+msgid "Type:"
+msgstr ""
+
+#: inc/csf/options.comments.php:177 inc/core/omgdb/classes/helpers.php:670
+msgid "Ukrainian"
+msgstr ""
+
+#: inc/csf/options.more.php:21
+msgid ""
+"Uncheck this to disable SEO features in the theme, highly recommended if you "
+"use any other SEO plugin, that way the themes SEO features won't conflict "
+"with the plugin"
+msgstr ""
+
+#: inc/core/omgdb/classes/updater.php:621
+#: inc/core/omgdb/classes/updater.php:686
+msgid "Undefined data"
+msgstr ""
+
+#: inc/core/omgdb/classes/updater.php:441
+#: inc/core/omgdb/classes/updater.php:575
+msgid "Undefined TMDb ID"
+msgstr ""
+
+#: inc/core/omgdb/classes/importers.php:71
+#: inc/core/omgdb/classes/inboxes.php:63
+msgid "Unknown action"
+msgstr ""
+
+#: inc/zeta_auth.php:107 pages/sections/zt_foot.php:6
+#: inc/core/omgdb/classes/enqueues.php:67
+#: inc/core/omgdb/classes/updater.php:240
+msgid "Unknown error"
+msgstr ""
+
+#: inc/core/omgdb/classes/helpers.php:57
+msgid "Unknown problem"
+msgstr "Problema desconocido"
+
+#: inc/zeta_init.php:643
+msgid "Unknown resource"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_requests.php:16
+#: inc/core/omgdb/tpl/form_setting_requests.php:32
+msgid "Unknown user"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_requests.php:19
+msgid "Unknown users can publish requests?"
+msgstr ""
+
+#: inc/core/zetathemes/init.php:51
+msgid "unlimited"
+msgstr ""
+
+#: inc/parts/admin/database_tool.php:11
+msgid "Update Links Module"
+msgstr ""
+
+#: inc/parts/admin/database_tool.php:15
+msgid "Update module"
+msgstr ""
+
+#: inc/core/omgdb/classes/enqueues.php:77
+#: inc/core/omgdb/classes/updater.php:117
+#: inc/core/omgdb/classes/updater.php:263
+msgid "Updated"
+msgstr ""
+
+#: inc/zeta_scripts.php:848
+msgid "Updating data.."
+msgstr ""
+
+#: inc/zeta_scripts.php:994
+msgid "Updating database.."
+msgstr ""
+
+#: inc/core/zetathemes/init.php:62
+msgid ""
+"Updating this theme will lose any customizations you have made. 'Cancel' to "
+"stop, 'OK' to update."
+msgstr ""
+
+#: inc/zeta_metafields.php:145 inc/zeta_metafields.php:278
+#: inc/zeta_metafields.php:332
+msgid "Upload"
+msgstr ""
+
+#: inc/csf/options.customize.php:158
+msgid "Upload a 152 x 152 px image that will represent your Web APP"
+msgstr ""
+
+#: inc/csf/options.customize.php:152
+msgid "Upload a 16 x 16 px image that will represent your website's favicon"
+msgstr ""
+
+#: inc/zeta_metafields.php:298
+msgid "Upload Image"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_featimg.php:12
+msgid "Upload image to the server as Featured Image"
+msgstr ""
+
+#: inc/zeta_metafields.php:277 inc/zeta_metafields.php:331
+msgid "Upload now"
+msgstr ""
+
+#: inc/csf/options.customize.php:146 inc/csf/options.customize.php:164
+msgid "Upload your logo using the Upload Button"
+msgstr ""
+
+#: inc/csf/options.video_player.php:214
+msgid "Upload your logo using the Upload Button or insert image URL"
+msgstr ""
+
+#: inc/csf/options.comments.php:178
+msgid "Urdu"
+msgstr ""
+
+#: inc/parts/single/links.php:52
+msgid "URL"
+msgstr ""
+
+#: inc/zeta_player.php:100
+msgid "URL Embed"
+msgstr ""
+
+#: inc/zeta_player.php:116
+msgid "URL Iframe"
+msgstr ""
+
+#: inc/parts/links_editor_type.php:23
+msgid "URL Link"
+msgstr ""
+
+#: inc/zeta_player.php:101 inc/zeta_player.php:117
+msgid "URL MP4"
+msgstr ""
+
+#: inc/parts/player_editor.php:8
+msgid "URL source or Shortcode"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_titles.php:12
+#: inc/core/omgdb/tpl/form_setting_titles.php:21
+#: inc/core/omgdb/tpl/form_setting_titles.php:30
+#: inc/core/omgdb/tpl/form_setting_titles.php:39
+#: inc/core/omgdb/tpl/form_setting_titles.php:56
+#: inc/core/omgdb/tpl/form_setting_titles.php:71
+msgid "Usable tags"
+msgstr ""
+
+#: inc/parts/admin/ads_tool.php:30 inc/parts/admin/ads_tool.php:32
+#: inc/parts/admin/ads_tool.php:35 inc/parts/admin/ads_tool.php:37
+#: inc/parts/admin/ads_tool.php:40 inc/parts/admin/ads_tool.php:42
+#: inc/parts/admin/ads_tool.php:47 inc/parts/admin/ads_tool.php:49
+#: inc/parts/admin/ads_tool.php:52 inc/parts/admin/ads_tool.php:54
+#: inc/parts/admin/ads_tool.php:57 inc/parts/admin/ads_tool.php:59
+#: inc/parts/admin/ads_tool.php:64 inc/parts/admin/ads_tool.php:66
+#: inc/parts/admin/ads_tool.php:69 inc/parts/admin/ads_tool.php:71
+#: inc/parts/admin/ads_tool.php:77 inc/parts/admin/ads_tool.php:79
+#: inc/parts/admin/ads_tool.php:84 inc/parts/admin/ads_tool.php:86
+#: inc/parts/admin/ads_tool.php:90 inc/parts/admin/ads_tool.php:92
+msgid "Use HTML code"
+msgstr ""
+
+#: inc/csf/options.watch_settings.php:127
+msgid "Use On"
+msgstr ""
+
+#: inc/csf/options.main_slider.php:56
+msgid "Use the numeric IDs of the genre."
+msgstr ""
+
+#: inc/csf/options.main_slider.php:44
+msgid "Use the numeric IDs of the posts."
+msgstr ""
+
+#: inc/core/omgdb/tpl/admin_app.php:15
+msgid "Used"
+msgstr ""
+
+#: author.php:202 inc/zeta_links.php:576 inc/csf/options.links_module.php:84
+#: inc/parts/links_editor.php:50 pages/sections/account.php:242
+msgid "User"
+msgstr ""
+
+#: inc/csf/options.pages.php:56 inc/csf/options.site_pages.php:105
+msgid "User Links"
+msgstr ""
+
+#: inc/csf/options.pages.php:38 inc/csf/options.site_pages.php:87
+msgid "User List"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:128
+msgid "User List enable"
+msgstr ""
+
+#: inc/csf/options.site_pages.php:54
+msgid "User Pages"
+msgstr ""
+
+#: inc/includes/slugs.php:25
+msgid "User Profile"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:130
+msgid "User register enable"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_requests.php:1
+msgid "User Requests"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:129
+msgid "User Seen enable"
+msgstr ""
+
+#: inc/includes/rating/init.php:321
+msgid "User vote deleted"
+msgstr ""
+
+#: inc/zeta_init.php:1404 inc/csf/options.wp_mail.php:93
+#: inc/parts/login_form.php:2 pages/sections/login-form.php:3
+#: pages/sections/register-form.php:3
+msgid "Username"
+msgstr "Nombre de usuario"
+
+#: inc/zeta_links.php:651 inc/zeta_links.php:692
+msgid "uTorrent"
+msgstr ""
+
+#: inc/csf/options.comments.php:179
+msgid "Uzbek"
+msgstr ""
+
+#: inc/csf/options.customize.php:135
+msgid "v2"
+msgstr ""
+
+#: inc/core/omgdb/classes/ajax.php:162
+msgid "Validation is not completed"
+msgstr ""
+
+#: inc/csf/options.module_trending.php:47 inc/csf/options.top_imdb.php:35
+msgid "Verify content in the following time range in months"
+msgstr ""
+
+#: inc/csf/options.posters.php:73 inc/csf/options.posters.php:148
+#: inc/csf/options.posters.php:193 inc/csf/options.watch_settings.php:73
+msgid "Vertical"
+msgstr ""
+
+#: inc/widgets/content_widget_random.php:93
+#: inc/widgets/content_widget_related.php:125
+msgid "Vertical Poster"
+msgstr ""
+
+#: inc/zeta_player.php:128 inc/zeta_player.php:129
+#: inc/csf/options.video_player.php:8 inc/parts/admin/ads_tool.php:12
+msgid "Video Player"
+msgstr "Reproductor de Video"
+
+#: inc/parts/admin/ads_tool.php:76
+msgid "Video Player > Ad Block #1 [Desktop]"
+msgstr ""
+
+#: inc/parts/admin/ads_tool.php:78
+msgid "Video Player > Ad Block #1 [Mobile]"
+msgstr ""
+
+#: inc/csf/options.video_player.php:41
+msgid "Video Player Settings"
+msgstr ""
+
+#: inc/parts/modal_report.php:19 inc/core/omgdb/classes/helpers.php:29
+msgid "Video Problem"
+msgstr "Problema de video"
+
+#: inc/core/omgdb/classes/metaboxes.php:113
+#: inc/core/omgdb/classes/metaboxes.php:301
+#: inc/core/omgdb/classes/metaboxes.php:430
+#: inc/core/omgdb/classes/metaboxes.php:505
+msgid "Video trailer"
+msgstr ""
+
+#: inc/zeta_player.php:90
+msgid "Vietnam"
+msgstr ""
+
+#: inc/csf/options.comments.php:180 inc/core/omgdb/classes/helpers.php:671
+msgid "Vietnamese"
+msgstr ""
+
+#: inc/zeta_collection.php:109 inc/parts/simple_item_favorites.php:5
+#: inc/parts/simple_item_views.php:5 inc/core/omgdb/classes/epsemboxes.php:161
+#: inc/core/omgdb/classes/epsemboxes.php:195
+msgid "View"
+msgstr "Ver"
+
+#: author.php:185 inc/widgets/content_widget_home.php:41
+#: inc/widgets/content_widget_home_years.php:40 pages/sections/account.php:225
+#: inc/parts/modules/default.php:1 inc/parts/modules/episodes.php:44
+#: inc/parts/modules/featured.php:73 inc/parts/modules/movies.php:41
+#: inc/parts/modules/seasons.php:41 inc/parts/modules/trending.php:36
+#: inc/parts/modules/tvshows.php:39
+msgid "View All"
+msgstr "Ver todo"
+
+#: inc/parts/modules/top-imdb.php:99 inc/parts/modules/top-imdb.php:108
+#: inc/parts/modules/top-imdb.php:121 inc/parts/modules/top-imdb.php:134
+msgid "View all"
+msgstr "Ver todo"
+
+#: inc/zeta_scripts.php:918
+msgid "View all results"
+msgstr "ver todo los resultados"
+
+#: inc/csf/options.main_settings.php:168
+msgid "View count"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:186
+msgid ""
+"View count by Ajax consumes resources from your server on each user visit, "
+"if your server has limited processes we recommend disabling this function."
+msgstr ""
+
+#: inc/parts/single/relacionados.php:130
+msgid "View More"
+msgstr ""
+
+#: inc/core/omgdb/classes/dashboard.php:169
+msgid "View Post"
+msgstr "ver post"
+
+#: inc/includes/rating/init.php:63
+msgid "View Starstruck Settings"
+msgstr "Ver la configuración de Starstruck"
+
+#: author.php:174 inc/zeta_scripts.php:840 inc/includes/metabox.php:37
+#: pages/sections/account.php:214 inc/core/omgdb/classes/tables.php:77
+#: inc/core/omgdb/classes/tables.php:144 inc/core/omgdb/classes/tables.php:200
+#: inc/core/omgdb/classes/tables.php:239
+msgid "Views"
+msgstr "Vistas"
+
+#: inc/zeta_views.php:77 inc/parts/single/episodes.php:29
+#: inc/parts/single/movies.php:32 inc/parts/single/seasons.php:29
+#: inc/parts/single/tvshows.php:30
+msgid "views"
+msgstr "vistas"
+
+#: inc/includes/rating/content.php:29
+msgid "vote"
+msgstr "voto"
+
+#: inc/includes/rating/content.php:29
+msgid "votes"
+msgstr "votos"
+
+#: inc/core/omgdb/classes/helpers.php:700
+msgid "War"
+msgstr ""
+
+#: inc/core/omgdb/classes/helpers.php:731
+msgid "War & Politics"
+msgstr ""
+
+#: inc/parts/modules/main-slider.php:132 inc/parts/single/links.php:24
+#: inc/core/omgdb/classes/requests.php:288
+msgid "Watch"
+msgstr "Ver"
+
+#: inc/zeta_ajax.php:57 inc/parts/item_widget_blog_recent.php:64
+#: inc/parts/item_widget_popular.php:38
+msgid "Watch Movie"
+msgstr "Ver película"
+
+#: inc/zeta_scripts.php:924
+msgid "Watch Now"
+msgstr "Ver ahora"
+
+#: inc/zeta_links.php:70 inc/parts/single/links.php:24
+#: inc/parts/single/links.php:34
+msgid "Watch online"
+msgstr "Ver en línea"
+
+#: inc/csf/options.site_pages.php:141
+msgid "Watch Page"
+msgstr "Ver página"
+
+#: inc/zeta_init.php:848 inc/csf/options.main_settings.php:133
+msgid "Watch Trailer"
+msgstr "Ver Trailer"
+
+#: inc/zeta_ajax.php:57 inc/parts/item_widget_popular.php:38
+msgid "Watch TV Show"
+msgstr "Ver Serie de TV"
+
+#: inc/zeta_init.php:1584
+msgid "Watched List"
+msgstr "Lista de vistos"
+
+#: inc/csf/options.watch_settings.php:9
+msgid "Watching"
+msgstr "Anuncio"
+
+#: inc/csf/options.main_settings.php:41
+msgid "We are in maintenance, please try it later"
+msgstr ""
+
+#: inc/csf/options.wp_mail.php:165
+msgid ""
+"We recommend not enabling more than 10 unread records per IP address, "
+"consider that this function could be used maliciously and could compromise "
+"the good status of your website."
+msgstr ""
+
+#: inc/csf/options.main_settings.php:270
+msgid "We recommend storing this cache for at least 86400 seconds"
+msgstr ""
+
+#: inc/core/omgdb/classes/enqueues.php:89
+msgid "Week"
+msgstr ""
+
+#: inc/core/omgdb/classes/helpers.php:550
+msgid "Weekly"
+msgstr ""
+
+#: inc/core/omgdb/classes/enqueues.php:90
+msgid "Weeks"
+msgstr ""
+
+#: inc/csf/options.wp_mail.php:18
+msgid "Welcome message"
+msgstr ""
+
+#: inc/csf/options.wp_mail.php:24
+msgid "Welcome to {sitename}"
+msgstr ""
+
+#: inc/zeta_auth.php:72
+msgid "Welcome, reloading page"
+msgstr ""
+
+#: inc/core/omgdb/classes/enqueues.php:72
+msgid "Welcome, the service has started successfully"
+msgstr ""
+
+#: inc/csf/options.comments.php:68
+msgid "Welsh"
+msgstr ""
+
+#: inc/core/omgdb/classes/helpers.php:701
+#: inc/core/omgdb/classes/helpers.php:732
+msgid "Western"
+msgstr ""
+
+#: inc/parts/modal_report.php:39
+msgid "What is the problem? Please explain.."
+msgstr "¿Cuál es el problema? Por favor explicamos.."
+
+#: inc/csf/options.wp_mail.php:204
+msgid "Whitelist"
+msgstr ""
+
+#: inc/csf/options.comments.php:181
+msgid "Wolof"
+msgstr ""
+
+#: inc/csf/options.comments.php:18
+msgid "WordPress"
+msgstr ""
+
+#: inc/csf/options.main_settings.php:57
+msgid "WordPress Gutenberg editor has been disabled"
+msgstr ""
+
+#: inc/csf/options.wp_mail.php:14
+msgid "WP Mail"
+msgstr ""
+
+#: inc/csf/options.wp_mail.php:8
+msgid "WP Mail & Forms"
+msgstr ""
+
+#: inc/zeta_comments.php:89
+msgid "Write a comment.."
+msgstr "Escribir un comentario.."
+
+#: inc/parts/modal_report.php:15 inc/core/omgdb/classes/helpers.php:23
+msgid "Wrong title or summary, or episode out of order"
+msgstr "Título o resumen erróneos, o episodio fuera de orden"
+
+#: inc/zeta_auth.php:77
+msgid "Wrong username or password"
+msgstr ""
+
+#: inc/csf/options.comments.php:182
+msgid "Xhosa"
+msgstr ""
+
+#: inc/csf/options.more.php:65
+msgid "Yandex Webmaster Tools"
+msgstr ""
+
+#: inc/widgets/default/widget_archive.php:58
+#: inc/core/omgdb/classes/enqueues.php:93
+#: inc/core/omgdb/classes/taxonomies.php:222
+#: inc/core/omgdb/classes/taxonomies.php:223
+#: inc/core/omgdb/classes/taxonomies.php:224
+#: inc/core/omgdb/tpl/admin_app.php:79
+msgid "Year"
+msgstr "Año"
+
+#: inc/widgets/content_widget_home_years.php:95
+#: inc/widgets/content_widget_home_years.php:110
+msgid "year"
+msgstr "año"
+
+#: inc/widgets/widgets.php:30
+msgid "Year Modules [Homepage]"
+msgstr ""
+
+#: inc/core/omgdb/classes/enqueues.php:94
+msgid "Years"
+msgstr "Años"
+
+#: inc/csf/options.homepage.php:111
+msgid "Years Widget"
+msgstr ""
+
+#: inc/csf/options.comments.php:183
+msgid "Yiddish"
+msgstr ""
+
+#: inc/csf/options.comments.php:184
+msgid "Yoruba"
+msgstr ""
+
+#: pages/account.php:23
+msgid "You do not have permission to access this page"
+msgstr ""
+
+#: inc/core/zetathemes/init.php:54
+#, php-format
+msgid "You have %1$s / %2$s sites activated."
+msgstr ""
+
+#: inc/core/omgdb/classes/enqueues.php:60
+msgid "You have not added an API key for Omegadb"
+msgstr ""
+
+#: inc/parts/single/relacionados.php:38
+msgid "You May Also Like"
+msgstr "Te puede interesar"
+
+#: inc/zeta_auth.php:103
+msgid "You must enter a valid email address"
+msgstr ""
+
+#: inc/parts/single/zeta_links.php:69
+#, php-format
+msgid "You're going to %s"
+msgstr ""
+
+#: inc/core/omgdb/tpl/form_setting_general.php:11
+msgid "Your API key will give you access to all our services"
+msgstr ""
+
+#: inc/zeta_comments.php:47
+msgid "Your comment is awaiting moderation."
+msgstr ""
+
+#: inc/parts/modal_report.php:43
+msgid "Your email address will not be shared."
+msgstr "Tu correo no será compartido"
+
+#: inc/core/omgdb/classes/inboxes.php:151
+#: inc/core/omgdb/classes/inboxes.php:271
+msgid "Your IP address has been blocked"
+msgstr ""
+
+#: inc/core/omgdb/classes/inboxes.php:140
+msgid "Your message was sent successfully."
+msgstr ""
+
+#: inc/zeta_ajax.php:156 inc/zeta_ajax.php:202
+msgid "Your profile has been updated."
+msgstr ""
+
+#: inc/zeta_player.php:317 inc/csf/options.customize.php:222
+msgid "Youtube"
+msgstr ""
+
+#: inc/csf/options.comments.php:189
+msgid "Zazaki"
+msgstr ""
+
+#: inc/core/omgdb/classes/dashboard.php:31
+msgid "Zetaflix"
+msgstr ""
+
+#: inc/widgets/content_widget_blog_category.php:17
+msgid "ZetaFlix - Blog Category"
+msgstr ""
+
+#: inc/widgets/content_widget_blog_recent.php:18
+msgid "ZetaFlix - Blog Recent"
+msgstr ""
+
+#: inc/widgets/content_widget_blog_related.php:18
+msgid "ZetaFlix - Blog Related"
+msgstr ""
+
+#: inc/widgets/content_widget_tags.php:17
+msgid "ZetaFlix - Blog Tags"
+msgstr ""
+
+#: inc/widgets/content_widget.php:18
+msgid "ZetaFlix - Sidebarz content"
+msgstr ""
+
+#: inc/widgets/content_widget_social.php:80
+msgid "Zetaflix - Socialbox"
+msgstr ""
+
+#: inc/widgets/content_widget_home.php:18
+msgid "ZetaFlix - Stream Genre Module"
+msgstr ""
+
+#: inc/widgets/content_widget_meta_genres.php:17
+msgid "ZetaFlix - Stream Genres List"
+msgstr ""
+
+#: inc/widgets/content_widget_random.php:18
+msgid "ZetaFlix - Stream Random"
+msgstr ""
+
+#: inc/widgets/content_widget_related.php:18
+msgid "ZetaFlix - Stream Related"
+msgstr ""
+
+#: inc/widgets/content_widget_popular.php:18
+msgid "ZetaFlix - Stream Trending"
+msgstr ""
+
+#: inc/widgets/content_widget_home_years.php:18
+msgid "ZetaFlix - Stream Year Module"
+msgstr ""
+
+#: inc/widgets/content_widget_meta_releases.php:18
+msgid "ZetaFlix - Stream Years List"
+msgstr ""
+
+#. Name of the theme
+msgid "ZetaFlix 127"
+msgstr ""
+
+#: inc/zeta_ads.php:31 inc/zeta_ads.php:32
+msgid "ZetaFlix Ad banners"
+msgstr "ZetaFlix Anuncios"
+
+#: inc/zeta_cache.php:142
+msgid "ZetaFlix Cache"
+msgstr ""
+
+#: inc/zeta_database.php:54 inc/zeta_database.php:55
+msgid "ZetaFlix Database"
+msgstr ""
+
+#. Description of the theme
+msgid ""
+"Zetaflix is an amazing WordPress Movie and TV Show Theme That Lets You Stand "
+"Out Effortlessly build your streaming platform from scratch, and generate "
+"captivating and optimized content with a single click of a button."
+msgstr ""
+
+#: inc/core/zetathemes/class.php:95
+msgid "ZetaFlix License"
+msgstr "ZetaFlix Licencia"
+
+#: inc/zeta_options.php:16
+msgid "ZetaFlix Options"
+msgstr "ZetaFlix Opciones"
+
+#: inc/zeta_notices.php:51
+#, php-format
+msgid ""
+"ZetaFlix requires <strong>PHP %1$s+</strong>. Please ask your webhost to "
+"upgrade to at least PHP %1$s. Recommended: <strong>PHP 7.2</strong>"
+msgstr ""
+
+#: inc/zeta_notices.php:67
+msgid "Zetaflix requires you to update the database"
+msgstr ""
+
+#: inc/zeta_notices.php:75
+msgid "Zetaflix requires you to update the theme options"
+msgstr ""
+
+#: inc/zeta_cache.php:150
+msgid "ZetaFlix Transients"
+msgstr ""
+
+#: inc/includes/slugs.php:45
+msgid "ZetaFlix: Permalink Settings"
+msgstr ""
+
+#. Author of the theme
+msgid "Zetathemes"
+msgstr ""
+
+#. Name of the template
+#: pages/account.php:2
+msgid "ZT - Account page"
+msgstr ""
+
+#. Name of the template
+#: pages/contact.php:2
+msgid "ZT - Contact page"
+msgstr ""
+
+#. Name of the template
+#: pages/favorites.php:2
+msgid "ZT - Favorites page"
+msgstr ""
+
+#. Name of the template
+#: pages/homepage.php:3
+msgid "ZT - homepage"
+msgstr ""
+
+#. Name of the template
+#: pages/jwplayer.php:2
+msgid "ZT - jwplayer"
+msgstr ""
+
+#. Name of the template
+#: pages/blog.php:2
+msgid "ZT - Posts page"
+msgstr ""
+
+#. Name of the template
+#: pages/rating.php:2
+msgid "ZT - Rating page"
+msgstr ""
+
+#. Name of the template
+#: pages/topimdb.php:2
+msgid "ZT - TOP IMDb"
+msgstr ""
+
+#. Name of the template
+#: pages/trending.php:2
+msgid "ZT - Trending page"
+msgstr ""
+
+#: inc/csf/options.comments.php:188
+msgid "Zulu"
+msgstr ""
+
+#: inc/core/omgdb/classes/adminpage.php:49
+#: inc/core/omgdb/classes/importers.php:672
+msgid "{name}: Season {season}"
+msgstr ""

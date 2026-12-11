@@ -1,0 +1,269 @@
+<?php
+/**
+ * ZetaFlix RC updater. Uses its own admin screen and installer instead of
+ * registering updates in WordPress' theme update transient.
+ */
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
+class Zetaflix_Native_Updater {
+	private $api;
+	private $version;
+	private $slug = 'zetaflix';
+	private $page = 'zetaflix-native-updates';
+	private $result_key = 'zetaflix_native_rc_update';
+
+	public function __construct( $api, $version ) {
+		$this->api = esc_url_raw( $api );
+		$this->version = (string) $version;
+		add_action( 'admin_menu', array( $this, 'menu' ) );
+		add_action( 'admin_post_zetaflix_native_check', array( $this, 'handle_check' ) );
+		add_action( 'admin_post_zetaflix_native_install', array( $this, 'handle_install' ) );
+	}
+
+	public function menu() {
+		add_theme_page( 'ZetaFlix Updates', 'ZetaFlix Updates', 'manage_options', $this->page, array( $this, 'render' ) );
+	}
+
+	private function request_update() {
+		$license = trim( (string) get_option( $this->slug . '_license_key', '' ) );
+		if ( '' === $license || 'valid' !== get_option( $this->slug . '_license_key_status', '' ) ) {
+			return new WP_Error( 'license', 'Ative uma licença válida do ZetaFlix antes de consultar atualizações.' );
+		}
+		$response = wp_remote_post( $this->api, array(
+			'timeout' => 25,
+			'redirection' => 0,
+			'sslverify' => true,
+			'headers' => array( 'Accept' => 'application/json' ),
+			'body' => array(
+				'edd_action' => 'get_version',
+				'license' => $license,
+				'name' => 'zetaflix',
+				'slug' => $this->slug,
+				'author' => 'Zetathemes',
+				'product' => $this->slug,
+				'channel' => 'rc',
+				'current_version' => $this->version,
+				'url' => home_url(),
+			),
+		) );
+		if ( is_wp_error( $response ) ) {
+			return new WP_Error( 'connection', 'Não foi possível conectar ao servidor de atualizações.' );
+		}
+		if ( 200 !== (int) wp_remote_retrieve_response_code( $response ) ) {
+			return new WP_Error( 'http', 'O RZKStore respondeu com HTTP ' . (int) wp_remote_retrieve_response_code( $response ) . '.' );
+		}
+		$data = json_decode( wp_remote_retrieve_body( $response ), true );
+		if ( ! is_array( $data ) || empty( $data['new_version'] ) || empty( $data['package'] ) ) {
+			return new WP_Error( 'no_update', 'Nenhuma atualização RC disponível para esta licença.' );
+		}
+		$package = wp_parse_url( $data['package'] );
+		$api = wp_parse_url( $this->api );
+		if ( ! is_array( $package ) || 'https' !== strtolower( $package['scheme'] ?? '' ) || empty( $package['host'] ) || ! is_array( $api ) || strtolower( $package['host'] ) !== strtolower( $api['host'] ) ) {
+			return new WP_Error( 'package_host', 'O endereço do pacote não corresponde ao servidor RZKStore configurado.' );
+		}
+		if ( version_compare( $this->version, (string) $data['new_version'], '>=' ) ) {
+			return new WP_Error( 'current', 'Este ZetaFlix já está na versão RC mais recente.' );
+		}
+		return $data;
+	}
+
+	public function handle_check() {
+		$this->authorize_request( 'zetaflix_native_check' );
+		$data = $this->request_update();
+		set_transient( $this->result_key, is_wp_error( $data ) ? array( 'error' => $data->get_error_message() ) : array( 'update' => $data ), 15 * MINUTE_IN_SECONDS );
+		wp_safe_redirect( admin_url( 'themes.php?page=' . $this->page ) );
+		exit;
+	}
+
+	public function handle_install() {
+		$this->authorize_request( 'zetaflix_native_install' );
+		if ( empty( $_POST['database_backup_confirm'] ) || '1' !== sanitize_text_field( wp_unslash( $_POST['database_backup_confirm'] ) ) ) {
+			$this->finish_with_error( 'Confirme que existe um backup recente do banco antes de instalar a atualização.' );
+		}
+		$data = $this->request_update();
+		if ( is_wp_error( $data ) ) {
+			$this->finish_with_error( $data->get_error_message() );
+		}
+		if ( ! class_exists( 'ZipArchive' ) ) {
+			$this->finish_with_error( 'A hospedagem precisa habilitar a extensão ZIP do PHP.' );
+		}
+		$download = wp_remote_get( esc_url_raw( $data['package'] ), array( 'timeout' => 90, 'redirection' => 0, 'sslverify' => true ) );
+		if ( is_wp_error( $download ) || 200 !== (int) wp_remote_retrieve_response_code( $download ) ) {
+			$this->finish_with_error( 'Falha ao baixar o pacote de atualização do RZKStore.' );
+		}
+		$zip_bytes = wp_remote_retrieve_body( $download );
+		if ( ! is_string( $zip_bytes ) || '' === $zip_bytes || strlen( $zip_bytes ) > 80 * 1024 * 1024 ) {
+			$this->finish_with_error( 'O pacote está vazio ou excede o limite de 80 MB.' );
+		}
+		if ( ! empty( $data['sha256'] ) && ! hash_equals( strtolower( (string) $data['sha256'] ), hash( 'sha256', $zip_bytes ) ) ) {
+			$this->finish_with_error( 'O SHA-256 do pacote não confere; nenhum arquivo foi alterado.' );
+		}
+		$work = rtrim( sys_get_temp_dir(), DIRECTORY_SEPARATOR ) . DIRECTORY_SEPARATOR . 'zetaflix-update-' . wp_generate_password( 16, false, false );
+		$zip_path = $work . '.zip';
+		if ( ! @file_put_contents( $zip_path, $zip_bytes, LOCK_EX ) || ! @mkdir( $work, 0700 ) ) {
+			@unlink( $zip_path );
+			$this->finish_with_error( 'Não foi possível preparar os arquivos temporários da atualização.' );
+		}
+		$archive = new ZipArchive();
+		if ( true !== $archive->open( $zip_path ) ) {
+			$this->cleanup( $work, $zip_path );
+			$this->finish_with_error( 'O pacote baixado não é um ZIP válido.' );
+		}
+		$has_style = false;
+		$expanded_bytes = 0;
+		if ( $archive->numFiles > 5000 ) {
+			$archive->close();
+			$this->cleanup( $work, $zip_path );
+			$this->finish_with_error( 'O ZIP contém arquivos demais para uma atualização do tema.' );
+		}
+		for ( $i = 0; $i < $archive->numFiles; $i++ ) {
+			$name = $archive->getNameIndex( $i );
+			if ( false === $name || false !== strpos( $name, "\\" ) || preg_match( '#(^/|(^|/)\.\.?(/|$)|^[A-Za-z]:)#', $name ) ) {
+				$archive->close();
+				$this->cleanup( $work, $zip_path );
+				$this->finish_with_error( 'O ZIP contém um caminho de arquivo inválido.' );
+			}
+			$os = 0;
+			$attributes = 0;
+			if ( $archive->getExternalAttributesIndex( $i, $os, $attributes ) && ZipArchive::OPSYS_UNIX === $os && 0120000 === ( ( $attributes >> 16 ) & 0170000 ) ) {
+				$archive->close();
+				$this->cleanup( $work, $zip_path );
+				$this->finish_with_error( 'O ZIP contém um link simbólico, que não é permitido.' );
+			}
+			if ( 'zetaflix/style.css' === $name ) {
+				$has_style = true;
+			}
+			$entry = $archive->statIndex( $i );
+			$expanded_bytes += isset( $entry['size'] ) ? (int) $entry['size'] : 0;
+			if ( $expanded_bytes > 100 * 1024 * 1024 ) {
+				$archive->close();
+				$this->cleanup( $work, $zip_path );
+				$this->finish_with_error( 'O conteúdo descompactado excede o limite de 100 MB.' );
+			}
+		}
+		if ( ! $has_style || ! $archive->extractTo( $work ) ) {
+			$archive->close();
+			$this->cleanup( $work, $zip_path );
+			$this->finish_with_error( 'O ZIP não contém a pasta esperada do tema ZetaFlix.' );
+		}
+		$archive->close();
+		$incoming = $work . DIRECTORY_SEPARATOR . $this->slug;
+		$style = @file_get_contents( $incoming . DIRECTORY_SEPARATOR . 'style.css' );
+		if ( ! is_string( $style ) || ! preg_match( '/^Version:\s*([^\r\n]+)/mi', $style, $match ) || trim( $match[1] ) !== (string) $data['new_version'] ) {
+			$this->cleanup( $work, $zip_path );
+			$this->finish_with_error( 'A versão dentro do ZIP não corresponde à versão anunciada pelo servidor.' );
+		}
+		$target = get_template_directory();
+		$backup = $work . DIRECTORY_SEPARATOR . 'backup';
+		if ( ! $this->copy_tree( $target, $backup ) ) {
+			$this->cleanup( $work, $zip_path );
+			$this->finish_with_error( 'Não foi possível criar o backup local antes da atualização.' );
+		}
+		if ( ! $this->copy_tree( $incoming, $target ) || ! $this->installed_version_matches( $target, (string) $data['new_version'] ) ) {
+			$this->remove_tree( $target );
+			$restored = $this->copy_tree( $backup, $target ) && $this->installed_version_matches( $target, $this->version );
+			$this->cleanup( $work, $zip_path );
+			$this->finish_with_error( $restored ? 'A instalação falhou. Os arquivos anteriores foram restaurados.' : 'A instalação falhou e a restauração automática também falhou. Restaure o backup do tema imediatamente.' );
+		}
+		$this->cleanup( $work, $zip_path );
+		delete_transient( $this->result_key );
+		wp_safe_redirect( admin_url( 'themes.php?page=' . $this->page . '&updated=1&version=' . rawurlencode( (string) $data['new_version'] ) ) );
+		exit;
+	}
+
+	private function authorize_request( $action ) {
+		if ( ! current_user_can( 'manage_options' ) ) {
+			wp_die( 'Acesso negado.' );
+		}
+		check_admin_referer( $action );
+	}
+
+	private function finish_with_error( $message ) {
+		set_transient( $this->result_key, array( 'error' => $message ), 15 * MINUTE_IN_SECONDS );
+		wp_safe_redirect( admin_url( 'themes.php?page=' . $this->page ) );
+		exit;
+	}
+
+	private function copy_tree( $source, $destination ) {
+		if ( ! is_dir( $source ) || ( ! is_dir( $destination ) && ! @mkdir( $destination, 0755, true ) ) ) {
+			return false;
+		}
+		$items = @scandir( $source );
+		if ( false === $items ) {
+			return false;
+		}
+		foreach ( $items as $item ) {
+			if ( '.' === $item || '..' === $item ) {
+				continue;
+			}
+			$from = $source . DIRECTORY_SEPARATOR . $item;
+			$to = $destination . DIRECTORY_SEPARATOR . $item;
+			if ( is_link( $from ) ) {
+				continue;
+			}
+			if ( is_dir( $from ) ) {
+				if ( ! $this->copy_tree( $from, $to ) ) {
+					return false;
+				}
+			} elseif ( ! @copy( $from, $to ) ) {
+				return false;
+			}
+		}
+		return true;
+	}
+
+	private function installed_version_matches( $directory, $expected ) {
+		$style = @file_get_contents( $directory . DIRECTORY_SEPARATOR . 'style.css' );
+		return is_string( $style ) && preg_match( '/^Version:\s*([^\r\n]+)/mi', $style, $match ) && trim( $match[1] ) === $expected;
+	}
+
+	private function remove_tree( $path ) {
+		if ( ! is_dir( $path ) || is_link( $path ) ) {
+			return;
+		}
+		foreach ( scandir( $path ) as $item ) {
+			if ( '.' === $item || '..' === $item ) {
+				continue;
+			}
+			$child = $path . DIRECTORY_SEPARATOR . $item;
+			if ( is_dir( $child ) && ! is_link( $child ) ) {
+				$this->remove_tree( $child );
+			} else {
+				@unlink( $child );
+			}
+		}
+		@rmdir( $path );
+	}
+
+	private function cleanup( $work, $zip ) {
+		$this->remove_tree( $work );
+		@unlink( $zip );
+	}
+
+	public function render() {
+		if ( ! current_user_can( 'manage_options' ) ) {
+			return;
+		}
+		$result = get_transient( $this->result_key );
+		echo '<div class="wrap"><h1>ZetaFlix Updates</h1><p>Canal: <strong>RC</strong> · Versão instalada: <strong>' . esc_html( $this->version ) . '</strong></p>';
+		if ( isset( $_GET['updated'] ) && '1' === $_GET['updated'] ) {
+			echo '<div class="notice notice-success"><p>ZetaFlix atualizado para ' . esc_html( sanitize_text_field( wp_unslash( $_GET['version'] ?? '' ) ) ) . '.</p></div>';
+		}
+		if ( is_array( $result ) && ! empty( $result['error'] ) ) {
+			echo '<div class="notice notice-error"><p>' . esc_html( $result['error'] ) . '</p></div>';
+		}
+		if ( is_array( $result ) && ! empty( $result['update'] ) ) {
+			$update = $result['update'];
+			echo '<div class="notice notice-info"><p>Versão RC disponível: <strong>' . esc_html( $update['new_version'] ) . '</strong></p></div>';
+			echo '<form method="post" action="' . esc_url( admin_url( 'admin-post.php' ) ) . '"><input type="hidden" name="action" value="zetaflix_native_install">';
+			wp_nonce_field( 'zetaflix_native_install' );
+			echo '<p><label><input type="checkbox" name="database_backup_confirm" value="1" required> Confirmei que há um backup recente do banco de dados.</label></p>';
+			echo '<p><button class="button button-primary">Criar backup dos arquivos e instalar versão RC</button></p></form>';
+		}
+		echo '<form method="post" action="' . esc_url( admin_url( 'admin-post.php' ) ) . '"><input type="hidden" name="action" value="zetaflix_native_check">';
+		wp_nonce_field( 'zetaflix_native_check' );
+		echo '<p><button class="button">Verificar atualização RC</button></p></form><p>A instalação cria backup dos arquivos do tema e restaura os arquivos anteriores se a cópia falhar. Faça também backup do site e do banco antes de atualizar.</p></div>';
+	}
+}
