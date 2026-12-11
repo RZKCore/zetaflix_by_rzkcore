@@ -108,8 +108,12 @@ class Zetaflix_Native_Updater {
 			$this->finish_with_error( 'A hospedagem precisa habilitar a extensão ZIP do PHP.' );
 		}
 		$download = wp_remote_get( esc_url_raw( $data['package'] ), array( 'timeout' => 90, 'redirection' => 0, 'sslverify' => true ) );
-		if ( is_wp_error( $download ) || 200 !== (int) wp_remote_retrieve_response_code( $download ) ) {
-			$this->finish_with_error( 'Falha ao baixar o pacote de atualização do RZKStore.' );
+		if ( is_wp_error( $download ) ) {
+			$this->finish_with_error( 'Falha ao baixar o pacote de atualização do RZKStore: ' . $download->get_error_message() );
+		}
+		$download_code = (int) wp_remote_retrieve_response_code( $download );
+		if ( 200 !== $download_code ) {
+			$this->finish_with_error( 'Falha ao baixar o pacote de atualização do RZKStore (HTTP ' . $download_code . ').' );
 		}
 		$zip_bytes = wp_remote_retrieve_body( $download );
 		if ( ! is_string( $zip_bytes ) || '' === $zip_bytes || strlen( $zip_bytes ) > 80 * 1024 * 1024 ) {
