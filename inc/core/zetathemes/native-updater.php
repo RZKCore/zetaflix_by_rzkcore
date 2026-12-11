@@ -288,20 +288,20 @@ class Zetaflix_Native_Updater {
 			echo '<div class="notice notice-error"><p>' . esc_html( $result['error'] ) . '</p></div>';
 		}
 
-		echo '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:16px 0;max-width:960px;">';
-		echo '<div class="card" style="margin:0;padding:16px;"><h3 style="margin-top:0;">Versão instalada</h3><p style="font-size:18px;font-weight:600;margin:0;">' . esc_html( $this->version ) . '</p></div>';
-		echo '<div class="card" style="margin:0;padding:16px;"><h3 style="margin-top:0;">Canal ativo</h3><p style="font-size:18px;font-weight:600;margin:0 0 10px;">' . esc_html( strtoupper( $channel ) ) . '</p>';
-		echo '<form method="post" action="' . esc_url( admin_url( 'admin-post.php' ) ) . '" style="display:flex;gap:8px;align-items:center;">';
+		echo '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:16px 0 24px;max-width:1080px;">';
+		echo '<div class="card" style="margin:0;padding:18px;box-sizing:border-box;"><h3 style="margin:0 0 8px;font-size:13px;color:#646970;text-transform:uppercase;letter-spacing:.4px;">Versão instalada</h3><p style="font-size:20px;font-weight:600;margin:0;color:#1d2327;">' . esc_html( $this->version ) . '</p></div>';
+		echo '<div class="card" style="margin:0;padding:18px;box-sizing:border-box;"><h3 style="margin:0 0 8px;font-size:13px;color:#646970;text-transform:uppercase;letter-spacing:.4px;">Canal ativo</h3><p style="font-size:20px;font-weight:600;margin:0 0 12px;color:#1d2327;">' . esc_html( strtoupper( $channel ) ) . '</p>';
+		echo '<form method="post" action="' . esc_url( admin_url( 'admin-post.php' ) ) . '" style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">';
 		echo '<input type="hidden" name="action" value="zetaflix_native_channel">';
 		wp_nonce_field( 'zetaflix_native_channel' );
-		echo '<select name="channel"><option value="rc"' . selected( $channel, 'rc', false ) . '>RC (Pré-lançamento)</option><option value="stable"' . selected( $channel, 'stable', false ) . '>Stable (Produção)</option></select>';
+		echo '<select name="channel" style="max-width:100%;flex:1 1 130px;"><option value="rc"' . selected( $channel, 'rc', false ) . '>RC (Pré-lançamento)</option><option value="stable"' . selected( $channel, 'stable', false ) . '>Stable (Produção)</option></select>';
 		echo '<button class="button">Salvar</button></form></div>';
-		echo '<div class="card" style="margin:0;padding:16px;"><h3 style="margin-top:0;">Licença RZKStore</h3><p style="font-size:15px;font-weight:600;margin:0 0 8px;">' . ( $license_active ? '<span style="color:#00a32a;">Ativa</span>' : '<span style="color:#d63638;">Inativa / Pendente</span>' ) . '</p>';
-		echo '<a href="' . esc_url( admin_url( 'themes.php?page=' . $this->slug . '-license' ) ) . '">Gerenciar licença</a></div>';
-		echo '<div class="card" style="margin:0;padding:16px;"><h3 style="margin-top:0;">Última verificação</h3><p style="font-size:14px;margin:0 0 10px;">' . esc_html( $checked_at ) . '</p>';
+		echo '<div class="card" style="margin:0;padding:18px;box-sizing:border-box;"><h3 style="margin:0 0 8px;font-size:13px;color:#646970;text-transform:uppercase;letter-spacing:.4px;">Licença RZKStore</h3><p style="font-size:16px;font-weight:600;margin:0 0 10px;">' . ( $license_active ? '<span style="display:inline-block;padding:2px 8px;border-radius:3px;background:#edfaef;color:#00a32a;">Ativa</span>' : '<span style="display:inline-block;padding:2px 8px;border-radius:3px;background:#fcf0f1;color:#d63638;">Inativa / Pendente</span>' ) . '</p>';
+		echo '<a class="button button-secondary" href="' . esc_url( admin_url( 'themes.php?page=' . $this->slug . '-license' ) ) . '">Gerenciar licença</a></div>';
+		echo '<div class="card" style="margin:0;padding:18px;box-sizing:border-box;"><h3 style="margin:0 0 8px;font-size:13px;color:#646970;text-transform:uppercase;letter-spacing:.4px;">Última verificação</h3><p style="font-size:14px;margin:0 0 12px;color:#1d2327;">' . esc_html( $checked_at ) . '</p>';
 		echo '<form method="post" action="' . esc_url( admin_url( 'admin-post.php' ) ) . '"><input type="hidden" name="action" value="zetaflix_native_check">';
 		wp_nonce_field( 'zetaflix_native_check' );
-		echo '<button class="button button-secondary">Verificar atualização (' . esc_html( strtoupper( $channel ) ) . ')</button></form></div>';
+		echo '<button class="button button-primary">Verificar atualização (' . esc_html( strtoupper( $channel ) ) . ')</button></form></div>';
 		echo '</div>';
 
 		if ( is_array( $result ) && ! empty( $result['update'] ) ) {
