@@ -45,46 +45,75 @@ class Zetaflix_Native_Updater {
 	}
 
 	private function request_update() {
-		$license = trim( (string) get_option( $this->slug . '_license_key', '' ) );
-		if ( '' === $license || 'valid' !== get_option( $this->slug . '_license_key_status', '' ) ) {
-			return new WP_Error( 'license', 'Ative uma licença válida do ZetaFlix antes de consultar atualizações.' );
-		}
-		$response = wp_remote_post( $this->api, array(
-			'timeout' => 25,
-			'redirection' => 0,
-			'sslverify' => true,
-			'headers' => array( 'Accept' => 'application/json' ),
-			'body' => array(
-				'edd_action' => 'get_version',
-				'license' => $license,
-				'name' => 'zetaflix',
-				'slug' => $this->slug,
-				'author' => 'Zetathemes',
-				'product' => $this->slug,
-				'channel' => $this->get_channel(),
-				'current_version' => $this->version,
-				'url' => home_url(),
+		$channel = $this->get_channel();
+		$repo    = apply_filters( 'zetaflix_github_update_repo', 'RZKCore/zetaflix_by_rzkcore' );
+		$api_url = 'https://api.github.com/repos/' . ltrim( (string) $repo, '/' ) . '/releases?per_page=10';
+
+		$response = wp_remote_get( $api_url, array(
+			'timeout'     => 25,
+			'redirection' => 2,
+			'sslverify'   => true,
+			'headers'     => array(
+				'Accept'     => 'application/vnd.github+json',
+				'User-Agent' => 'ZetaFlix-Updater/' . $this->version,
 			),
 		) );
 		if ( is_wp_error( $response ) ) {
-			return new WP_Error( 'connection', 'Não foi possível conectar ao servidor de atualizações.' );
+			return new WP_Error( 'connection', 'Não foi possível conectar ao GitHub.' );
 		}
-		if ( 200 !== (int) wp_remote_retrieve_response_code( $response ) ) {
-			return new WP_Error( 'http', 'O RZKStore respondeu com HTTP ' . (int) wp_remote_retrieve_response_code( $response ) . '.' );
+		$code = (int) wp_remote_retrieve_response_code( $response );
+		if ( 200 !== $code ) {
+			return new WP_Error( 'http', 'O GitHub respondeu com HTTP ' . $code . '.' );
 		}
-		$data = json_decode( wp_remote_retrieve_body( $response ), true );
-		if ( ! is_array( $data ) || empty( $data['new_version'] ) || empty( $data['package'] ) ) {
-			return new WP_Error( 'no_update', 'Nenhuma atualização RC disponível para esta licença.' );
+		$releases = json_decode( wp_remote_retrieve_body( $response ), true );
+		if ( ! is_array( $releases ) ) {
+			return new WP_Error( 'invalid_response', 'Resposta inválida do GitHub.' );
 		}
-		$package = wp_parse_url( $data['package'] );
-		$api = wp_parse_url( $this->api );
-		if ( ! is_array( $package ) || 'https' !== strtolower( $package['scheme'] ?? '' ) || empty( $package['host'] ) || ! is_array( $api ) || strtolower( $package['host'] ) !== strtolower( $api['host'] ) ) {
-			return new WP_Error( 'package_host', 'O endereço do pacote não corresponde ao servidor RZKStore configurado.' );
+
+		$want_prerelease = ( 'rc' === $channel );
+		$matched = null;
+		foreach ( $releases as $item ) {
+			if ( ! is_array( $item ) || ! empty( $item['draft'] ) ) {
+				continue;
+			}
+			if ( (bool) ( $item['prerelease'] ?? false ) !== $want_prerelease ) {
+				continue;
+			}
+			$ver = ltrim( (string) ( $item['tag_name'] ?? '' ), 'vV' );
+			if ( '' === $ver || version_compare( $this->version, $ver, '>=' ) ) {
+				continue;
+			}
+			$zip_url = '';
+			if ( ! empty( $item['assets'] ) && is_array( $item['assets'] ) ) {
+				foreach ( $item['assets'] as $asset ) {
+					$name = strtolower( (string) ( $asset['name'] ?? '' ) );
+					if ( str_ends_with( $name, '.zip' ) && ! empty( $asset['browser_download_url'] ) ) {
+						$zip_url = (string) $asset['browser_download_url'];
+						break;
+					}
+				}
+			}
+			if ( '' !== $zip_url ) {
+				$matched = array(
+					'new_version' => $ver,
+					'package'     => $zip_url,
+					'changelog'   => (string) ( $item['body'] ?? '' ),
+				);
+				break;
+			}
 		}
-		if ( version_compare( $this->version, (string) $data['new_version'], '>=' ) ) {
-			return new WP_Error( 'current', 'Este ZetaFlix já está na versão RC mais recente.' );
+
+		if ( ! $matched ) {
+			return new WP_Error( 'current', 'Este ZetaFlix já está na versão ' . strtoupper( $channel ) . ' mais recente.' );
 		}
-		return $data;
+
+		$package = wp_parse_url( $matched['package'] );
+		$allowed_hosts = array( 'github.com', 'objects.githubusercontent.com', 'release-assets.githubusercontent.com' );
+		if ( ! is_array( $package ) || 'https' !== strtolower( $package['scheme'] ?? '' ) || empty( $package['host'] ) || ! in_array( strtolower( $package['host'] ), $allowed_hosts, true ) ) {
+			return new WP_Error( 'package_host', 'O endereço do pacote não é um host oficial do GitHub.' );
+		}
+
+		return $matched;
 	}
 
 	public function handle_check() {
@@ -107,13 +136,13 @@ class Zetaflix_Native_Updater {
 		if ( ! class_exists( 'ZipArchive' ) ) {
 			$this->finish_with_error( 'A hospedagem precisa habilitar a extensão ZIP do PHP.' );
 		}
-		$download = wp_remote_get( esc_url_raw( $data['package'] ), array( 'timeout' => 90, 'redirection' => 0, 'sslverify' => true ) );
+		$download = wp_remote_get( esc_url_raw( $data['package'] ), array( 'timeout' => 90, 'redirection' => 5, 'sslverify' => true ) );
 		if ( is_wp_error( $download ) ) {
-			$this->finish_with_error( 'Falha ao baixar o pacote de atualização do RZKStore: ' . $download->get_error_message() );
+			$this->finish_with_error( 'Falha ao baixar o pacote de atualização do GitHub: ' . $download->get_error_message() );
 		}
 		$download_code = (int) wp_remote_retrieve_response_code( $download );
 		if ( 200 !== $download_code ) {
-			$this->finish_with_error( 'Falha ao baixar o pacote de atualização do RZKStore (HTTP ' . $download_code . ').' );
+			$this->finish_with_error( 'Falha ao baixar o pacote de atualização do GitHub (HTTP ' . $download_code . ').' );
 		}
 		$zip_bytes = wp_remote_retrieve_body( $download );
 		if ( ! is_string( $zip_bytes ) || '' === $zip_bytes || strlen( $zip_bytes ) > 80 * 1024 * 1024 ) {
